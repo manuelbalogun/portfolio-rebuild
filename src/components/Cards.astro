@@ -3,7 +3,18 @@ import {asset} from '../lib/content'
 const {items, kind = 'work', related = false} = Astro.props
 const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', {month:'short', day:'numeric', year:'numeric', timeZone:'UTC'}).format(new Date(value))
 ---
-{kind === 'writing' ? <div class="writing-list">
+{kind === 'writing' && related ? <div class="recent-cards">
+  {items.map(({fields:f}) => <article>
+    <a class="card-image" href={`/writing/${f.Slug}`} aria-label={f.Title}>
+      <img src={asset(f.Image)} alt="" loading="lazy" width="1000" height="560" />
+    </a>
+    <a class="recent-title" data-framer-text="ZEoQfvVE0" data-framer-link="LrU_WZXZ4" href={`/writing/${f.Slug}`}>{f.Title}</a>
+    <div class="recent-meta" data-framer-text="JdFj7OAPm">
+      <span>{f.Category}</span>
+      {f.Date && <time datetime={f.Date.slice(0,10)}>{formatDate(f.Date)}</time>}
+    </div>
+  </article>)}
+</div> : kind === 'writing' ? <div class="writing-list">
   {items.map(({fields:f}) => <a class="writing-row" href={`/writing/${f.Slug}`}>
     <span data-framer-text="CzIaZeG1b">{f.Title}</span>
     {f.Date && <time data-framer-text="JdFj7OAPm" datetime={f.Date.slice(0,10)}>{formatDate(f.Date)}</time>}
@@ -19,3 +30,13 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
   </div>
 </article>)}
 </div>}
+<style>
+  .recent-cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+  .recent-cards article { display:grid; align-content:start; gap:16px; }
+  .recent-cards img { height:300px; object-fit:cover; }
+  .recent-meta { display:flex; gap:8px; justify-content:space-between; color:var(--muted); }
+  @media (width < 810px) {
+    .recent-cards { grid-template-columns:1fr; gap:36px; }
+    .recent-cards img { height:200px; }
+  }
+</style>

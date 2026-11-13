@@ -106,9 +106,23 @@ sync()
 .hero-name h1[data-framer-text]{font-size:min(var(--framer-size),28cqw)}
 .archive-hero h1[data-framer-text]{font-size:min(var(--framer-size),20vw)}
 .home-section h2[data-framer-text]{font-size:var(--framer-size);color:var(--fg)}
+.card-caption{margin-top:20px;padding-top:4px}
+.card-caption p{margin:0;line-height:1.2;text-wrap:balance}
+.writing-list{display:grid;gap:40px}
+.writing-row{min-height:77px;align-items:start;padding-top:0}
+.archive > .cards,.archive > .writing-list{padding-top:40px}
+@media (width >= 810px) {
+  body { padding-top:30px; }
+}
+@media (810px <= width < 1200px) {
+  main,.header-row { width:min(90%,730px); }
+}
 @media(max-width:809px){
-  .hero-name h1[data-framer-text]{font-size:min(var(--framer-size),24cqw)}
+  .hero-name h1[data-framer-text]{font-size:min(80px,24cqw)}
   .archive-hero h1[data-framer-text]{font-size:min(var(--framer-size),21vw)}
+  .writing-list{gap:24px}
+  .writing-row{min-height:53px}
+  .archive > .cards,.archive > .writing-list{padding-top:0}
 }
 </style>
 <style is:global>
@@ -120,7 +134,6 @@ sync()
 .hero-name h1{font-size:min(260px,28cqw);line-height:.96;letter-spacing:-.03em;margin:0}
 .hero-name h1 span{display:block}
 .hero-name img{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:176px;height:280px;object-fit:cover;border-radius:100px;background:var(--switch)}
-.intro-mark{display:block;width:48px;height:48px;margin:16px auto;color:var(--muted)}
 .hero-summary{max-width:600px;margin:16px auto;font-size:22px;line-height:1.5;letter-spacing:-.03em}
 .hero-scroll{display:inline-grid;justify-items:center;gap:10px;margin-top:44px;text-decoration:none}
 .hero-scroll:before{content:"";display:block;width:3px;height:33px;background:var(--switch);border-top:14px solid var(--muted)}
@@ -142,7 +155,6 @@ sync()
   .home-hero,.archive{padding-top:50px}
   .hero-name h1{font-size:min(120px,24cqw);line-height:1.06;letter-spacing:-.02em}
   .hero-name img{width:88px;height:140px}
-  .intro-mark{width:32px;height:32px}
   .hero-eyebrow,.hero-scroll{font-size:10px}
   .hero-summary{width:90%;font-size:16px}
   .hero-scroll{margin-top:16px}

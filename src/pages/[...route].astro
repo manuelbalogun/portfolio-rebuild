@@ -1,7 +1,6 @@
 ---
 import Layout from '../components/Layout.astro'
 import Cards from '../components/Cards.astro'
-import IntroMark from '../components/IntroMark.astro'
 import AboutPage from '../components/AboutPage.astro'
 import HistoryPage from '../components/HistoryPage.astro'
 import ContactPage from '../components/ContactPage.astro'
@@ -20,6 +19,7 @@ const route = page?.path
 const f = item?.fields
 const title = f?.['Project Title'] ?? f?.Title ?? (route === '/' ? 'Home' : page?.texts[0]?.text ?? 'Portfolio')
 const related = item?.work && work.filter(x => f.Works?.includes(x.id))
+const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', { dateStyle:'medium', timeZone:'UTC' }).format(new Date(date))
 // The Work template orders the visible layers independently of the CMS field order.
 const sections = [
   'Content 1', 'Desktop Video', 'Video', 'Video caption', 'Video (Android)', 'Image', 'Image 7',
@@ -38,15 +38,14 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
         <h1 data-framer-text="b15kavnK2"><span>{page.texts[1].text}</span><span>{page.texts[2].text}</span></h1>
         {portrait && <img data-portrait-parallax src={portrait} alt="Ayodeji Balogun" width="176" height="280" fetchpriority="high" />}
       </div>
-      <IntroMark />
       <p class="hero-summary" data-framer-text="JbPvkoGVY">{page.texts[3].text}</p>
       <a class="hero-scroll" data-framer-text="eOtSdnPmc" href="#selected-work">{page.texts[4].text}</a>
     </section>
-    <section class="home-section" id="selected-work"><h2 data-framer-text="xocPJXmc6">WORK</h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} /></section>
-    <section class="home-section"><h2 data-framer-text="xocPJXmc6">WRITING</h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
+    <section class="home-section" id="selected-work"><h2 data-framer-text="xocPJXmc6"><a data-framer-link="LrU_WZXZ4" href="/work">WORK</a></h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} /></section>
+    <section class="home-section"><h2 data-framer-text="xocPJXmc6"><a data-framer-link="LrU_WZXZ4" href="/writing">WRITING</a></h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
   </>}
   {(route === '/work' || route === '/writing') && <>
-    <div class="archive"><section class="archive-hero"><h1 data-framer-text="QI9b8UKJ4">{title}</h1><IntroMark /></section>
+    <div class="archive"><section class="archive-hero"><h1 data-framer-text="QI9b8UKJ4">{title}</h1></section>
     <Cards items={route === '/work' ? work : writing} kind={route.slice(1)} /></div>
   </>}
   {route === '/about' && <AboutPage />}
@@ -56,24 +55,57 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   </section>}
   {route === '/history' && <HistoryPage />}
   {route === '/contact' && <ContactPage />}
-  {f && <article class="detail">
-    <h1 class:list={[{"article-title": !item.work}]} data-framer-text="jzelyT245">{title}</h1>
-    {item.work && <div class="case-intro"><dl>{['Industry','Team','Scope','Date'].filter(k => f[k]).map(k => <div><dt>{k}</dt><dd>{f[k]}</dd></div>)}</dl>
-      <div class="prose" set:html={rich(f['Project Description'])} /></div>}
-    {!item.work && <p>{[f.Category,f.Date?.slice(0,10)].filter(Boolean).join(' · ')}</p>}
-    {asset(f['Featured Image'] ?? f.Image) && <img src={asset(f['Featured Image'] ?? f.Image)} alt="" />}
+  {f && <article class:list={["detail", item.work ? "project-detail" : "article-detail"]}>
+    <header class="detail-intro">
+      {!item.work && f.Date && <time datetime={f.Date.slice(0,10)} data-framer-text="eOtSdnPmc">{formatDate(f.Date)}</time>}
+      <h1 data-framer-text="jzelyT245">{title}</h1>
+      {!item.work && f.Category && <p data-framer-text="eOtSdnPmc">{f.Category}</p>}
+    </header>
+    <div class="detail-content">
+    {item.work && <div class="case-intro"><dl>{['Industry','Team','Scope','Date'].filter(k => f[k]).map(k => <div data-framer-text="JdFj7OAPm"><dt>{k}</dt><dd>{f[k]}</dd></div>)}</dl>
+      <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f['Project Description'])} /></div>}
+    {asset(f['Featured Image'] ?? f.Image) && <img class="detail-hero" src={asset(f['Featured Image'] ?? f.Image)} alt={(f['Featured Image'] ?? f.Image)?.alt ?? ''} />}
     {item.work ? <>
       {sections.filter(k => f[k]).map(k => {
         const url=asset(f[k]);
         if (k === 'Notion Embed') return <section><iframe title="BlishPay case study notes" src="https://jolly-nannyberry-4bd.notion.site/ebd//669d487f8c594779acf948289e21de44" height="600" loading="lazy"></iframe></section>
-        if (k.startsWith('Content') || k === 'Video caption') return <section class="prose" set:html={rich(f[k])} />
-        return url && (k.includes('Video') ? <section><video src={url} controls playsinline preload="metadata"></video></section> : <section><img src={url} alt={f[k]?.alt ?? ''} loading="lazy" /></section>)
+        if (k.startsWith('Content') || k === 'Video caption') return <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f[k])} />
+        return url && (k.includes('Video') ? <div class:list={["detail-video", {"portrait-video":!k.startsWith('Desktop'), "android-video":k.includes('Android') }]}><video src={url} muted loop playsinline preload="metadata" data-project-video></video></div> : <img src={url} alt={f[k]?.alt ?? ''} loading="lazy" />)
       })}
-      <section class="related"><div class="related-heading"><h2 data-framer-text="xocPJXmc6">READ NEXT</h2><a data-framer-link="LrU_WZXZ4" href="/work">VIEW ALL</a></div><Cards items={related} related /></section>
-    </> : <><div class="prose" set:html={rich(f.Quote)} /><div class="prose" set:html={rich(f.Content)} /><section class="related"><div class="related-heading"><h2 data-framer-text="xocPJXmc6">RECENT POSTS</h2><a data-framer-link="LrU_WZXZ4" href="/writing">VIEW ALL POSTS</a></div><Cards items={writing.filter(x=>x.id!==item.id).slice(0,2)} kind="writing" /></section></>}
+    </> : <div class="article-copy">
+      {rich(f.Quote) && <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f.Quote)} />}
+      <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f.Content)} />
+    </div>}
+    </div>
+    <section class="related">
+      <div class="related-heading">
+        <h2 data-framer-text="JdFj7OAPm">{item.work ? 'READ NEXT' : 'RECENT POSTS'}</h2>
+        <a data-framer-text="JdFj7OAPm" data-framer-link="LrU_WZXZ4" href={item.work ? '/work' : '/writing'}>{item.work ? 'VIEW ALL' : 'VIEW ALL POSTS'}</a>
+      </div>
+      <Cards items={item.work ? related : writing.filter(x=>x.id!==item.id).slice(0,2)} kind={item.work ? 'work' : 'writing'} related />
+    </section>
   </article>}
 </Layout>
 <script>
+  const videoMotion = matchMedia('(prefers-reduced-motion: no-preference)')
+  const videos = document.querySelectorAll<HTMLVideoElement>('[data-project-video]')
+  const videoObserver = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      const video = entry.target as HTMLVideoElement
+      if (entry.isIntersecting && videoMotion.matches) void video.play().catch(() => { video.controls = true })
+      else video.pause()
+    }
+  }, {threshold:0.25})
+  const syncVideoMotion = () => {
+    videoObserver.disconnect()
+    for (const video of videos) {
+      video.controls = !videoMotion.matches
+      if (videoMotion.matches) videoObserver.observe(video)
+      else video.pause()
+    }
+  }
+  videoMotion.addEventListener('change', syncVideoMotion)
+  syncVideoMotion()
   const portrait = document.querySelector<HTMLElement>('[data-portrait-parallax]')
   if (portrait) {
     const motion = matchMedia('(min-width: 810px) and (pointer: fine) and (prefers-reduced-motion: no-preference)')
@@ -90,18 +122,41 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .not-found p { margin:0; }
   @media (width < 1200px) { .not-found { min-height:80vh; } }
   @media (width < 810px) { .not-found { padding:50px 0; } }
-  .detail h1[data-framer-text] { font-size: var(--framer-size); }
-  .article-title { text-align:center; }
+  article.detail { padding-block:80px 120px; }
+  .detail-intro { display:grid; gap:10px; margin-bottom:39px; }
+  .project-detail .detail-intro { margin-bottom:40px; }
+  .detail-intro h1[data-framer-text] { font-size:var(--framer-size); margin:0; }
+  .detail-intro p { margin:0; }
+  .article-detail .detail-intro > * { text-align:center; }
+  .detail-content { display:grid; gap:60px; }
+  .detail-content img,.detail-content video { display:block; border-radius:8px; }
+  .detail .detail-content .detail-hero { height:624px; object-fit:cover; }
+  .article-detail.detail .detail-content .detail-hero { height:418px; }
+  .article-copy { display:grid; gap:48px; }
+  .detail-copy :global(:first-child) { margin-top:0; }
+  .detail-copy :global(:last-child) { margin-bottom:0; }
+  .detail-copy :global(h1),.detail-copy :global(h2),.detail-copy :global(h3),.detail-copy :global(h4) { font:600 1.2em/1.4 "DM Sans",sans-serif; margin:1.5em 0 .5em; }
+  .portrait-video { width:min(100%,343px); justify-self:center; }
+  .android-video { width:min(100%,360px); }
   iframe { width:100%; border:0; border-radius:8px; }
-  .case-intro { display:grid; grid-template-columns:minmax(160px,1fr) 2fr; gap:68px; margin-block:40px 60px; }
-  .case-intro dl { display:grid; gap:16px; margin:0; align-content:start; }
-  .case-intro .prose :global(p:first-child) { margin-top:0; }
-  .related { padding-top:100px; }
-  .related-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:64px; }
+  .case-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:68px; }
+  .case-intro dl { display:grid; gap:35px; margin:0; align-content:start; }
+  .related { margin:0; padding-top:100px; }
+  .detail .related { margin:0; }
+  .related-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:24px; margin-bottom:24px; border-bottom:1px solid var(--switch); }
   .related-heading h2 { margin:0; color:var(--fg); }
-  .related-heading a { font-size:14px; }
   @media (width < 810px) {
+    article.detail { padding-block:30px 80px; }
+    .detail-intro { margin-bottom:25px; }
+    .project-detail .detail-intro { margin-bottom:25px; }
+    .detail-content { gap:40px; }
+    .detail .detail-content .detail-hero { height:auto; }
+    .article-detail.detail .detail-content .detail-hero { height:200px; }
+    .article-detail .detail-content { gap:48px; }
+    .portrait-video { width:min(100%,240px); }
+    .android-video { width:min(100%,260px); }
     .related { padding-top:32px; }
-    .case-intro { grid-template-columns:1fr; gap:24px; }
+    .article-detail .related { padding-top:48px; }
+    .case-intro { grid-template-columns:1fr; gap:32px; }
   }
 </style>
