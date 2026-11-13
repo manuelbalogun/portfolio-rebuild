@@ -1,0 +1,771 @@
+{
+  "id": "BjhyEzQWk",
+  "work": true,
+  "fields": {
+    "Project Title": "BlishPay",
+    "Works": [
+      "fIhwxYob9"
+    ],
+    "Slug": "blish-pay",
+    "Show on Home Page": true,
+    "Featured Image": "data:framer/asset-reference,B8kfHWvk4lOUiDAmegUqZCilx88.png?originalFilename=BlishPay+-+Hero+Image.png&width=3000&height=1872",
+    "Video caption": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextLineBreak",
+            "children": [],
+            "type": "TextLineBreak"
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ],
+    "Image": "data:framer/asset-reference,xlKZGHPawxuw3mL3VX2ICW6L0.png?originalFilename=Blish+Secure+Components+2.png&width=3840&height=3852",
+    "Image 2": "data:framer/asset-reference,9mEKlyeikgTuQSHWwEGoneyGc.png?originalFilename=Blish+Pay+-+Image+2.png&width=3134&height=2688",
+    "Image 3": "data:framer/asset-reference,6fdUoJhKhFhHqZtwIRqnJ8OBY.png?originalFilename=BlishPay+-+Image+3.png&width=3000&height=1872",
+    "Image 4": "data:framer/asset-reference,ftTACKlXuCNsebbGwDy74yzh70.png?originalFilename=Blish+Pay+-+Image+4.png&width=3000&height=1872",
+    "Image 5": "data:framer/asset-reference,gs8mo42nNj1s0FrSwWFr0RHbE.png?originalFilename=Blish+Pay+Admin.png&width=2596&height=1464",
+    "Image 6": "data:framer/asset-reference,NUKP08v0p2QixC5e2ROPLFeI0.png?originalFilename=Blish+Pay+Admin+_+Users.png&width=2597&height=1464",
+    "Industry": "Fintech",
+    "Team": "Blish Technologies",
+    "Scope": "Design/Product",
+    "Date": "Feb 2023—Jan 2024",
+    "Project Description": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "BlishPay was designed to address the trust challenges in African social commerce through a personalised escrow-style payment experience.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ],
+    "Content 1": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The opportunity",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Social commerce has become one of the fastest-growing ways to buy and sell across Africa, but trust remains a major barrier. Buyers often worry about losing money to fraudulent vendors, while sellers need assurance that customers will honour their commitments. BlishPay was created to bridge this trust gap through a personalised, escrow-like payment experience that safeguards transactions for both parties.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "As the founding designer, I led the end-to-end design of the product, from research and product strategy to user experience and interface design. Working closely with the founder and developers, I designed the core transaction experience, including Blish Secure, a trust-first payment system that helps buyers and sellers transact with confidence.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ],
+    "Content 2": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "My role",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "I owned product strategy and design execution for BlishPay, creating a trust-first payment experience for African social commerce.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBulletList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Led product discovery and requirements gathering, translating a founder’s vision into a comprehensive PRD that served as the single source of truth for design and development.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Designed the platform's core transaction experience, including onboarding, payments, virtual cards, and dispute management.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Created ",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Blish Secure",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": ", a personalised escrow-like system that helps buyers and sellers transact with confidence.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Collaborated directly with the founder and engineers to shape product strategy, define requirements, and deliver high-quality implementations.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Drove continuous product improvement through user research, prototyping, and iterative design, ensuring the solution met both user and business needs.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextBulletList"
+      }
+    ],
+    "Content 3": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "User research",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "I conducted a quick online survey in order to get a real-life, hands-on perspective on users' past experiences to better understand user pain points and drive design decisions.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Key findings:",
+            "bold": true,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextNumberedList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Many people either knew someone close to them who had been a victim of dishonest vendors or had been a victim themselves.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Many users, especially entrepreneurs, small business owners and social media shoppers, would be happy to have a payment platform that not only helps them make payments during purchases, but also helps them secure their funds if fraudulent activity is discovered.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextNumberedList"
+      }
+    ],
+    "Content 4": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Market research",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "On the market side, Africa has made huge leaps in the fintech sector, with products like (at the time) Send by Flutterwave, Paystack, Selar, Bumpa and many others trying to fill the social e-commerce gap, but a quick comparison of these products showed that most of the advantages they have over regular banking apps are confined to:",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBulletList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Transaction speeds",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextBulletList"
+      },
+      {
+        "__class": "TextBulletList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Ease of doing social business",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextBulletList"
+      },
+      {
+        "__class": "TextBulletList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Setting up a quick online store",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextBulletList"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The major user pain points that have been left unsolved so far, which we set out to solve with BlishPay:",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBulletList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Protect online buyers and sellers of products and services from fraudulent actors.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextBulletList"
+      },
+      {
+        "__class": "TextBulletList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Help vendors and buyers build trust through a profile reputation system.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextBulletList"
+      }
+    ],
+    "Content 5": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Key design decisions",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBulletList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Reframed escrow from a financial mechanism into a trust product, making transaction protection intuitive for users who may have never interacted with traditional escrow services before.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Embedded transaction agreements directly into the payment flow, enabling buyers and sellers to align on expectations upfront and reducing ambiguity throughout the transaction lifecycle.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Increased transparency by designing a shared transaction state model that gives both parties real-time visibility into payment status, fulfilment progress, and next steps.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Created a structured dispute resolution framework that transformed conflict management from a reactive support process into a predictable and user-guided experience.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Reduced cognitive overhead by breaking complex financial workflows into clear, progressive steps while preserving the confidence and control users needed when handling money.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Established scalable foundations for trust and safety, ensuring the system could support a growing range of transaction types without compromising simplicity or user trust.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextBulletList"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Outcome",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "BlishPay transformed high-risk social commerce transactions into a structured, trust-driven experience. By combining payment protection, shared agreements, transaction visibility, and dispute resolution within a single workflow, the platform enabled buyers and sellers to transact with greater confidence and accountability.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "As founding designer, I helped establish trust as a core product capability, turning a complex financial challenge into an intuitive experience that made online commerce safer, more accessible, and scalable.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ],
+    "Notion Embed": "feminist-scorpion.super.site",
+    "Figjam Embed": "figma.com/board/Pc5yO7ji4YUHiJG8LQjEaS/MVP--Wallet-App-w-Escrow-?node-id=0-1&t=XXahbWugU1cW4ZSK-1",
+    "Archive Description": "BlishPay was designed to address the trust challenges in African social commerce through a personalised…",
+    "Archive Description Full": "BlishPay was designed to address the trust challenges in African social commerce through a personalised escrow-style payment experience."
+  }
+}

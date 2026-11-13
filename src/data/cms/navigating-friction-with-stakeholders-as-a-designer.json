@@ -1,0 +1,1165 @@
+{
+  "id": "ibpy0anVU",
+  "work": false,
+  "fields": {
+    "Title": "Navigating friction with stakeholders as a designer",
+    "Slug": "navigating-friction-with-stakeholders-as-a-designer",
+    "Show on Home Page": true,
+    "Date": "2025-05-28T00:00:00.000Z",
+    "Category": "RELATIONSHIPS",
+    "Image": {
+      "src": "data:framer/asset-reference,NMZA3mwcpngP1q5jDVoLGWdhXg.png?originalFilename=blog+image+2.png&width=1000&height=560",
+      "alt": "abstract"
+    },
+    "Quote": [
+      {
+        "__class": "TextBlockquote",
+        "children": [
+          {
+            "__class": "TextBlock",
+            "children": [
+              {
+                "__class": "TextRun",
+                "children": [],
+                "type": "TextRun",
+                "text": "I think your ego gets in the way of making something good because it kind of blinds you from the actual art.",
+                "bold": false,
+                "italic": false,
+                "inlineCode": false
+              }
+            ],
+            "type": "TextBlock",
+            "tag": "p"
+          },
+          {
+            "__class": "TextBlock",
+            "children": [
+              {
+                "__class": "TextRun",
+                "children": [],
+                "type": "TextRun",
+                "text": "— Mitski",
+                "bold": false,
+                "italic": false,
+                "inlineCode": false
+              }
+            ],
+            "type": "TextBlock",
+            "tag": "p"
+          }
+        ],
+        "type": "TextBlockquote"
+      }
+    ],
+    "Content": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Working with different people with different backgrounds and personalities on design projects and teams can sometimes lead to misunderstandings and disagreements. Actually, you can count on it. These issues can be frustrating, but you can manage them effectively with the right approach.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Here’s a guide to help you handle communication problems with organisational stakeholders better and with more composure.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Common Causes of Miscommunication",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextNumberedList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Technical Jargon",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": ": Designers might use terms that others don’t understand. We love our buzzwords sometimes, don’t we? Quick tip — seek to educate rather than impress.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Different Priorities",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": ": People from different departments may have different goals. This is the most common culprit for most teams.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Unclear Messages",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": ": Vague feedback or instructions can confuse team members. I’ve been on a team where we were asked to do “whatever the founder says.” I’m sure you can imagine how that turned out.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Strong Emotions",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": ": Both designers and stakeholders can be very passionate about their ideas. While this is not a bad thing in itself, it often leads to what you might call a “standoff,” when we’d rather be having a standup.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextNumberedList"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Strategies for Better Communication",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextNumberedList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Listen Actively: ",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Listening carefully can prevent many misunderstandings. Make sure to really hear what stakeholders are saying before you respond. This sounds easier than it is, trust me. But listening is a skill you must develop and hone as a designer and as a human. It’ll come in handy in all your relationships and not just the professional ones.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              },
+              {
+                "__class": "TextNumberedList",
+                "children": [
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Don’t Interrupt: ",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Let them finish speaking before you reply. Did they just say something you completely disagree with? Smother that urge to interrupt while they’re still passionately reeling out their ideas. Take notes instead.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  },
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Repeat Back: ",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Summarise what they’ve said to confirm you understood correctly. For example, “You’re concerned about the usability of the new interface, right?” This is important because you get to reply based on a good understanding of what they just said, rather than on what you think they said. This is why note-taking is crucial.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  }
+                ],
+                "type": "TextNumberedList"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextNumberedList"
+      },
+      {
+        "__class": "TextNumberedList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Communicate Clearly: ",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Avoid using technical terms that might confuse others. Despite what you might think, not everyone is up to date with the latest design buzzwords. Keep your language simple and to the point. This is a sign of professional maturity.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              },
+              {
+                "__class": "TextNumberedList",
+                "children": [
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Simplify Your Language",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Explain complex ideas in easy-to-understand terms.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  },
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Use Visuals",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Show your ideas with sketches, diagrams, or prototypes. A picture is worth a thousand words, a wise man once said. Wait till he finds out we now have videos and high-fidelity prototypes.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  }
+                ],
+                "type": "TextNumberedList"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextNumberedList"
+      },
+      {
+        "__class": "TextNumberedList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Set Up a Feedback System: ",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Have a clear process for getting and addressing feedback. This helps catch problems early and keeps everyone aligned. Besides, you can always refer to the written back-and-forth in case you need to show “receipts.” It is what it is, my dude. Always ask for feedback.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              },
+              {
+                "__class": "TextNumberedList",
+                "children": [
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Regular Meetings",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Schedule regular check-ins to discuss progress and gather feedback. We all hate meetings, but if you have to check in with a stakeholder to keep the machine running smoothly for a couple of minutes now and then, you should.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  },
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Document Feedback",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Write down all feedback and what you did about it, so there’s a clear record. Did you change that blue button to a slightly darker shade of blue as requested? Write that down!",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  }
+                ],
+                "type": "TextNumberedList"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextNumberedList"
+      },
+      {
+        "__class": "TextNumberedList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Be Transparent and Provide Updates: ",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Keep everyone informed about what’s happening with the project. This builds trust and prevents surprises.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              },
+              {
+                "__class": "TextNumberedList",
+                "children": [
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Status Updates",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Share regular updates on what’s done, what’s in progress, and any challenges. All of this might sound like unwanted stress as you’re starting on your design journey and you’d rather be cranking out screen after screen after screen, but staying super-connected with your team is going to save your life.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  },
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Open Channels",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Make it easy for stakeholders to ask questions or voice concerns anytime. Be accessible and avoid working in a silo.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  }
+                ],
+                "type": "TextNumberedList"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextNumberedList"
+      },
+      {
+        "__class": "TextNumberedList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Educate Stakeholders: ",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Sometimes, disagreements happen because people don’t understand design principles. Take time to explain your decisions. Remember, not everyone is a designer or design enthusiast. As hard as it may sound, some stakeholders just want to “get this over with.” It is what it is.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              },
+              {
+                "__class": "TextNumberedList",
+                "children": [
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Design Workshops",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Run sessions to teach the basics of design thinking and user experience. I know this looks like a big ask at first, but depending on your team and the kind of project you’re working on, this might be a worthy investment of your time. It doesn’t have to be large-scale, stand-alone workshops. You could utilise small sections of a team meeting to explain concepts and principles behind major design decisions.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  },
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Data is Life",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": When presenting a design choice, explain why it’s the best option for the team at that moment, using data and research if possible.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  }
+                ],
+                "type": "TextNumberedList"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextNumberedList"
+      },
+      {
+        "__class": "TextNumberedList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Be Flexible and Ready to Compromise: ",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Be open to making changes based on feedback. Working together to find solutions that everyone can agree on is often necessary. You’re the designer, true, but it doesn’t have to be your way or the highway. Sometimes, the marketing guy can have some very helpful insights you’d never have gleaned on your own. Open your mind, fellas.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              },
+              {
+                "__class": "TextNumberedList",
+                "children": [
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Collaborate on Solutions",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Approach problems as a team and find compromises that work for everyone.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  },
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Prioritise Feedback",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": This is the part where your design powers are needed. You have to decide which feedback is most important to address, focusing on what will benefit the project the most.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  }
+                ],
+                "type": "TextNumberedList"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextNumberedList"
+      },
+      {
+        "__class": "TextNumberedList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Handle Conflicts Calmly: ",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Stay calm and professional during disagreements. Focus on resolving the issue rather than arguing.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              },
+              {
+                "__class": "TextNumberedList",
+                "children": [
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Stay Calm",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Keep your cool even when discussions get tense. It is never personal.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  },
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Focus on Solutions",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Aim to find practical solutions instead of placing blame.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  }
+                ],
+                "type": "TextNumberedList"
+              },
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Whenever you find yourself in a situation like this, it is important to focus on the important thing: reaching a point of agreement or compromise as quickly as possible. Forget about being right because that will not matter in the end. And when you’re wrong, do not be scared to apologise. It is a sign of strength and maturity rather than the weakness many perceive it to be nowadays.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Document Everything: ",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Keep detailed records of all decisions and discussions. This helps avoid future misunderstandings. This is so important it’s coming up again.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextNumberedList"
+      },
+      {
+        "__class": "TextNumberedList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Take Notes",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": ": Write down key meeting points and share them with everyone involved if necessary. There are so many tools available today that make this a breeze.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Design Records",
+                    "bold": true,
+                    "italic": false,
+                    "inlineCode": false
+                  },
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": ": Keep thorough documentation of your design process, decisions, and revisions.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextNumberedList"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Final words…",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Good communication is not as easy as it sounds, but it is key to successful projects, teams, organisations and human relationships. It is not impossible, though, and it only requires a willingness to do the work.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Listening actively, speaking clearly, setting up a feedback system, being transparent, educating stakeholders, staying flexible, handling conflicts calmly, and documenting everything are some of the ways designers can effectively navigate communication issues and work well with team members and stakeholders.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "As designers, it's crucial to remember that we are not just creating products, but also building relationships and influencing team cultures. By prioritising effective communication, we can ensure that our designs not only meet the needs of our users but also align with the expectations and objectives of all stakeholders involved.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ]
+  }
+}

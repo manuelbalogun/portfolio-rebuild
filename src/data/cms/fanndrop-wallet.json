@@ -1,0 +1,660 @@
+{
+  "id": "ZUcIV5kS1",
+  "work": true,
+  "fields": {
+    "Project Title": "FannDrop Wallet",
+    "Works": [
+      "lEkyGgWYa"
+    ],
+    "Slug": "fanndrop-wallet",
+    "Show on Home Page": true,
+    "Featured Image": {
+      "src": "data:framer/asset-reference,dCvPc1gxyxvPEN6wtm8zpkor4Ic.png?originalFilename=FannDrop+Wallet+-+Hero+Image.png&width=3000&height=1872",
+      "alt": "shape"
+    },
+    "Video caption": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextLineBreak",
+            "children": [],
+            "type": "TextLineBreak"
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ],
+    "Image": {
+      "src": "data:framer/asset-reference,ev1A6vVKDsI8TkKflM3UzQsTQU.png?originalFilename=FannDrop+Wallet+-+Image.png&width=3000&height=1872",
+      "alt": "shape 2"
+    },
+    "Image 2": "data:framer/asset-reference,c9Mt1Sla7Bg0APQD9rBvuUGnKo.png?originalFilename=FannDrop+Portfolio+-+Image+2.png&width=3000&height=1872",
+    "Image 3": "data:framer/asset-reference,lkStQEiCmT9bQfv4TuOkdpsFxLg.png?originalFilename=FannDrop+Portfolio+-+Image+3.png&width=3000&height=1872",
+    "Image 4": "data:framer/asset-reference,pnl0Te4libSuNbsKI0XNaHCAdQ.png?originalFilename=FannDrop+Portfolio+-+Image+4.png&width=3000&height=1872",
+    "Image 5": "data:framer/asset-reference,PDUwe6JTlkxfzzqc3045xaaVFEU.png?originalFilename=FannDrop+Portfolio+-+Image+5.png&width=3000&height=1872",
+    "Image 6": "data:framer/asset-reference,buZlzMTZlibg5W0W33TcY3qhM.png?originalFilename=FannDrop+Portfolio+-+Image+6.png&width=3000&height=1872",
+    "Industry": "Music",
+    "Team": "FannDrop",
+    "Scope": "Design",
+    "Date": "Nov 2025—Oct 2026",
+    "Project Description": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "FannDrop",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false,
+            "link": {
+              "href": "https://apps.apple.com/us/app/fanndrop/id6756567391",
+              "openInNewTab": true,
+              "smoothScroll": false,
+              "rel": ""
+            }
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": " helps artists share their earliest work and lets fans support them from the start. The wallet is where all the money moves happen.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ],
+    "Content 1": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The opportunity",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Instagram is for polished content. Streaming platforms are for finished music. This leaves a huge gap in the rough, uncut process between the first inspo and the final edit - the part that actually connects fans with their favourite artists. FannDrop is for everything in between.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "As one half of a two-person design team, I worked on a couple of key features, including the FannDrop Wallet. I designed how artists manage their earnings and how fans show real, cash-backed support to the artists that match their vibe.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ],
+    "Content 2": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "My role",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "I drove the design across product architecture, interface, and experience.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBulletList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Spearheaded a week-long design sprint to architect the end-to-end FannDrop Wallet experience from the ground up",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Collaborated with product, engineering, and compliance to design a seamless multi-currency ecosystem powering transactions, rewards, and fan engagement across FannDrop's music economy",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Led iterative prototype testing during development, revealing friction points and shaping product direction",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Delivered user-centred design solutions while advancing business objectives for retention and monetisation",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextBulletList"
+      }
+    ],
+    "Content 3": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Making two balances feel like one ",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The FannDrop economy relied on two interconnected balances: ",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Picks",
+            "bold": true,
+            "italic": false,
+            "inlineCode": false
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": ", which represented creator earnings, and ",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Drops",
+            "bold": true,
+            "italic": false,
+            "inlineCode": false
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": ", which represented spending power within the platform. While this separation was necessary to support the underlying business model, surfacing both balances risked making users feel like they were managing two different wallets.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The challenge was to preserve the distinction between the balances without increasing cognitive load. Early explorations that displayed both balances simultaneously felt overly technical and forced users to think about the platform's architecture rather than their goals.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "To simplify the experience, I introduced a lightweight balance switcher. Instead of using a full-screen modal or tabs that interrupted the user's flow or showed multiple balances, I designed a compact dropdown anchored directly to the balance component. This allowed users to seamlessly switch between Picks and Drops while remaining in context, making the interaction feel more like changing views within a single wallet than navigating between separate accounts.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ],
+    "Content 4": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Consolidated notification system",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Beyond balance management, I recognised that fragmentation could also emerge through wallet activity and updates. As transactions, earnings, rewards, and spending events accumulated across both balances, separate notification streams would have reinforced the perception of two distinct systems. To address this, I designed a ",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "consolidated notification centre",
+            "bold": true,
+            "italic": false,
+            "inlineCode": false
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": " that unified activity from across the wallet experience.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "To keep the interface powerful without overwhelming users, I paired the notification system with a set of simple yet visually refined filters. Users could quickly narrow activity by category while still viewing everything from a single destination. The filters provided clarity and control without adding complexity, allowing the notification experience to scale alongside the wallet.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Together, the dropdown switcher and consolidated notification system created a cohesive financial experience. Rather than exposing the underlying mechanics of Picks and Drops, the design focused on helping users understand one connected ecosystem, where earning, spending, and tracking activity felt intuitive and effortless.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ],
+    "Content 5": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Key design decisions",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBulletList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Introduced a contextual dropdown switch instead of a disruptive full-screen modal.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Maintained continuity by keeping users within the same wallet surface when changing balances.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Unified wallet activity through a consolidated notification centre.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Designed elegant filtering mechanisms that improved discoverability without cluttering the interface.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Prioritised a single mental model for the wallet despite the existence of multiple underlying balances.",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextBulletList"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Outcome",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The final experience allowed users to interact with ",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Picks",
+            "bold": true,
+            "italic": false,
+            "inlineCode": false
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": " and ",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Drops",
+            "bold": true,
+            "italic": false,
+            "inlineCode": false
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": " without feeling like they were managing separate financial products. Balance switching became lightweight and intuitive, while the unified notification system provided a clear overview of wallet activity. Together, these decisions reduced cognitive load, increased transparency, and helped the FannDrop economy feel cohesive, scalable, and easy to understand.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "By combining a contextual balance switcher with a unified, filter-driven notification system, I transformed a potentially complex two-balance economy into a wallet experience that felt singular, elegant, and effortless to navigate.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ],
+    "Archive Description": "FannDrop helps artists share their earliest work and lets fans support them from the start…",
+    "Archive Description Full": "FannDrop helps artists share their earliest work and lets fans support them from the start. The wallet is where all the money moves happen."
+  }
+}

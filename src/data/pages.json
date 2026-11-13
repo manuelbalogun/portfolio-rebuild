@@ -1,0 +1,232 @@
+[
+  {
+    "path": "/",
+    "texts": [
+      {
+        "name": null,
+        "text": "SENIOR PRODUCT DESIGNER",
+        "tag": "p"
+      },
+      {
+        "name": null,
+        "text": "AYODEJI",
+        "tag": "h1"
+      },
+      {
+        "name": null,
+        "text": "BALOGUN",
+        "tag": "h1"
+      },
+      {
+        "name": null,
+        "text": "Building digital experiences people love for over 8 years—powered by systems thinking and agile AI workflows.",
+        "tag": "p"
+      },
+      {
+        "name": null,
+        "text": "SCROLL",
+        "tag": "p"
+      }
+    ],
+    "images": [],
+    "draft": false
+  },
+  {
+    "path": "/about",
+    "texts": [
+      {
+        "name": null,
+        "text": "ABOUT",
+        "tag": "h1"
+      },
+      {
+        "name": null,
+        "text": "Hello.👋🏽 I'm Dèjì, a product designer based in Lagos, Nigeria. Thanks for stopping by my little corner of the web. I hope you like it here 🤗.",
+        "tag": "p"
+      },
+      {
+        "name": null,
+        "text": "I’ve spent 8+ years creating beloved digital products across healthcare, education, and fintech. Combining systems thinking with AI-driven workflows, I tackle complex challenges and ship exceptional work fast—without compromising on detail.",
+        "tag": "p"
+      },
+      {
+        "name": null,
+        "text": "And when I step away from the screen, I focus on something I'm just as passionate about as design: health and wellness. I'm either at the gym or building naijafitfam.com (TEF 2025 award winner).",
+        "tag": "p"
+      },
+      {
+        "name": null,
+        "text": "I've been lucky to work with amazing humans—from Lagos to DC and everywhere in between—on a variety of important problems across multiple domains, but no matter the problem, my design philosophy remains rooted in the belief that good design is “invisible.” When a product is well-designed, it is easy to use and enjoyable to interact with. It fades into the background, allowing the user to focus on the task at hand.",
+        "tag": "p"
+      },
+      {
+        "name": null,
+        "text": "Kind words from former colleagues... 🎺",
+        "tag": "h5"
+      },
+      {
+        "name": null,
+        "text": "Bringing the whole table 😎",
+        "tag": "h5"
+      },
+      {
+        "name": null,
+        "text": "What I've been listening to 🎧",
+        "tag": "h5"
+      }
+    ],
+    "images": [
+      [
+        null,
+        "data:framer/asset-reference,y9HF9EWOAQ7QamAIGrs1NxazyA.png?originalFilename=na+me.png&preferredSize=auto&width=561&height=561"
+      ]
+    ],
+    "draft": false
+  },
+  {
+    "path": "/contact",
+    "texts": [
+      {
+        "name": null,
+        "text": "CONTACT",
+        "tag": "h1"
+      }
+    ],
+    "images": [],
+    "draft": false
+  },
+  {
+    "path": "/404",
+    "texts": [
+      {
+        "name": null,
+        "text": "404",
+        "tag": "h1"
+      },
+      {
+        "name": null,
+        "text": "Ooops! How did we get here? See my work.",
+        "tag": "p"
+      }
+    ],
+    "images": [],
+    "draft": false
+  },
+  {
+    "path": "/work",
+    "texts": [
+      {
+        "name": null,
+        "text": "WORK",
+        "tag": "h1"
+      }
+    ],
+    "images": [],
+    "draft": false
+  },
+  {
+    "path": "/history",
+    "texts": [
+      {
+        "name": null,
+        "text": "HISTORY",
+        "tag": "h1"
+      }
+    ],
+    "images": [],
+    "draft": false
+  },
+  {
+    "path": "/education",
+    "texts": [
+      {
+        "name": null,
+        "text": "EDUCATION",
+        "tag": "h1"
+      }
+    ],
+    "images": [],
+    "draft": true
+  },
+  {
+    "path": "/writing",
+    "texts": [
+      {
+        "name": null,
+        "text": "WRITING",
+        "tag": "h1"
+      }
+    ],
+    "images": [],
+    "draft": false
+  },
+  {
+    "path": "/writing/:iBl1dRGy7",
+    "texts": [
+      {
+        "name": null,
+        "text": "RECENT POSTS",
+        "tag": "p"
+      },
+      {
+        "name": null,
+        "text": "VIEW ALL POSTS",
+        "tag": "p",
+        "link": "/writing"
+      }
+    ],
+    "images": [],
+    "metadata": {
+      "title": "{{Title}} - Armchair Musings",
+      "noIndexSite": false
+    },
+    "draft": false
+  },
+  {
+    "path": "/work/:qpPVJojwi",
+    "texts": [
+      {
+        "name": "Client Name",
+        "text": "Industry",
+        "tag": "p"
+      },
+      {
+        "name": "Client Name",
+        "text": "Team",
+        "tag": "p"
+      },
+      {
+        "name": "Client Name",
+        "text": "Scope",
+        "tag": "p"
+      },
+      {
+        "name": "Client Name",
+        "text": "Date",
+        "tag": "p"
+      },
+      {
+        "name": null,
+        "text": "READ NEXT",
+        "tag": "h3"
+      },
+      {
+        "name": null,
+        "text": "VIEW ALL",
+        "tag": "p",
+        "link": "/work"
+      }
+    ],
+    "images": [],
+    "metadata": {
+      "title": "{{Project Title}}",
+      "description": "{{Scope}} — {{Industry}}",
+      "socialImage": {
+        "type": "reference",
+        "id": "DWVYp5Ivy"
+      },
+      "noIndexSite": false
+    },
+    "draft": false
+  }
+]

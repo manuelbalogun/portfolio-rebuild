@@ -1,0 +1,464 @@
+{
+  "id": "lamtmMlu1",
+  "work": false,
+  "fields": {
+    "Title": "Your marketing team shouldn't need permission to move",
+    "Slug": "your-marketing-team-shouldn-t-need-permission-to-move",
+    "Show on Home Page": true,
+    "Date": "2025-04-14T00:00:00.000Z",
+    "Category": "MARKETING",
+    "Image": {
+      "src": "data:framer/asset-reference,NMZA3mwcpngP1q5jDVoLGWdhXg.png?originalFilename=blog+image+2.png&width=1000&height=560",
+      "alt": "animation"
+    },
+    "Quote": [
+      {
+        "__class": "TextBlockquote",
+        "children": [
+          {
+            "__class": "TextBlock",
+            "children": [
+              {
+                "__class": "TextRun",
+                "children": [],
+                "type": "TextRun",
+                "text": "The companies moving fastest today aren't building bigger teams. They're removing more friction.",
+                "bold": false,
+                "italic": false,
+                "inlineCode": false
+              }
+            ],
+            "type": "TextBlock",
+            "tag": "p"
+          }
+        ],
+        "type": "TextBlockquote"
+      }
+    ],
+    "Content": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "How fast can your team respond when market conditions change?",
+            "bold": true,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "I've been thinking about the shift happening in web development right now and why more businesses need to know they no longer have to settle for months-long timelines and massive budgets.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Today, smart brands are launching websites in weeks, not months.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "But the biggest shift isn't just speed. It's ownership.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Your content team spots a trending topic and wants a landing page? They can publish it the same day.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Your marketing team wants to update the homepage ahead of a product launch? Hours, not weeks.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "For years, marketing teams relied heavily on engineering resources for even the smallest website changes. Every idea became a ticket. Every update waited in a queue.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "That model doesn't match how modern businesses operate.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The old mindset was \"move fast and break things.\"",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Today's reality is ",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          },
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "\"move fast and build things.\"",
+            "bold": true,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Marketing teams are now able to launch campaigns, test messaging, update content, and create new experiences without pulling engineers away from core product development.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "What's most exciting is seeing non-technical teams become confident builders.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "They're:",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBulletList",
+        "children": [
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Testing messaging in real time",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Running A/B experiments faster",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Launching event microsites independently",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          },
+          {
+            "__class": "TextListItem",
+            "children": [
+              {
+                "__class": "TextBlock",
+                "children": [
+                  {
+                    "__class": "TextRun",
+                    "children": [],
+                    "type": "TextRun",
+                    "text": "Updating campaigns whenever opportunities arise",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false
+                  }
+                ],
+                "type": "TextBlock",
+                "tag": "p"
+              }
+            ],
+            "type": "TextListItem"
+          }
+        ],
+        "type": "TextBulletList"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Meanwhile, developers can focus on what delivers the most value: building and improving the product itself.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The reality is that most companies can't justify 8-month timelines or $50k website projects.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The good news? They don't have to.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The fastest-growing companies aren't always the most technical or best funded. They're the ones that have removed bottlenecks and equipped their teams with tools that turn ideas into action.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "When marketing can move at the speed of opportunity, every campaign becomes an experiment, every update becomes an advantage, and every new idea gets a chance to prove itself.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "So I'll leave you with this:",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "h5"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "When a new opportunity emerges, how quickly can your team respond? Is your website helping you move faster, or is it holding you back?",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ]
+  }
+}

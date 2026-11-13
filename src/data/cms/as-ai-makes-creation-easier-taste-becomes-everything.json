@@ -1,0 +1,249 @@
+{
+  "id": "f10kHmhy1",
+  "work": false,
+  "fields": {
+    "Title": "As AI makes creation easier, taste becomes everything",
+    "Slug": "as-ai-makes-creation-easier-taste-becomes-everything",
+    "Show on Home Page": true,
+    "Date": "2025-09-15T00:00:00.000Z",
+    "Category": "CREATIVITY",
+    "Image": {
+      "src": "data:framer/asset-reference,NMZA3mwcpngP1q5jDVoLGWdhXg.png?originalFilename=blog+image+2.png&width=1000&height=560",
+      "alt": "animation"
+    },
+    "Quote": [
+      {
+        "__class": "TextBlockquote",
+        "children": [
+          {
+            "__class": "TextBlock",
+            "children": [
+              {
+                "__class": "TextRun",
+                "children": [],
+                "type": "TextRun",
+                "text": "The best digital products aren't defined by the tools used to make them. They're defined by the thinking behind them.",
+                "bold": false,
+                "italic": false,
+                "inlineCode": false
+              }
+            ],
+            "type": "TextBlock",
+            "tag": "p"
+          }
+        ],
+        "type": "TextBlockquote"
+      }
+    ],
+    "Content": [
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "It's 2025, and we're living through an incredible moment for digital creation.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Tools like Lovable, Cursor, Windsurf, Claude, Gemini, Codex, and countless others have dramatically lowered the barrier to building websites, apps, and digital products. Ideas that once took weeks or months to bring to life can now be prototyped in hours.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "So naturally, we should be surrounded by exceptional digital experiences, right?",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Not quite.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The technology is getting better at an astonishing pace, but one thing hasn't changed: tools don't create quality on their own. They amplify decisions. And the quality of the outcome is still determined by the quality of the judgement behind those decisions.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "That's why, despite having access to more powerful tools than ever, so much of what gets shipped still feels generic. Many websites look 'good' at first glance, yet fail to communicate a clear story, create meaningful engagement, or leave a lasting impression. They work, but they don't resonate.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The missing ingredient isn't another, more advanced AI model or a newer website builder.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "It's taste.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Taste is what helps you decide what to keep and what to remove. What deserves emphasis and what creates noise. It's the ability to recognise when something merely looks acceptable versus when it genuinely serves a user's needs and reflects a brand's identity.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Good taste doesn't emerge from a prompt. It's developed through experience, curiosity, observation, iteration, and a deep understanding of people and their needs, motivations, and drivers. It is built by studying what works, understanding why it works, and developing the judgement to apply those lessons in new contexts.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "Whether you're building with WordPress, Webflow, Framer, Lovable, or whatever tool comes next, the platform itself is rarely the deciding factor. The best digital products aren't defined by the tools used to make them. They're defined by the thinking behind them.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "As AI continues to make creation easier, the value of human judgement becomes even more important, not less. When everyone has access to the same tools, differentiation comes from perspective. From knowing what to build, what not to build, and how to shape something that feels intentional rather than automated.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      },
+      {
+        "__class": "TextBlock",
+        "children": [
+          {
+            "__class": "TextRun",
+            "children": [],
+            "type": "TextRun",
+            "text": "The future probably won't belong to the people with the best tools. It will belong to the people with the best judgement. Because while AI can generate endless possibilities, it's still taste that turns those possibilities into something memorable and lovable.",
+            "bold": false,
+            "italic": false,
+            "inlineCode": false
+          }
+        ],
+        "type": "TextBlock",
+        "tag": "p"
+      }
+    ]
+  }
+}

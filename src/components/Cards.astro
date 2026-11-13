@@ -1,0 +1,16 @@
+---
+import {asset} from '../lib/content'
+const {items, kind = 'work'} = Astro.props
+---
+<div class="cards">
+{items.map(({fields:f}) => <article>
+  <a class="card-image" href={`/${kind}/${f.Slug}`} aria-label={f['Project Title'] ?? f.Title}>
+    {asset(f['Featured Image'] ?? f.Image) && <img src={asset(f['Featured Image'] ?? f.Image)} alt="" loading="lazy" width="960" height="600" />}
+  </a>
+  <div class="card-caption">
+    <a href={`/${kind}/${f.Slug}`}>{f['Project Title'] ?? f.Title}</a>
+    {f['Archive Description Full'] && <><p class="long">{f['Archive Description Full']}</p><p class="short">{f['Archive Description']}</p></>}
+    {kind === 'writing' && <p>{f.Category}</p>}
+  </div>
+</article>)}
+</div>
