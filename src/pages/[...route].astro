@@ -25,20 +25,20 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
 <Layout title={title} description={f?.['Archive Description Full']}>
   {route === '/' && <>
     <section class="home-hero">
-      <p class="hero-eyebrow">{page.texts[0].text}</p>
+      <p class="hero-eyebrow" data-framer-text="eOtSdnPmc">{page.texts[0].text}</p>
       <div class="hero-name">
-        <h1><span>{page.texts[1].text}</span><span>{page.texts[2].text}</span></h1>
+        <h1 data-framer-text="b15kavnK2"><span>{page.texts[1].text}</span><span>{page.texts[2].text}</span></h1>
         {portrait && <img src={portrait} alt="Ayodeji Balogun" width="176" height="280" fetchpriority="high" />}
       </div>
       <IntroMark />
-      <p class="hero-summary">{page.texts[3].text}</p>
-      <a class="hero-scroll" href="#selected-work">{page.texts[4].text}</a>
+      <p class="hero-summary" data-framer-text="JbPvkoGVY">{page.texts[3].text}</p>
+      <a class="hero-scroll" data-framer-text="eOtSdnPmc" href="#selected-work">{page.texts[4].text}</a>
     </section>
-    <section class="home-section" id="selected-work"><h2>WORK</h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} /></section>
-    <section class="home-section"><h2>WRITING</h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
+    <section class="home-section" id="selected-work"><h2 data-framer-text="xocPJXmc6">WORK</h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} /></section>
+    <section class="home-section"><h2 data-framer-text="xocPJXmc6">WRITING</h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
   </>}
   {(route === '/work' || route === '/writing') && <>
-    <div class="archive"><section class="archive-hero"><h1>{title}</h1><IntroMark /></section>
+    <div class="archive"><section class="archive-hero"><h1 data-framer-text="QI9b8UKJ4">{title}</h1><IntroMark /></section>
     <Cards items={route === '/work' ? work : writing} kind={route.slice(1)} /></div>
   </>}
   {route === '/about' && <section class="detail"><h1>{title}</h1>
@@ -62,7 +62,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
         return k.startsWith('Content') ? <section class="prose" set:html={rich(f[k])} /> : url && (k.includes('Video') ? <section><video src={url} controls playsinline preload="metadata"></video></section> : <section><img src={url} alt={f[k]?.alt ?? ''} loading="lazy" /></section>);
       })}
       {['Notion Embed','Figjam Embed'].filter(k => f[k]?.href).map(k => <p><a href={f[k].href}>{k.split(' ')[0]}</a></p>)}
-      <h2>Read next</h2><a href="/work">View all</a><Cards items={related}/>
+      <h2>Read next</h2><a data-framer-link="LrU_WZXZ4" href="/work">View all</a><Cards items={related} related />
     </> : <><div class="prose" set:html={rich(f.Quote)} /><div class="prose" set:html={rich(f.Content)} /><h2>Recent posts</h2><Cards items={writing.filter(x=>x.id!==item.id).slice(0,2)} kind="writing" /></>}
   </article>}
 </Layout>
