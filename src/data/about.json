@@ -1,0 +1,97 @@
+{
+  "heading": "ABOUT",
+  "bio": [
+    "Hello.👋🏽 I'm Dèjì, a product designer based in Lagos, Nigeria. Thanks for stopping by my little corner of the web. I hope you like it here 🤗.",
+    "I’ve spent 8+ years creating beloved digital products across healthcare, education, and fintech. Combining systems thinking with AI-driven workflows, I tackle complex challenges and ship exceptional work fast—without compromising on detail.",
+    "And when I step away from the screen, I focus on something I'm just as passionate about as design: health and wellness. I'm either at the gym or building naijafitfam.com (TEF 2025 award winner)."
+  ],
+  "closing": "I've been lucky to work with amazing humans—from Lagos to DC and everywhere in between—on a variety of important problems across multiple domains, but no matter the problem, my design philosophy remains rooted in the belief that good design is “invisible.” When a product is well-designed, it is easy to use and enjoyable to interact with. It fades into the background, allowing the user to focus on the task at hand.",
+  "sections": [
+    "Kind words from former colleagues... 🎺",
+    "Bringing the whole table 😎",
+    "What I've been listening to 🎧"
+  ],
+  "portrait": "data:framer/asset-reference,y9HF9EWOAQ7QamAIGrs1NxazyA.png?originalFilename=na+me.png&preferredSize=auto&width=561&height=561",
+  "reviews": [
+    {
+      "quote": "Dèjì is an absolute wizard and a phenomenal creative partner that I’ve had the pleasure to work with on several initiatives over the last five years. His ability to listen carefully to a client‘s business needs while also incorporating their whimsical wants is a skill that needs to be studied. I cannot express enough what a pleasure it is to work with Dèjì on any project and just how passionate he is about shipping excellence.",
+      "name": "Melanie Akwule",
+      "company": "MINWO Inc",
+      "image": "data:framer/asset-reference,fsQxaLNc8w4vgIv2WjEQ9EjDH3k.jpg?originalFilename=mel.jpg&width=100&height=100"
+    },
+    {
+      "quote": "I had the pleasure of working with Dèjì at MINWO, where he was the lead designer for the Rialto app. From day one, he brought thoughtful creativity and a strong eye for detail to every part of the project. What stood out most was his collaboration skills, especially with our product development team. His ability to balance vision with execution made him a key part of our team, and any team would be lucky to have him.",
+      "name": "Kimberly Gant",
+      "company": "MINWO Inc",
+      "image": "data:framer/asset-reference,uklmgj5LbuC0foUmjRNzwSwr7cs.jpg?originalFilename=kim.jpg&width=100&height=100"
+    },
+    {
+      "quote": "Working with Dèjì on the Toby&Tye team on our evolution from DC Startup Week to DC Startup & Tech Week was a masterclass in strategic creativity and collaboration. From the refreshed logo system to the full suite of conference assets—social promos, agendas, signage, website, and marketing collateral—every touchpoint was on-brand and nicely designed. ",
+      "name": "Seema Alexander",
+      "company": "DC Startup  & Tech Week",
+      "image": "data:framer/asset-reference,OBtsrRTC1EC6eT8McOqJhr4Lho.jpg?originalFilename=seema.jpg&width=100&height=100"
+    },
+    {
+      "quote": "Dèjì's expertise in product design is outstanding. He brought creativity and functionality together seamlessly, delivering user-friendly and visually appealing designs. Ayodeji was always open to feedback and effectively communicated with the team, ensuring our project stayed on track. His innovative thinking and proficiency with design tools made him an invaluable asset. I highly recommend him for any product design role.",
+      "name": "Mukhtar Salawudeen",
+      "company": "Hivenify",
+      "image": "data:framer/asset-reference,i0LfbwpOhHzdk8XYxgScA1g995Y.png?originalFilename=mukhtar.png&width=1024&height=1024"
+    }
+  ],
+  "skills": [
+    {
+      "title": "Design Systems",
+      "description": "I turn design decisions into reusable systems.",
+      "duration": "01",
+      "iconMode": "image",
+      "icon": "⚙️",
+      "iconImage": "data:framer/asset-reference,R3FW0yUaZPKpHhWu2vzRxH1wthk.svg?originalFilename=design-systems.svg&width=24&height=24",
+      "keepColors": false
+    },
+    {
+      "title": "Product Strategy",
+      "description": "I turn fuzzy ideas into clear, focused product roadmaps.",
+      "duration": "02",
+      "iconMode": "image",
+      "icon": "⚡",
+      "iconImage": "data:framer/asset-reference,rzgEAfjCHyIH9dZDpDagAChjbw.svg?originalFilename=product-strategy.svg&width=24&height=24",
+      "keepColors": false
+    },
+    {
+      "title": "Interaction Design",
+      "description": "I design behaviour that makes interfaces intuitive.",
+      "duration": "03",
+      "iconMode": "image",
+      "icon": "🔗",
+      "iconImage": "data:framer/asset-reference,Mz93EE4ddi9u9ZgvsgaWy1pRBk.svg?originalFilename=interaction-design.svg&width=24&height=24",
+      "keepColors": false
+    },
+    {
+      "title": "UX Research",
+      "description": "I turn user insight into design direction.",
+      "duration": "04",
+      "iconMode": "image",
+      "icon": "📈",
+      "iconImage": "data:framer/asset-reference,1YtJYjhlxyxB9xVwQwghzsfW0.svg?originalFilename=ux-research.svg&width=24&height=24",
+      "keepColors": false
+    },
+    {
+      "title": "UI Design",
+      "description": "I design clarity into every pixel.",
+      "duration": "05",
+      "iconMode": "image",
+      "icon": "👥",
+      "iconImage": "data:framer/asset-reference,va42UF596gStIEnOEa9kTQp2aJg.svg?originalFilename=ui-design.svg&width=24&height=24",
+      "keepColors": false
+    },
+    {
+      "title": "Web Development",
+      "description": "I ship fast, responsive, and accessible sites.",
+      "duration": "06",
+      "iconMode": "image",
+      "icon": "🛡️",
+      "iconImage": "data:framer/asset-reference,rlrFirnjNTO6nEwdWQ2b4xoQ2c.svg?originalFilename=web-development.svg&width=24&height=24",
+      "keepColors": false
+    }
+  ]
+}

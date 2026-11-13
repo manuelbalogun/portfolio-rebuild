@@ -1,0 +1,140 @@
+---
+import content from '../data/about.json'
+import { asset } from '../lib/content'
+
+const { heading, bio, closing, sections, portrait, reviews, skills } = content
+const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
+---
+<div class="about-page">
+  <h1 data-framer-text="QI9b8UKJ4">{heading}</h1>
+
+  <div class="about-sections">
+    <section class="about-intro" aria-label="Biography">
+      <img class="about-portrait" src={asset(portrait)} alt="Ayodeji Balogun" width="561" height="561" fetchpriority="high" />
+      <div class="about-bio">
+        {bio.map(paragraph => <p data-framer-text="LEAww0nCS">
+          {paragraph.includes(wellnessLink) ? <>{paragraph.split(wellnessLink)[0]}<a data-framer-link="Gs1F4qtm8" href="https://naijafitfam.com">{wellnessLink}</a>{paragraph.split(wellnessLink)[1]}</> : paragraph}
+        </p>)}
+      </div>
+    </section>
+    <p class="about-philosophy" data-framer-text="LEAww0nCS">{closing}</p>
+
+    <section class="about-block reviews" aria-labelledby="about-reviews">
+      <h2 id="about-reviews" data-framer-text="ZEoQfvVE0">{sections[0]}</h2>
+      <div class="review-track" id="review-track" tabindex="0" aria-label="Testimonials">
+        {reviews.map((review, index) => <article class="review">
+          <span class="review-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+          <figure>
+            <blockquote data-framer-text="LEAww0nCS">{review.quote}</blockquote>
+            <figcaption>
+              <img src={asset(review.image)} alt="" width="48" height="48" loading="lazy" />
+              <span><strong>{review.name}</strong><span class="review-company">{review.company}</span></span>
+            </figcaption>
+          </figure>
+        </article>)}
+      </div>
+      <div class="review-actions">
+        <button type="button" data-review-step="-1" aria-label="Previous testimonial" aria-controls="review-track" disabled>←</button>
+        <button type="button" data-review-step="1" aria-label="Next testimonial" aria-controls="review-track">→</button>
+      </div>
+    </section>
+
+    <section class="about-block capabilities" aria-labelledby="about-capabilities">
+      <h2 id="about-capabilities" data-framer-text="ZEoQfvVE0">{sections[1]}</h2>
+      <div class="capability-grid">
+        {skills.map(skill => <article>
+          <span class="capability-icon" aria-hidden="true"><span style={{maskImage: `url("${asset(skill.iconImage)}")`}}></span></span>
+          <h3 data-framer-text="CzIaZeG1b">{skill.title}</h3>
+          <p data-framer-text="LEAww0nCS">{skill.description}</p>
+          <span class="capability-number" aria-hidden="true">{skill.duration}</span>
+        </article>)}
+      </div>
+    </section>
+
+    <section class="about-block listening" aria-labelledby="about-listening">
+      <h2 id="about-listening" data-framer-text="ZEoQfvVE0">{sections[2]}</h2>
+      <iframe title="What I've been listening to" src="https://open.spotify.com/embed/playlist/1vXQRDkvGUoKMBWvfXkd1N" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    </section>
+  </div>
+</div>
+
+<script>
+  const track = document.querySelector<HTMLElement>('#review-track')
+  if (track) {
+    const previous = document.querySelector<HTMLButtonElement>('[data-review-step="-1"]')!
+    const next = document.querySelector<HTMLButtonElement>('[data-review-step="1"]')!
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
+    function updateButtons() {
+      if (!track) return
+      previous.disabled = track.scrollLeft <= 1
+      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 1
+    }
+    for (const button of [previous, next]) {
+      button.addEventListener('click', () => {
+        const cards = track.querySelectorAll<HTMLElement>('.review')
+        const step = cards[1].offsetLeft - cards[0].offsetLeft
+        track.scrollBy({left: step * Number(button.dataset.reviewStep), behavior: reducedMotion.matches ? 'instant' : 'smooth'})
+      })
+    }
+    track.addEventListener('scroll', updateButtons, {passive:true})
+    new ResizeObserver(updateButtons).observe(track)
+    updateButtons()
+  }
+</script>
+
+<style>
+  .about-page { padding-block:80px 120px; }
+  .about-page h1 { margin:0 0 100px; text-align:center; }
+  .about-sections,.about-bio,.about-block { display:grid; }
+  .about-sections { gap:80px; }
+  .about-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; align-items:start; }
+  .about-portrait { display:block; width:100%; height:460px; object-fit:cover; border-radius:16px; }
+  .about-bio { gap:36px; }
+  .about-bio p,.about-philosophy,.about-block h2,.capability-grid h3,.capability-grid p { margin:0; color:var(--fg); }
+  .about-block { gap:28px; min-width:0; }
+  .about-block h2 { font-family:"DM Sans",sans-serif; font-size:var(--framer-size); }
+  .review-track { position:relative; display:grid; grid-auto-flow:column; grid-auto-columns:353px; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
+  .review-track::-webkit-scrollbar { display:none; }
+  .review { display:flex; flex-direction:column; scroll-snap-align:start; }
+  .review-number { color:var(--muted); padding:8px 0 20px; border-bottom:1px solid var(--switch); margin-bottom:24px; }
+  .review figure { display:flex; flex:1; flex-direction:column; justify-content:space-between; gap:40px; min-height:580px; margin:0; padding:32px 24px 24px; background:var(--switch); border-radius:12px; }
+  .review blockquote { margin:0; color:var(--fg); }
+  .review figcaption { display:flex; align-items:center; gap:14px; line-height:1.35; }
+  .review figcaption img { flex:none; border-radius:50%; object-fit:cover; }
+  .review-company { display:block; color:var(--muted); margin-top:4px; font-size:14px; }
+  .review-actions { display:flex; justify-content:flex-end; gap:8px; }
+  .review-actions button { border:0; width:67px; height:67px; border-radius:50%; background:var(--fg); color:var(--bg); font-size:24px; }
+  .review-actions button:disabled { opacity:.35; cursor:default; }
+  .capability-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+  .capability-grid article { display:flex; flex-direction:column; padding:30px; border:1px solid var(--switch); border-radius:16px; transition:transform .25s,box-shadow .25s,border-color .25s; }
+  .capability-grid h3 { margin-top:20px; }
+  .capability-grid p { margin:16px 0 20px; color:var(--muted); }
+  .capability-icon { display:grid; place-items:center; width:52px; height:52px; border-radius:14px; background:var(--switch); }
+  .capability-icon span { width:31px; height:31px; background:var(--fg); mask-size:contain; mask-position:center; mask-repeat:no-repeat; }
+  .capability-number { margin-top:auto; color:var(--token-cf7f1a36-59eb-4338-bfcc-22f5e0ac8819); font:14px/1.4 "DM Mono",monospace; }
+  .listening iframe { width:100%; border:0; border-radius:12px; }
+  @media (hover:hover) and (prefers-reduced-motion:no-preference) {
+    .capability-grid article:hover { transform:translateY(-8px); box-shadow:0 12px 20px rgba(129,133,140,.18); border-color:rgba(184,184,184,.28); }
+  }
+  @media (810px <= width < 1200px) {
+    .about-sections { gap:40px; }
+    .about-intro { gap:28px; }
+    .about-portrait { height:450px; }
+    .capability-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .reviews,.capabilities { gap:64px; }
+    .review-track { grid-auto-columns:calc((100% - 16px) / 2); }
+    .review-actions { display:none; }
+  }
+  @media (width < 810px) {
+    .about-page { padding-block:50px 100px; }
+    .about-page h1 { margin-bottom:64px; }
+    .about-sections { gap:36px; }
+    .about-intro,.capability-grid { grid-template-columns:1fr; }
+    .about-portrait { height:443px; }
+    .reviews,.capabilities { padding-block:40px; }
+    .review-track { display:grid; grid-auto-flow:row; grid-auto-columns:auto; gap:20px; overflow:visible; }
+    .review-number,.review-actions { display:none; }
+    .review figure { min-height:380px; }
+    .listening { gap:20px; }
+  }
+</style>

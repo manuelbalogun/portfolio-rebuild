@@ -2,6 +2,7 @@
 import Layout from '../components/Layout.astro'
 import Cards from '../components/Cards.astro'
 import IntroMark from '../components/IntroMark.astro'
+import AboutPage from '../components/AboutPage.astro'
 import { asset, rich, work, writing } from '../lib/content'
 import pages from '../data/pages.json'
 import supplemental from '../data/supplemental.json'
@@ -48,11 +49,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     <div class="archive"><section class="archive-hero"><h1 data-framer-text="QI9b8UKJ4">{title}</h1><IntroMark /></section>
     <Cards items={route === '/work' ? work : writing} kind={route.slice(1)} /></div>
   </>}
-  {route === '/about' && <section class="detail"><h1>{title}</h1>
-    {page.images[0] && <img src={asset(page.images[0][1])} alt="Ayodeji Balogun" style="width:min(100%,360px)" />}
-    <div class="prose">{extra?.filter(t => !['EMAIL','LINKEDIN','INSTAGRAM'].includes(t.text)).map(t => t.heading ? <h2>{t.text}</h2> : <p>{t.text}</p>)}</div>
-    <iframe title="What I've been listening to" src="https://open.spotify.com/embed/playlist/1vXQRDkvGUoKMBWvfXkd1N" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-  </section>}
+  {route === '/about' && <AboutPage />}
   {(route === '/contact' || route === '/history' || route === '/404') && <section class="detail"><h1>{title}</h1>
     <div class="prose">{route === '/history' && extra?.filter(t => !['EMAIL','LINKEDIN','INSTAGRAM'].includes(t.text)).map(t => t.heading ? <h2>{t.text}</h2> : <p>{t.text}</p>)}</div>
     {route === '/404' && <p><a href="/work">See my work</a></p>}
