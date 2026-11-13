@@ -50,9 +50,12 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     <Cards items={route === '/work' ? work : writing} kind={route.slice(1)} /></div>
   </>}
   {route === '/about' && <AboutPage />}
-  {(route === '/contact' || route === '/history' || route === '/404') && <section class="detail"><h1>{title}</h1>
+  {route === '/404' && <section class="not-found">
+    <h1 data-framer-text="b15kavnK2">{title}</h1>
+    <p data-framer-text="LcnP3gp7F">Ooops! How did we get here? See my <a data-framer-link="Gs1F4qtm8" href="/work">work</a>.</p>
+  </section>}
+  {(route === '/contact' || route === '/history') && <section class="detail"><h1>{title}</h1>
     <div class="prose">{route === '/history' && extra?.filter(t => !['EMAIL','LINKEDIN','INSTAGRAM'].includes(t.text)).map(t => t.heading ? <h2>{t.text}</h2> : <p>{t.text}</p>)}</div>
-    {route === '/404' && <p><a href="/work">See my work</a></p>}
     {route === '/contact' && <p><a href="mailto:manuelbalogun@gmail.com">Email me at manuelbalogun@gmail.com</a></p>}
   </section>}
   {f && <article class="detail">
@@ -84,6 +87,11 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   }
 </script>
 <style>
+  .not-found { min-height:90vh; padding:80px 0; text-align:center; }
+  .not-found h1 { margin:0 0 10px; }
+  .not-found p { margin:0; }
+  @media (width < 1200px) { .not-found { min-height:80vh; } }
+  @media (width < 810px) { .not-found { padding:50px 0; } }
   .detail h1[data-framer-text] { font-size: var(--framer-size); }
   .article-title { text-align:center; }
   iframe { width:100%; border:0; border-radius:8px; }

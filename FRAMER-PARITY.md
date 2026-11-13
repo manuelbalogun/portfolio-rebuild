@@ -1,0 +1,44 @@
+# Framer parity checklist
+
+Use the published Framer site and its current layer definitions as the reference. Work through this queue without waiting for another page request. Compare at 390, 810 and 1200 px in both themes. Check visual layout, hidden layers, media, links, motion and keyboard/touch behavior where applicable. Mark a route complete only after its browser checks pass on the Vercel preview.
+
+## Shared components
+
+- [ ] Verify the sticky headers, phone menu, theme persistence, footer ticker and focus/reduced-motion behavior.
+- [ ] Compare project and writing cards, hover states and the phone-only 15-word/three-line cap.
+- [ ] Check shared typography, token resolution, horizontal alignment and breakpoint boundaries.
+
+## Static routes
+
+- [ ] `/` — verify hero typography and portrait motion, scroll cue and section spacing.
+- [ ] `/about` — implementation shipped. Check portrait and bio alignment, testimonial controls, skills grid and Spotify across widths.
+- [ ] `/work` — compare card order, gutters, captions, overlays and links.
+- [ ] `/writing` — compare title/date rows, separators, spacing and hover states.
+- [ ] `/history` — rebuild the chronology and tools components from the Framer definitions.
+- [ ] `/contact` — rebuild the form, field states and social links. Verify the delivery integration before enabling submission.
+- [ ] `/404` — match the original typography, viewport spacing and inline Work link. Verify an unknown route returns HTTP 404.
+
+## Project detail routes
+
+- [ ] `/work/better`
+- [ ] `/work/fanndrop-wallet`
+- [ ] `/work/fanndrop-create`
+- [ ] `/work/blish-pay`
+- [ ] `/work/upace`
+
+Check each route's content and media order, visibility, responsive layout, playback and Read Next links. Keep the hidden BlishPay FigJam embed out.
+
+## Article detail routes
+
+- [ ] `/writing/as-ai-makes-creation-easier-taste-becomes-everything`
+- [ ] `/writing/navigating-friction-with-stakeholders-as-a-designer`
+- [ ] `/writing/understanding-onboarding-in-product-design`
+- [ ] `/writing/your-marketing-team-shouldn-t-need-permission-to-move`
+
+Check title and metadata, hero media, rich text and related-post ordering on each route.
+
+## Release checks
+
+- [ ] Build all 16 routes and check internal links, assets and metadata.
+- [ ] Confirm the published Vercel preview and record remaining differences or external blockers.
+- [ ] Leave domain cutover for review. The draft-only Framer Education page is outside the public route list.
