@@ -1,0 +1,84 @@
+{
+  "jobs": [
+    {
+      "title": "Senior Product Designer",
+      "company": "FannDrop",
+      "date": "Nov 2025 - Present",
+      "description": "Worked closely with designers and engineers to design and launch Nigeria’s  first ‘social music’ app, helping upcoming artistes and  creators get the support they need to kickstart their careers."
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Andela",
+      "date": "Nov 2022 - Oct 2025",
+      "description": "I collaborated with diverse organisations through Andela's pipeline to optimise product interfaces and enhance user experiences by aligning design solutions with both business objectives and user needs."
+    },
+    {
+      "title": "Senior User Interface Designer",
+      "company": "MINWO Inc.",
+      "date": "Aug 2020 - Oct 2022",
+      "description": "As a founding designer, I led the design of the core web  application, laying the foundation for a  robust B2B product that helps governments and other  organisations manage their communities of SMEs."
+    },
+    {
+      "title": "Web Designer",
+      "company": "TinklingD",
+      "date": "Jan 2017 - Dec 2018",
+      "description": "Delivered digital solutions such as e-commerce websites, landing pages, marketing campaigns, and more, that enabled clients to achieve improved sales, customer interaction and online visibility."
+    }
+  ],
+  "tools": [
+    {
+      "title": "Figma",
+      "description": "I craft seamless experiences using Figma everyday.",
+      "duration": "01",
+      "iconMode": "image",
+      "icon": "⚙️",
+      "iconImage": "data:framer/asset-reference,7WnlFjJPoXhcE4g03PTtFHj5e4Y.svg?originalFilename=figma-icon.svg&width=1667&height=2500",
+      "keepColors": false
+    },
+    {
+      "title": "Framer",
+      "description": "I create interactive websites through Framer daily.",
+      "duration": "02",
+      "iconMode": "image",
+      "icon": "⚡",
+      "iconImage": "data:framer/asset-reference,ADH6EGK7VN9Lk2iYCOFXbJ1PDA.svg?originalFilename=framer.svg&width=256&height=384",
+      "keepColors": false
+    },
+    {
+      "title": "Webflow",
+      "description": "I bring polished websites to life with Webflow.",
+      "duration": "03",
+      "iconMode": "image",
+      "icon": "🔗",
+      "iconImage": "data:framer/asset-reference,o1KmE7BTzHcViNsbUYnvAd9tJHU.svg?originalFilename=webflow.svg&width=1080&height=674",
+      "keepColors": false
+    },
+    {
+      "title": "Claude",
+      "description": "I turn rough thoughts into clarity with Claude.",
+      "duration": "04",
+      "iconMode": "image",
+      "icon": "📈",
+      "iconImage": "data:framer/asset-reference,jJwE7CQW5x3YCYIvjvloQBVWlFM.svg?originalFilename=claude.svg&width=24&height=24",
+      "keepColors": false
+    },
+    {
+      "title": "Mobbin",
+      "description": "I learn from the best through Mobbin daily.",
+      "duration": "05",
+      "iconMode": "image",
+      "icon": "👥",
+      "iconImage": "data:framer/asset-reference,j1rs8edhfAtwBZKF3Oinq1U5N4M.svg?originalFilename=mobbin.svg&width=139&height=64",
+      "keepColors": false
+    },
+    {
+      "title": "VSCode",
+      "description": "I bridge design and development with VS Code.",
+      "duration": "06",
+      "iconMode": "image",
+      "icon": "🛡️",
+      "iconImage": "data:framer/asset-reference,kmZtRtHBC6OmiGx9gfmhqP6ibc.svg?originalFilename=visual-studio-code.svg&width=100&height=100",
+      "keepColors": false
+    }
+  ]
+}

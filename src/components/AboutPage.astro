@@ -1,5 +1,6 @@
 ---
 import content from '../data/about.json'
+import ProgramGrid from './ProgramGrid.astro'
 import { asset } from '../lib/content'
 
 const { heading, bio, closing, sections, portrait, reviews, skills } = content
@@ -41,14 +42,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
 
     <section class="about-block capabilities" aria-labelledby="about-capabilities">
       <h2 id="about-capabilities" data-framer-text="ZEoQfvVE0">{sections[1]}</h2>
-      <div class="capability-grid">
-        {skills.map(skill => <article>
-          <span class="capability-icon" aria-hidden="true"><span style={{maskImage: `url("${asset(skill.iconImage)}")`}}></span></span>
-          <h3 data-framer-text="CzIaZeG1b">{skill.title}</h3>
-          <p data-framer-text="LEAww0nCS">{skill.description}</p>
-          <span class="capability-number" aria-hidden="true">{skill.duration}</span>
-        </article>)}
-      </div>
+      <ProgramGrid programs={skills} />
     </section>
 
     <section class="about-block listening" aria-labelledby="about-listening">
@@ -90,7 +84,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   .about-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; align-items:start; }
   .about-portrait { display:block; width:100%; height:460px; object-fit:cover; border-radius:16px; }
   .about-bio { gap:36px; }
-  .about-bio p,.about-philosophy,.about-block h2,.capability-grid h3,.capability-grid p { margin:0; color:var(--fg); }
+  .about-bio p,.about-philosophy,.about-block h2 { margin:0; color:var(--fg); }
   .about-block { gap:28px; min-width:0; }
   .about-block h2 { font-family:"DM Sans",sans-serif; font-size:var(--framer-size); }
   .review-track { position:relative; display:grid; grid-auto-flow:column; grid-auto-columns:353px; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
@@ -105,22 +99,11 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   .review-actions { display:flex; justify-content:flex-end; gap:8px; }
   .review-actions button { border:0; width:67px; height:67px; border-radius:50%; background:var(--fg); color:var(--bg); font-size:24px; }
   .review-actions button:disabled { opacity:.35; cursor:default; }
-  .capability-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
-  .capability-grid article { display:flex; flex-direction:column; padding:30px; border:1px solid var(--switch); border-radius:16px; transition:transform .25s,box-shadow .25s,border-color .25s; }
-  .capability-grid h3 { margin-top:20px; }
-  .capability-grid p { margin:16px 0 20px; color:var(--muted); }
-  .capability-icon { display:grid; place-items:center; width:52px; height:52px; border-radius:14px; background:var(--switch); }
-  .capability-icon span { width:31px; height:31px; background:var(--fg); mask-size:contain; mask-position:center; mask-repeat:no-repeat; }
-  .capability-number { margin-top:auto; color:var(--token-cf7f1a36-59eb-4338-bfcc-22f5e0ac8819); font:14px/1.4 "DM Mono",monospace; }
   .listening iframe { width:100%; border:0; border-radius:12px; }
-  @media (hover:hover) and (prefers-reduced-motion:no-preference) {
-    .capability-grid article:hover { transform:translateY(-8px); box-shadow:0 12px 20px rgba(129,133,140,.18); border-color:rgba(184,184,184,.28); }
-  }
   @media (810px <= width < 1200px) {
     .about-sections { gap:40px; }
     .about-intro { gap:28px; }
     .about-portrait { height:450px; }
-    .capability-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
     .reviews,.capabilities { gap:64px; }
     .review-track { grid-auto-columns:calc((100% - 16px) / 2); }
     .review-actions { display:none; }
@@ -129,7 +112,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
     .about-page { padding-block:50px 100px; }
     .about-page h1 { margin-bottom:64px; }
     .about-sections { gap:36px; }
-    .about-intro,.capability-grid { grid-template-columns:1fr; }
+    .about-intro { grid-template-columns:1fr; }
     .about-portrait { height:443px; }
     .reviews,.capabilities { padding-block:40px; }
     .review-track { display:grid; grid-auto-flow:row; grid-auto-columns:auto; gap:20px; overflow:visible; }

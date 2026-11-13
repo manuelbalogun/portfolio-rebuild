@@ -1,0 +1,60 @@
+<div class="contact-page">
+  <h1 data-framer-text="QI9b8UKJ4">CONTACT</h1>
+  <div class="contact-grid">
+    <div class="contact-intro">
+      <p data-framer-text="LcnP3gp7F">Are you building the next big thing? Or you just want to say hello? Send me an email or fill this quick form.</p>
+      <div>
+        <h2 data-framer-text="ynp2uU0R9">Connect with me:</h2>
+        <div class="contact-links" data-framer-text="LEAww0nCS">
+          <a data-framer-link="Gs1F4qtm8" href="mailto:manuelbalogun@gmail.com">Email</a><span aria-hidden="true">•</span>
+          <a data-framer-link="Gs1F4qtm8" href="https://linkedin.com/in/dejistudio">LinkedIn</a><span aria-hidden="true">•</span>
+          <a data-framer-link="Gs1F4qtm8" href="https://instagram.com/dejistudio">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <form id="contact-form" aria-describedby="contact-delivery">
+      <div class="contact-fields">
+        <input aria-label="Name" name="Name" autocomplete="name" placeholder="Ayodeji Balogun" required />
+        <input aria-label="Email" name="Email" type="email" autocomplete="email" placeholder="manuelbalogun@gmail.com" required />
+      </div>
+      <textarea aria-label="Message" name="Message" placeholder="Hey Dèjì! I..." required></textarea>
+      <button type="submit" disabled>Open email draft ↗</button>
+      <p id="contact-delivery" data-framer-text="JdFj7OAPm">This opens your email app with your message ready to send.</p>
+    </form>
+  </div>
+</div>
+<script>
+  const form = document.querySelector<HTMLFormElement>('#contact-form')
+  if (form) {
+    form.querySelector<HTMLButtonElement>('button')!.disabled = false
+    form.addEventListener('submit', event => {
+      event.preventDefault()
+      const fields = new FormData(form)
+      const subject = encodeURIComponent('Portfolio enquiry from ' + fields.get('Name'))
+      const body = encodeURIComponent(fields.get('Message') + '\n\nFrom: ' + fields.get('Email'))
+      window.location.href = 'mailto:manuelbalogun@gmail.com?subject=' + subject + '&body=' + body
+    })
+  }
+</script>
+<style>
+  .contact-page { padding-block:80px 280px; }
+  h1 { margin:0 0 100px; text-align:center; }
+  .contact-grid,.contact-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; }
+  .contact-intro,form { display:grid; align-content:start; gap:38px; }
+  h2,p { margin:0; }
+  .contact-links { display:flex; gap:20px; flex-wrap:wrap; margin-top:8px; }
+  form,.contact-fields { gap:20px; }
+  input,textarea { width:100%; border:1px solid transparent; border-radius:8px; padding:12px; background:var(--switch); color:var(--fg); font:400 14px/1.1 "DM Sans",sans-serif; }
+  input { height:40px; }
+  textarea { min-height:150px; resize:vertical; line-height:1.7; }
+  input::placeholder,textarea::placeholder { color:var(--muted); }
+  input:focus,textarea:focus { outline:1px solid var(--muted); }
+  button { min-height:55px; border:0; border-radius:8px; background:var(--fg); color:var(--bg); }
+  #contact-delivery { color:var(--muted); }
+  @media (width < 810px) {
+    .contact-page { padding-block:50px 100px; }
+    h1 { margin-bottom:64px; }
+    .contact-grid { grid-template-columns:1fr; }
+    .contact-intro > p { font-size:16px; line-height:1.8; }
+  }
+</style>

@@ -3,9 +3,10 @@ import Layout from '../components/Layout.astro'
 import Cards from '../components/Cards.astro'
 import IntroMark from '../components/IntroMark.astro'
 import AboutPage from '../components/AboutPage.astro'
+import HistoryPage from '../components/HistoryPage.astro'
+import ContactPage from '../components/ContactPage.astro'
 import { asset, rich, work, writing } from '../lib/content'
 import pages from '../data/pages.json'
-import supplemental from '../data/supplemental.json'
 
 export function getStaticPaths() {
   return [
@@ -27,7 +28,6 @@ const sections = [
   'Content 4', 'Desktop Video 2', 'Image 4', 'Image 10',
   'Content 5', 'Desktop Video 3', 'Image 5', 'Image 6',
 ]
-const extra = route ? supplemental[route] : null
 const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
 ---
 <Layout title={title} description={f?.['Archive Description Full']}>
@@ -54,10 +54,8 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     <h1 data-framer-text="b15kavnK2">{title}</h1>
     <p data-framer-text="LcnP3gp7F">Ooops! How did we get here? See my <a data-framer-link="Gs1F4qtm8" href="/work">work</a>.</p>
   </section>}
-  {(route === '/contact' || route === '/history') && <section class="detail"><h1>{title}</h1>
-    <div class="prose">{route === '/history' && extra?.filter(t => !['EMAIL','LINKEDIN','INSTAGRAM'].includes(t.text)).map(t => t.heading ? <h2>{t.text}</h2> : <p>{t.text}</p>)}</div>
-    {route === '/contact' && <p><a href="mailto:manuelbalogun@gmail.com">Email me at manuelbalogun@gmail.com</a></p>}
-  </section>}
+  {route === '/history' && <HistoryPage />}
+  {route === '/contact' && <ContactPage />}
   {f && <article class="detail">
     <h1 class:list={[{"article-title": !item.work}]} data-framer-text="jzelyT245">{title}</h1>
     {item.work && <div class="case-intro"><dl>{['Industry','Team','Scope','Date'].filter(k => f[k]).map(k => <div><dt>{k}</dt><dd>{f[k]}</dd></div>)}</dl>

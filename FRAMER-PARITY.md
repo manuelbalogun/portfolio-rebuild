@@ -14,8 +14,8 @@ Use the published Framer site and its current layer definitions as the reference
 - [ ] `/about` — implementation shipped. Check portrait and bio alignment, testimonial controls, skills grid and Spotify across widths.
 - [ ] `/work` — compare card order, gutters, captions, overlays and links.
 - [ ] `/writing` — compare title/date rows, separators, spacing and hover states.
-- [ ] `/history` — rebuild the chronology and tools components from the Framer definitions.
-- [ ] `/contact` — rebuild the form, field states and social links. Verify the delivery integration before enabling submission.
+- [ ] `/history` — chronology and tools components rebuilt from the Framer definitions. Browser comparison pending.
+- [ ] `/contact` — form layout and social links rebuilt. The form opens an email draft while direct delivery is unconfigured.
 - [ ] `/404` — match the original typography, viewport spacing and inline Work link. Verify an unknown route returns HTTP 404.
 
 ## Project detail routes
