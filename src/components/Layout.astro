@@ -1,5 +1,6 @@
 ---
 import '../framer.generated.css'
+import SocialTicker from './SocialTicker.astro'
 const { title, description } = Astro.props
 const links = ['about','work','history','writing','contact']
 const resume = 'https://drive.google.com/file/d/1AI8kH_4PX4sk9ctK2D1KClXD8ojAzzww/view'
@@ -17,7 +18,7 @@ const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.7
 </div></header>
 <dialog id="phone-menu" aria-label="Mobile menu">
 <div class="header-row">
-<button type="button" class="menu-button close" aria-label="Close menu"><svg width="34" height="24" viewBox="0 0 34 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 3l18 18M26 3L8 21"/></svg></button>
+<button type="button" class="menu-button close" aria-label="Close menu"><svg width="34" height="24" viewBox="0 0 34 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 3L26 21"/><path d="M0 12L15 12" opacity="0"/><path d="M8 21L26 3"/></svg></button>
 <a class="logo" href="/" aria-label="Homepage"><svg width="28" height="35" viewBox="0 0 28 35" aria-hidden="true"><path fill="currentColor" d={mark}/></svg></a>
 <button type="button" class="switch" role="switch" aria-label="Dark mode" aria-checked="false" data-theme-button><span></span></button>
 </div>
@@ -25,16 +26,41 @@ const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.7
 <div class="phone-contact">{socials.map(([label,href]) => <a href={href}>{label}</a>)}</div>
 </dialog>
 <main><slot/></main>
-<footer class="site-footer">{socials.map(([label,href]) => <a href={href}>{label}</a>)}</footer>
+<SocialTicker links={socials} />
 <script>
 const menu = document.querySelector<HTMLDialogElement>('#phone-menu')!
 const button = document.querySelector<HTMLButtonElement>('.site-header .menu-button')!
+const closeButton = menu.querySelector<HTMLButtonElement>('.close')!
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
+function animateMenuIcon(opening: boolean) {
+    if (reduced.matches) return
+    const paths = closeButton.querySelectorAll('path')
+    const positions = [
+        ['path("M0 2L34 2")', 'path("M8 3L26 21")'],
+        ['path("M0 22L25 22")', 'path("M8 21L26 3")'],
+    ]
+    const options = {duration:180, easing:'ease-in-out', direction:opening ? 'normal' : 'reverse', fill:'both'} as const
+    paths.forEach(path => path.getAnimations().forEach(animation => animation.cancel()))
+    paths[0].animate(positions[0].map(d => ({d})), options)
+    paths[1].animate([{opacity:1}, {opacity:0}], options)
+    return paths[2].animate(positions[1].map(d => ({d})), options)
+}
 button.addEventListener('click', () => {
     menu.showModal()
     button.setAttribute('aria-expanded', 'true')
     document.body.classList.add('menu-open')
+    animateMenuIcon(true)
 })
-menu.querySelector('.close')?.addEventListener('click', () => menu.close())
+closeButton.addEventListener('click', async () => {
+    if (closeButton.disabled) return
+    closeButton.disabled = true
+    try { await animateMenuIcon(false)?.finished } catch (error) {
+        if (!(error instanceof DOMException && error.name === 'AbortError')) throw error
+    } finally {
+        closeButton.disabled = false
+        if (menu.open) menu.close()
+    }
+})
 menu.addEventListener('close', () => {
     button.setAttribute('aria-expanded', 'false')
     document.body.classList.remove('menu-open')

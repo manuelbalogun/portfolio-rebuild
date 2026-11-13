@@ -1,0 +1,66 @@
+---
+const { links } = Astro.props
+---
+<footer class="social-ticker" aria-label="Contact and social links">
+  <div class="social-track">
+    {[false, true].map(copy => <div class="social-group" aria-hidden={copy ? 'true' : undefined}>
+      {links.map(([label, href]) => <>
+        <a href={href} target="_blank" rel="noopener noreferrer" tabindex={copy ? -1 : undefined}
+          data-framer-text="eplj_ARWz" data-framer-link="dZiFtvfP3">{label.toUpperCase()}</a>
+        <svg viewBox="0 0 56 56" width="56" height="56" aria-hidden="true"><path fill="currentColor" d="M23.019 1C37.754 1 49.699 12.945 49.699 27.68S37.754 54.36 23.019 54.36C17.663 54.369 12.429 52.757 8.005 49.737C5.438 47.987 5.533 44.407 7.177 41.771C9.813 37.545 11.206 32.662 11.198 27.681C11.206 22.7 9.813 17.816 7.178 13.589C5.534 10.952 5.438 7.373 8.006 5.622C12.43 2.603 17.663 .991 23.019 1Z"/></svg>
+      </>)}
+    </div>)}
+  </div>
+</footer>
+
+<script>
+  const ticker = document.querySelector<HTMLElement>('.social-ticker')!
+  const track = ticker.querySelector<HTMLElement>('.social-track')!
+  const group = track.firstElementChild as HTMLElement
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
+  let animation: Animation | undefined
+  let pointerInside = false
+  const sync = () => {
+    const focused = ticker.contains(document.activeElement)
+    ticker.classList.toggle('keyboard-active', focused)
+    if (animation) {
+      animation.playbackRate = pointerInside ? 0.3 : 1
+      if (focused) animation.pause()
+      else animation.play()
+    }
+  }
+  function measure() {
+    const previous = animation?.effect?.getComputedTiming().progress ?? 0
+    animation?.cancel()
+    animation = undefined
+    const width = group.getBoundingClientRect().width
+    if (reducedMotion.matches || !width) return
+    animation = track.animate([{transform:'translateX(0)'},{transform:`translateX(-${width}px)`}],
+      {duration: width * 10, iterations: Infinity})
+    animation.currentTime = previous * width * 10
+    sync()
+  }
+  new ResizeObserver(measure).observe(group)
+  reducedMotion.addEventListener('change', measure)
+  ticker.addEventListener('mouseenter', () => { pointerInside = true; sync() })
+  ticker.addEventListener('mouseleave', () => { pointerInside = false; sync() })
+  ticker.addEventListener('focusin', sync)
+  ticker.addEventListener('focusout', () => requestAnimationFrame(sync))
+</script>
+
+<style>
+  .social-ticker { height: 300px; width: 100%; overflow: hidden; display: grid; align-items: end; }
+  .social-track, .social-group { width: max-content; display: flex; align-items: center; }
+  .social-group { gap: 60px; padding-inline: 30px; }
+  .social-group a { white-space: nowrap; }
+  .social-group svg { color: var(--switch); flex: none; }
+  .keyboard-active { overflow-x: auto; }
+  .keyboard-active .social-track { transform: none !important; }
+  .keyboard-active [aria-hidden="true"].social-group { display: none; }
+  @media (810px <= width < 1200px) { .social-ticker { height: 250px; } }
+  @media (width < 810px) { .social-ticker { height: 200px; } }
+  @media (prefers-reduced-motion: reduce) {
+    .social-ticker { overflow-x: auto; }
+    .social-group[aria-hidden="true"] { display: none; }
+  }
+</style>

@@ -18,7 +18,14 @@ const route = page?.path
 const f = item?.fields
 const title = f?.['Project Title'] ?? f?.Title ?? (route === '/' ? 'Home' : page?.texts[0]?.text ?? 'Portfolio')
 const related = item?.work && work.filter(x => f.Works?.includes(x.id))
-const sections = f && Object.keys(f).filter(k => /^(Content \d|Image( \d+)?|Video( \(Android\))?|Desktop Video( \d+)?)$/.test(k))
+// The Work template orders the visible layers independently of the CMS field order.
+const sections = [
+  'Content 1', 'Desktop Video', 'Video', 'Video caption', 'Video (Android)', 'Image', 'Image 7',
+  'Content 2', 'Notion Embed', 'Image 2', 'Image 8',
+  'Content 3', 'Image 3', 'Image 9',
+  'Content 4', 'Desktop Video 2', 'Image 4', 'Image 10',
+  'Content 5', 'Desktop Video 3', 'Image 5', 'Image 6',
+]
 const extra = route ? supplemental[route] : null
 const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
 ---
@@ -28,7 +35,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
       <p class="hero-eyebrow" data-framer-text="eOtSdnPmc">{page.texts[0].text}</p>
       <div class="hero-name">
         <h1 data-framer-text="b15kavnK2"><span>{page.texts[1].text}</span><span>{page.texts[2].text}</span></h1>
-        {portrait && <img src={portrait} alt="Ayodeji Balogun" width="176" height="280" fetchpriority="high" />}
+        {portrait && <img data-portrait-parallax src={portrait} alt="Ayodeji Balogun" width="176" height="280" fetchpriority="high" />}
       </div>
       <IntroMark />
       <p class="hero-summary" data-framer-text="JbPvkoGVY">{page.texts[3].text}</p>
@@ -44,6 +51,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   {route === '/about' && <section class="detail"><h1>{title}</h1>
     {page.images[0] && <img src={asset(page.images[0][1])} alt="Ayodeji Balogun" style="width:min(100%,360px)" />}
     <div class="prose">{extra?.filter(t => !['EMAIL','LINKEDIN','INSTAGRAM'].includes(t.text)).map(t => t.heading ? <h2>{t.text}</h2> : <p>{t.text}</p>)}</div>
+    <iframe title="What I've been listening to" src="https://open.spotify.com/embed/playlist/1vXQRDkvGUoKMBWvfXkd1N" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
   </section>}
   {(route === '/contact' || route === '/history' || route === '/404') && <section class="detail"><h1>{title}</h1>
     <div class="prose">{route === '/history' && extra?.filter(t => !['EMAIL','LINKEDIN','INSTAGRAM'].includes(t.text)).map(t => t.heading ? <h2>{t.text}</h2> : <p>{t.text}</p>)}</div>
@@ -51,18 +59,46 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     {route === '/contact' && <p><a href="mailto:manuelbalogun@gmail.com">Email me at manuelbalogun@gmail.com</a></p>}
   </section>}
   {f && <article class="detail">
-    <h1>{title}</h1>
-    {item.work && <><dl>{['Industry','Team','Scope','Date'].filter(k => f[k]).map(k => <div><dt>{k}</dt><dd>{f[k]}</dd></div>)}</dl>
-      <div class="prose" set:html={rich(f['Project Description'])} /></>}
+    <h1 class:list={[{"article-title": !item.work}]} data-framer-text="jzelyT245">{title}</h1>
+    {item.work && <div class="case-intro"><dl>{['Industry','Team','Scope','Date'].filter(k => f[k]).map(k => <div><dt>{k}</dt><dd>{f[k]}</dd></div>)}</dl>
+      <div class="prose" set:html={rich(f['Project Description'])} /></div>}
     {!item.work && <p>{[f.Category,f.Date?.slice(0,10)].filter(Boolean).join(' · ')}</p>}
     {asset(f['Featured Image'] ?? f.Image) && <img src={asset(f['Featured Image'] ?? f.Image)} alt="" />}
     {item.work ? <>
-      {sections.map(k => {
+      {sections.filter(k => f[k]).map(k => {
         const url=asset(f[k]);
-        return k.startsWith('Content') ? <section class="prose" set:html={rich(f[k])} /> : url && (k.includes('Video') ? <section><video src={url} controls playsinline preload="metadata"></video></section> : <section><img src={url} alt={f[k]?.alt ?? ''} loading="lazy" /></section>);
+        if (k === 'Notion Embed') return <section><iframe title="BlishPay case study notes" src="https://jolly-nannyberry-4bd.notion.site/ebd//669d487f8c594779acf948289e21de44" height="600" loading="lazy"></iframe></section>
+        if (k.startsWith('Content') || k === 'Video caption') return <section class="prose" set:html={rich(f[k])} />
+        return url && (k.includes('Video') ? <section><video src={url} controls playsinline preload="metadata"></video></section> : <section><img src={url} alt={f[k]?.alt ?? ''} loading="lazy" /></section>)
       })}
-      {['Notion Embed','Figjam Embed'].filter(k => f[k]?.href).map(k => <p><a href={f[k].href}>{k.split(' ')[0]}</a></p>)}
-      <h2>Read next</h2><a data-framer-link="LrU_WZXZ4" href="/work">View all</a><Cards items={related} related />
-    </> : <><div class="prose" set:html={rich(f.Quote)} /><div class="prose" set:html={rich(f.Content)} /><h2>Recent posts</h2><Cards items={writing.filter(x=>x.id!==item.id).slice(0,2)} kind="writing" /></>}
+      <section class="related"><div class="related-heading"><h2 data-framer-text="xocPJXmc6">READ NEXT</h2><a data-framer-link="LrU_WZXZ4" href="/work">VIEW ALL</a></div><Cards items={related} related /></section>
+    </> : <><div class="prose" set:html={rich(f.Quote)} /><div class="prose" set:html={rich(f.Content)} /><section class="related"><div class="related-heading"><h2 data-framer-text="xocPJXmc6">RECENT POSTS</h2><a data-framer-link="LrU_WZXZ4" href="/writing">VIEW ALL POSTS</a></div><Cards items={writing.filter(x=>x.id!==item.id).slice(0,2)} kind="writing" /></section></>}
   </article>}
 </Layout>
+<script>
+  const portrait = document.querySelector<HTMLElement>('[data-portrait-parallax]')
+  if (portrait) {
+    const motion = matchMedia('(min-width: 810px) and (pointer: fine) and (prefers-reduced-motion: no-preference)')
+    window.addEventListener('pointermove', event => {
+      if (!motion.matches || event.pointerType !== 'mouse') return
+      portrait.style.translate = `${(event.clientX - innerWidth / 2) * .03}px ${(event.clientY - innerHeight / 2) * .03}px`
+    }, {passive: true})
+    motion.addEventListener('change', () => { portrait.style.translate = '' })
+  }
+</script>
+<style>
+  .detail h1[data-framer-text] { font-size: var(--framer-size); }
+  .article-title { text-align:center; }
+  iframe { width:100%; border:0; border-radius:8px; }
+  .case-intro { display:grid; grid-template-columns:minmax(160px,1fr) 2fr; gap:68px; margin-block:40px 60px; }
+  .case-intro dl { display:grid; gap:16px; margin:0; align-content:start; }
+  .case-intro .prose :global(p:first-child) { margin-top:0; }
+  .related { padding-top:100px; }
+  .related-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:64px; }
+  .related-heading h2 { margin:0; color:var(--fg); }
+  .related-heading a { font-size:14px; }
+  @media (width < 810px) {
+    .related { padding-top:32px; }
+    .case-intro { grid-template-columns:1fr; gap:24px; }
+  }
+</style>
