@@ -1,6 +1,7 @@
 ---
 import Layout from '../components/Layout.astro'
 import Cards from '../components/Cards.astro'
+import IntroMark from '../components/IntroMark.astro'
 import { asset, rich, work, writing } from '../lib/content'
 import pages from '../data/pages.json'
 import supplemental from '../data/supplemental.json'
@@ -19,16 +20,26 @@ const title = f?.['Project Title'] ?? f?.Title ?? (route === '/' ? 'Home' : page
 const related = item?.work && work.filter(x => f.Works?.includes(x.id))
 const sections = f && Object.keys(f).filter(k => /^(Content \d|Image( \d+)?|Video( \(Android\))?|Desktop Video( \d+)?)$/.test(k))
 const extra = route ? supplemental[route] : null
+const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
 ---
 <Layout title={title} description={f?.['Archive Description Full']}>
   {route === '/' && <>
-    <section class="hero"><p>{page.texts[0].text}</p><h1>{page.texts[1].text}<br/>{page.texts[2].text}</h1><p>{page.texts[3].text}</p></section>
-    <h2>Selected work</h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} />
-    <h2>Writing</h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" />
+    <section class="home-hero">
+      <p class="hero-eyebrow">{page.texts[0].text}</p>
+      <div class="hero-name">
+        <h1><span>{page.texts[1].text}</span><span>{page.texts[2].text}</span></h1>
+        {portrait && <img src={portrait} alt="Ayodeji Balogun" width="176" height="280" fetchpriority="high" />}
+      </div>
+      <IntroMark />
+      <p class="hero-summary">{page.texts[3].text}</p>
+      <a class="hero-scroll" href="#selected-work">{page.texts[4].text}</a>
+    </section>
+    <section class="home-section" id="selected-work"><h2>WORK</h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} /></section>
+    <section class="home-section"><h2>WRITING</h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
   </>}
   {(route === '/work' || route === '/writing') && <>
-    <section class="hero"><h1>{title}</h1></section>
-    <Cards items={route === '/work' ? work : writing} kind={route.slice(1)} />
+    <div class="archive"><section class="archive-hero"><h1>{title}</h1><IntroMark /></section>
+    <Cards items={route === '/work' ? work : writing} kind={route.slice(1)} /></div>
   </>}
   {route === '/about' && <section class="detail"><h1>{title}</h1>
     {page.images[0] && <img src={asset(page.images[0][1])} alt="Ayodeji Balogun" style="width:min(100%,360px)" />}
