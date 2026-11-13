@@ -20,14 +20,17 @@ export function rich(value: any): string {
     if (typeof value === 'string') return escape(value)
     if (Array.isArray(value)) return value.map(rich).join('')
     if (!value) return ''
-    let inner = rich(value.children ?? value.text ?? '')
+    let inner = rich(value.type === 'TextRun' ? value.text : value.children ?? value.text ?? '')
     if (value.type === 'TextLineBreak') return '<br>'
     if (value.type === 'TextRun') {
         if (value.bold) inner = '<strong>' + inner + '</strong>'
         if (value.italic) inner = '<em>' + inner + '</em>'
         if (value.inlineCode) inner = '<code>' + inner + '</code>'
         const href = value.link?.href
-        if (typeof href === 'string' && /^(https?:|mailto:|\/|#)/i.test(href)) inner = '<a href="' + escape(href) + '">' + inner + '</a>'
+        if (typeof href === 'string' && /^(https?:|mailto:|\/|#)/i.test(href)) {
+            const target = value.link.openInNewTab ? ' target="_blank" rel="noopener noreferrer"' : ''
+            inner = '<a href="' + escape(href) + '"' + target + '>' + inner + '</a>'
+        }
         return inner
     }
     const tag = value.tag ?? ({ TextBlockquote: 'blockquote', TextListItem: 'li', TextBulletList: 'ul', TextNumberedList: 'ol' } as Record<string,string>)[value.type]
