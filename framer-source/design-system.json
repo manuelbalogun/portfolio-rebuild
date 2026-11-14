@@ -1294,63 +1294,6 @@
       ]
     },
     {
-      "id": "sOdJ58d6E",
-      "type": "ComponentNode",
-      "name": "Content/Numbers",
-      "variables": [
-        {
-          "id": "hlLheul4g",
-          "exposeInProps": true,
-          "type": "string",
-          "name": "Amount",
-          "initialValue": "99",
-          "options": {
-            "displayTextArea": false
-          },
-          "fallbackValue": "initialValue"
-        },
-        {
-          "id": "AU80N9REc",
-          "exposeInProps": true,
-          "type": "string",
-          "name": "Title",
-          "initialValue": "Your Text Here",
-          "options": {
-            "displayTextArea": false
-          },
-          "fallbackValue": "initialValue"
-        }
-      ],
-      "variants": [
-        {
-          "id": "OQj9SWx4a",
-          "type": "FrameNode",
-          "name": "Numbers",
-          "gap": "10px",
-          "height": "auto",
-          "layout": "stack",
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "stackAlignment": "start",
-          "stackDirection": "vertical",
-          "stackDistribution": "start",
-          "stackWrapEnabled": false,
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "auto"
-        }
-      ]
-    },
-    {
       "id": "zRihCI5lY",
       "type": "ComponentNode",
       "name": "Buttons/Button",
@@ -1650,447 +1593,6 @@
             "delay": "0s"
           },
           "width": "240px"
-        }
-      ]
-    },
-    {
-      "id": "nFR6xeKG9",
-      "type": "ComponentNode",
-      "name": "Navigation/Menu",
-      "variables": [
-        {
-          "id": "lrv5q4hg8",
-          "name": "Show Resume",
-          "type": "boolean",
-          "initialValue": false,
-          "optional": false
-        }
-      ],
-      "variants": [
-        {
-          "id": "whwXGB_s1",
-          "type": "FrameNode",
-          "name": "Menu Open",
-          "constraintsLocked": true,
-          "fill": "var(--token-b243fa83-280c-408f-875b-746794890bfe)",
-          "gap": "20px",
-          "height": "auto",
-          "htmlTag": "nav",
-          "layout": "stack",
-          "overflow": "hidden",
-          "padding": "8px 10px 12px 10px",
-          "paddingBottom": "12px",
-          "paddingLeft": "10px",
-          "paddingRight": "10px",
-          "paddingTop": "8px",
-          "radius": "8px",
-          "radiusBottomLeft": "8px",
-          "radiusBottomRight": "8px",
-          "radiusTopLeft": "8px",
-          "radiusTopRight": "8px",
-          "stackAlignment": "start",
-          "stackDirection": "vertical",
-          "stackDistribution": "start",
-          "stackWrapEnabled": false,
-          "transition": {
-            "type": "spring",
-            "stiffness": 400,
-            "damping": 30,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "auto"
-        },
-        {
-          "id": "MJWrzIFTL",
-          "type": "FrameNode",
-          "name": "Menu Closed",
-          "constraintsLocked": true,
-          "fill": "var(--token-b243fa83-280c-408f-875b-746794890bfe)",
-          "gap": "20px",
-          "height": "50px",
-          "htmlTag": "nav",
-          "layout": "stack",
-          "left": "330px",
-          "overflow": "hidden",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "radius": "8px",
-          "radiusBottomLeft": "8px",
-          "radiusBottomRight": "8px",
-          "radiusTopLeft": "8px",
-          "radiusTopRight": "8px",
-          "stackAlignment": "start",
-          "stackDirection": "vertical",
-          "stackDistribution": "start",
-          "stackWrapEnabled": false,
-          "top": "0px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 400,
-            "damping": 30,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "40px"
-        }
-      ]
-    },
-    {
-      "id": "RMEb2rMaN",
-      "type": "ComponentNode",
-      "name": "Navigation/Menu Burger",
-      "variables": [
-        {
-          "id": "seqedYYSX",
-          "exposeInProps": true,
-          "type": "eventhandler",
-          "name": "Tap"
-        }
-      ],
-      "variants": [
-        {
-          "id": "hxLwb7RHp",
-          "type": "FrameNode",
-          "name": "Menu Burger",
-          "gap": "10px",
-          "height": "49.6px",
-          "layout": "stack",
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "auto"
-        },
-        {
-          "id": "eqQzNdDqI",
-          "type": "FrameNode",
-          "name": "Menu Burger",
-          "gesture": "hover",
-          "gap": "10px",
-          "height": "49px",
-          "layout": "stack",
-          "left": "0px",
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "top": "90px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "auto"
-        },
-        {
-          "id": "usgfcfQia",
-          "type": "FrameNode",
-          "name": "Menu Burger Close",
-          "gap": "10px",
-          "height": "49.6px",
-          "layout": "stack",
-          "left": "140px",
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "top": "0px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "auto"
-        },
-        {
-          "id": "YysSYSgZv",
-          "type": "FrameNode",
-          "name": "Menu Burger Close",
-          "gesture": "hover",
-          "gap": "10px",
-          "height": "49px",
-          "layout": "stack",
-          "left": "140px",
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "top": "90px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "auto"
-        }
-      ]
-    },
-    {
-      "id": "m01H6b2GV",
-      "type": "ComponentNode",
-      "name": "Buttons/Button CocoBasic",
-      "variables": [
-        {
-          "id": "nF7ayydAH",
-          "exposeInProps": true,
-          "type": "link",
-          "name": "Link"
-        },
-        {
-          "id": "L6sgmO3Wj",
-          "exposeInProps": true,
-          "type": "boolean",
-          "name": "New Tab",
-          "initialValue": false
-        },
-        {
-          "id": "WER6zK6AJ",
-          "exposeInProps": true,
-          "type": "string",
-          "name": "Title",
-          "initialValue": "Title",
-          "options": {
-            "displayTextArea": false
-          },
-          "fallbackValue": "initialValue"
-        },
-        {
-          "id": "oPPvRVjNa",
-          "exposeInProps": true,
-          "type": "color",
-          "name": "Main Title Color",
-          "initialValue": "var(--token-6f16ebfe-5b29-4421-be70-dd3b31451ce2, rgb(255, 255, 255)) /* {\"name\":\"Main Light 100%\"} */"
-        },
-        {
-          "id": "LAY2dqF4k",
-          "exposeInProps": true,
-          "type": "color",
-          "name": "Main BG Color",
-          "initialValue": "var(--token-4724c72d-5fe6-46a9-889f-664e959c9af4, rgb(34, 34, 34)) /* {\"name\":\"Main Dark 100%\"} */"
-        },
-        {
-          "id": "gJtx4y_sc",
-          "exposeInProps": true,
-          "type": "color",
-          "name": "Hover Title Color",
-          "initialValue": "var(--token-6f16ebfe-5b29-4421-be70-dd3b31451ce2, rgb(255, 255, 255)) /* {\"name\":\"Main Light 100%\"} */"
-        },
-        {
-          "id": "YrtOUhNGH",
-          "exposeInProps": true,
-          "type": "color",
-          "name": "Hover BG Color",
-          "initialValue": "var(--token-c4076626-00c3-424e-9567-e9785564723e, rgba(34, 34, 34, 0.7)) /* {\"name\":\"Main Dark 70%\"} */"
-        }
-      ],
-      "variants": [
-        {
-          "id": "YgC8qs65R",
-          "type": "FrameNode",
-          "name": "Button CocoBasic",
-          "gap": "10px",
-          "height": "auto",
-          "layout": "stack",
-          "link": {
-            "href": {
-              "type": "reference",
-              "id": "nF7ayydAH",
-              "providerId": "m01H6b2GV"
-            },
-            "openInNewTab": {
-              "type": "reference",
-              "id": "L6sgmO3Wj",
-              "providerId": "m01H6b2GV"
-            }
-          },
-          "overflow": "visible",
-          "padding": "8px 24px 8px 24px",
-          "paddingBottom": "8px",
-          "paddingLeft": "24px",
-          "paddingRight": "24px",
-          "paddingTop": "8px",
-          "radius": "50px",
-          "radiusBottomLeft": "50px",
-          "radiusBottomRight": "50px",
-          "radiusTopLeft": "50px",
-          "radiusTopRight": "50px",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "auto"
-        },
-        {
-          "id": "b0J311yFK",
-          "type": "FrameNode",
-          "name": "Button CocoBasic",
-          "gesture": "hover",
-          "gap": "10px",
-          "height": "auto",
-          "layout": "stack",
-          "left": "0px",
-          "link": {
-            "href": {
-              "type": "reference",
-              "id": "nF7ayydAH",
-              "providerId": "m01H6b2GV"
-            },
-            "openInNewTab": {
-              "type": "reference",
-              "id": "L6sgmO3Wj",
-              "providerId": "m01H6b2GV"
-            }
-          },
-          "overflow": "visible",
-          "padding": "8px 24px 8px 24px",
-          "paddingBottom": "8px",
-          "paddingLeft": "24px",
-          "paddingRight": "24px",
-          "paddingTop": "8px",
-          "radius": "50px",
-          "radiusBottomLeft": "50px",
-          "radiusBottomRight": "50px",
-          "radiusTopLeft": "50px",
-          "radiusTopRight": "50px",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "top": "135.2px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "auto"
-        }
-      ]
-    },
-    {
-      "id": "zHG1AiCkm",
-      "type": "ComponentNode",
-      "name": "Content/Card Holder",
-      "variables": [
-        {
-          "id": "rkIAS_4pG",
-          "exposeInProps": true,
-          "type": "string",
-          "name": "Title",
-          "initialValue": "Title",
-          "options": {
-            "displayTextArea": false
-          },
-          "fallbackValue": "initialValue"
-        },
-        {
-          "id": "E2F2lGs4X",
-          "exposeInProps": true,
-          "type": "string",
-          "name": "Description",
-          "initialValue": "Title description",
-          "options": {
-            "displayTextArea": false
-          },
-          "fallbackValue": "initialValue"
-        },
-        {
-          "id": "mk4h7HbZ1",
-          "exposeInProps": true,
-          "type": "string",
-          "name": "Number",
-          "initialValue": "99%",
-          "options": {
-            "displayTextArea": false
-          },
-          "fallbackValue": "initialValue"
-        }
-      ],
-      "variants": [
-        {
-          "id": "Rlm3XGvIy",
-          "type": "FrameNode",
-          "name": "Card Holder",
-          "boxShadows": [
-            "0px 0px 30px 10px var(--token-fd8bf3e9-f4a1-40f3-aae0-970469fc1bce)"
-          ],
-          "fill": "var(--token-98fe88db-ee3a-4ea8-b7f0-c43f1b098335)",
-          "gap": "0px",
-          "height": "auto",
-          "layout": "stack",
-          "left": "0px",
-          "overflow": "hidden",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "radius": "12px",
-          "radiusBottomLeft": "12px",
-          "radiusBottomRight": "12px",
-          "radiusTopLeft": "12px",
-          "radiusTopRight": "12px",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "top": "0px",
-          "transition": {
-            "type": "spring",
-            "duration": "0.4s",
-            "bounce": 0.2,
-            "delay": "0s"
-          },
-          "width": "448px"
         }
       ]
     },
@@ -2725,486 +2227,6 @@
       ]
     },
     {
-      "id": "YxikY_R9W",
-      "type": "ComponentNode",
-      "name": "Navigation/Project Navigation",
-      "variables": [
-        {
-          "id": "j3KcEOebT",
-          "exposeInProps": true,
-          "type": "image",
-          "name": "Image"
-        },
-        {
-          "id": "bvYEQFbBa",
-          "exposeInProps": true,
-          "type": "link",
-          "name": "Link"
-        },
-        {
-          "id": "iJ8Uo95ni",
-          "name": "Title",
-          "type": "string",
-          "initialValue": "Title",
-          "optional": false
-        },
-        {
-          "type": "string",
-          "name": "Metadata",
-          "initialValue": "Project scope and disciplines",
-          "optional": false,
-          "options": {
-            "displayTextArea": true
-          },
-          "id": "hrYevNlp4"
-        },
-        {
-          "type": "richtext",
-          "name": "Project Description",
-          "initialValue": "",
-          "id": "SwRrFL1Dz"
-        }
-      ],
-      "variants": [
-        {
-          "id": "SKbI66Y6l",
-          "type": "FrameNode",
-          "name": "Project Navigation",
-          "gap": "24px",
-          "height": "auto",
-          "layout": "stack",
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "radius": "8px",
-          "radiusBottomLeft": "8px",
-          "radiusBottomRight": "8px",
-          "radiusTopLeft": "8px",
-          "radiusTopRight": "8px",
-          "stackAlignment": "start",
-          "stackDirection": "vertical",
-          "stackDistribution": "start",
-          "stackWrapEnabled": false,
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "600px"
-        },
-        {
-          "id": "ULwRcozSV",
-          "type": "FrameNode",
-          "name": "Project Navigation",
-          "gesture": "hover",
-          "gap": "24px",
-          "height": "auto",
-          "layout": "stack",
-          "left": "5px",
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "radius": "8px",
-          "radiusBottomLeft": "8px",
-          "radiusBottomRight": "8px",
-          "radiusTopLeft": "8px",
-          "radiusTopRight": "8px",
-          "stackAlignment": "start",
-          "stackDirection": "vertical",
-          "stackDistribution": "start",
-          "stackWrapEnabled": false,
-          "top": "704px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "600px"
-        },
-        {
-          "id": "OhAOr5b2O",
-          "type": "FrameNode",
-          "name": "Mobile",
-          "gap": "24px",
-          "height": "auto",
-          "layout": "stack",
-          "left": "700px",
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "radius": "8px",
-          "radiusBottomLeft": "8px",
-          "radiusBottomRight": "8px",
-          "radiusTopLeft": "8px",
-          "radiusTopRight": "8px",
-          "stackAlignment": "start",
-          "stackDirection": "vertical",
-          "stackDistribution": "start",
-          "stackWrapEnabled": false,
-          "top": "0px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "600px"
-        }
-      ]
-    },
-    {
-      "id": "bbCWJ5bqj",
-      "type": "ComponentNode",
-      "name": "Content/Icons",
-      "variables": [
-        {
-          "id": "vcPuyaNC8",
-          "type": "vectorsetitem",
-          "name": "Icon",
-          "initialValue": "",
-          "set": "omX0gWFPqDwhaiWwf6ab"
-        },
-        {
-          "id": "C92YdcwHn",
-          "exposeInProps": true,
-          "type": "link",
-          "name": "Link"
-        },
-        {
-          "id": "QSAPssOUt",
-          "exposeInProps": true,
-          "type": "boolean",
-          "name": "New Tab",
-          "initialValue": true
-        },
-        {
-          "id": "hQ6kwe1vb",
-          "exposeInProps": true,
-          "type": "boolean",
-          "name": "Smooth Scroll",
-          "initialValue": false
-        },
-        {
-          "id": "EJlvuE_q_",
-          "exposeInProps": true,
-          "type": "color",
-          "name": "Main Color",
-          "initialValue": "var(--token-b243fa83-280c-408f-875b-746794890bfe, rgb(240, 240, 240)) /* {\"name\":\"Primary\"} */"
-        },
-        {
-          "id": "m9tp0LcwV",
-          "type": "number",
-          "name": "Width",
-          "initialValue": 1.5,
-          "options": {
-            "min": 0,
-            "max": 6,
-            "step": 0.5,
-            "displayStepper": true
-          }
-        }
-      ],
-      "variants": [
-        {
-          "id": "UKqlw4OgW",
-          "type": "FrameNode",
-          "name": "Small Icon",
-          "gap": "10px",
-          "height": "24px",
-          "layout": "stack",
-          "link": {
-            "href": {
-              "type": "reference",
-              "id": "C92YdcwHn",
-              "providerId": "bbCWJ5bqj"
-            },
-            "openInNewTab": {
-              "type": "reference",
-              "id": "QSAPssOUt",
-              "providerId": "bbCWJ5bqj"
-            },
-            "smoothScroll": {
-              "type": "reference",
-              "id": "hQ6kwe1vb",
-              "providerId": "bbCWJ5bqj"
-            }
-          },
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "rotation": "0deg",
-          "rotateZ": "0deg",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "24px"
-        },
-        {
-          "id": "Ph44nO0vh",
-          "type": "FrameNode",
-          "name": "Small Icon",
-          "gesture": "hover",
-          "gap": "10px",
-          "height": "32px",
-          "layout": "stack",
-          "left": "-6px",
-          "link": {
-            "href": {
-              "type": "reference",
-              "id": "C92YdcwHn",
-              "providerId": "bbCWJ5bqj"
-            },
-            "openInNewTab": {
-              "type": "reference",
-              "id": "QSAPssOUt",
-              "providerId": "bbCWJ5bqj"
-            },
-            "smoothScroll": {
-              "type": "reference",
-              "id": "hQ6kwe1vb",
-              "providerId": "bbCWJ5bqj"
-            }
-          },
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "rotation": "0deg",
-          "rotateZ": "0deg",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "top": "132px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "32px"
-        },
-        {
-          "id": "cYqshipBV",
-          "type": "FrameNode",
-          "name": "Medium Icon",
-          "gap": "10px",
-          "height": "32px",
-          "layout": "stack",
-          "left": "132px",
-          "link": {
-            "href": {
-              "type": "reference",
-              "id": "C92YdcwHn",
-              "providerId": "bbCWJ5bqj"
-            },
-            "openInNewTab": {
-              "type": "reference",
-              "id": "QSAPssOUt",
-              "providerId": "bbCWJ5bqj"
-            },
-            "smoothScroll": {
-              "type": "reference",
-              "id": "hQ6kwe1vb",
-              "providerId": "bbCWJ5bqj"
-            }
-          },
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "rotation": "0deg",
-          "rotateZ": "0deg",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "top": "0px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "32px"
-        },
-        {
-          "id": "RPmvmjh5r",
-          "type": "FrameNode",
-          "name": "Medium Icon",
-          "gesture": "hover",
-          "gap": "10px",
-          "height": "40px",
-          "layout": "stack",
-          "left": "128px",
-          "link": {
-            "href": {
-              "type": "reference",
-              "id": "C92YdcwHn",
-              "providerId": "bbCWJ5bqj"
-            },
-            "openInNewTab": {
-              "type": "reference",
-              "id": "QSAPssOUt",
-              "providerId": "bbCWJ5bqj"
-            },
-            "smoothScroll": {
-              "type": "reference",
-              "id": "hQ6kwe1vb",
-              "providerId": "bbCWJ5bqj"
-            }
-          },
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "rotation": "0deg",
-          "rotateZ": "0deg",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "top": "132px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "40px"
-        },
-        {
-          "id": "xk7Ryshmn",
-          "type": "FrameNode",
-          "name": "Large Icon",
-          "gap": "10px",
-          "height": "40px",
-          "layout": "stack",
-          "left": "296px",
-          "link": {
-            "href": {
-              "type": "reference",
-              "id": "C92YdcwHn",
-              "providerId": "bbCWJ5bqj"
-            },
-            "openInNewTab": {
-              "type": "reference",
-              "id": "QSAPssOUt",
-              "providerId": "bbCWJ5bqj"
-            },
-            "smoothScroll": {
-              "type": "reference",
-              "id": "hQ6kwe1vb",
-              "providerId": "bbCWJ5bqj"
-            }
-          },
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "rotation": "0deg",
-          "rotateZ": "0deg",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "top": "0px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "40px"
-        },
-        {
-          "id": "vy49s7hPK",
-          "type": "FrameNode",
-          "name": "Large Icon",
-          "gesture": "hover",
-          "gap": "10px",
-          "height": "48px",
-          "layout": "stack",
-          "left": "292px",
-          "link": {
-            "href": {
-              "type": "reference",
-              "id": "C92YdcwHn",
-              "providerId": "bbCWJ5bqj"
-            },
-            "openInNewTab": {
-              "type": "reference",
-              "id": "QSAPssOUt",
-              "providerId": "bbCWJ5bqj"
-            },
-            "smoothScroll": {
-              "type": "reference",
-              "id": "hQ6kwe1vb",
-              "providerId": "bbCWJ5bqj"
-            }
-          },
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "rotation": "0deg",
-          "rotateZ": "0deg",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "center",
-          "stackWrapEnabled": false,
-          "top": "140px",
-          "transition": {
-            "type": "spring",
-            "stiffness": 500,
-            "damping": 60,
-            "mass": 1,
-            "delay": "0s"
-          },
-          "width": "48px"
-        }
-      ]
-    },
-    {
       "id": "QZj4XDd1E",
       "type": "ComponentNode",
       "name": "Content/Chronology Info",
@@ -3340,7 +2362,10 @@
         {
           "id": "vjTzoKjet",
           "type": "FrameNode",
-          "name": "Top Navigation",
+          "name": "Desktop & Tablet",
+          "$groundNodeId": "vjTzoKjet",
+          "$isPrimary": true,
+          "$scopeId": "iAkryEDCJ",
           "fill": "var(--token-b243fa83-280c-408f-875b-746794890bfe)",
           "gap": "0px",
           "height": "70px",
@@ -3363,47 +2388,28 @@
             "bounce": 0.2,
             "delay": "0s"
           },
-          "width": "928px"
-        },
-        {
-          "id": "qgYelW1ow",
-          "type": "FrameNode",
-          "name": "Top Navigation Tablet",
-          "fill": "var(--token-b243fa83-280c-408f-875b-746794890bfe)",
-          "gap": "0px",
-          "height": "70px",
-          "htmlTag": "div",
-          "layout": "stack",
-          "left": "1028px",
-          "overflow": "visible",
-          "padding": "0px",
-          "paddingBottom": "0px",
-          "paddingLeft": "0px",
-          "paddingRight": "0px",
-          "paddingTop": "0px",
-          "stackAlignment": "center",
-          "stackDirection": "horizontal",
-          "stackDistribution": "start",
-          "stackWrapEnabled": false,
-          "top": "0px",
-          "transition": {
-            "type": "spring",
-            "duration": "0.4s",
-            "bounce": 0.2,
-            "delay": "0s"
-          },
-          "width": "928px"
+          "width": "928px",
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 928,
+            "height": 70
+          }
         },
         {
           "id": "ghIr6gR2p",
           "type": "FrameNode",
-          "name": "Top Navigatoin Phone",
+          "name": "Phone",
+          "$groundNodeId": "ghIr6gR2p",
+          "$isReplica": true,
+          "$originalId": "vjTzoKjet",
+          "$scopeId": "iAkryEDCJ",
           "fill": "var(--token-b243fa83-280c-408f-875b-746794890bfe)",
           "gap": "0px",
           "height": "70px",
           "htmlTag": "div",
           "layout": "stack",
-          "left": "2056px",
+          "left": "1191px",
           "overflow": "visible",
           "padding": "0px",
           "paddingBottom": "0px",
@@ -3421,7 +2427,13 @@
             "bounce": 0.2,
             "delay": "0s"
           },
-          "width": "928px"
+          "width": "928px",
+          "$rect": {
+            "x": 1191,
+            "y": 0,
+            "width": 928,
+            "height": 70
+          }
         }
       ]
     },
@@ -3435,6 +2447,9 @@
           "id": "zL9h6fogD",
           "type": "FrameNode",
           "name": "Dark",
+          "$groundNodeId": "zL9h6fogD",
+          "$isPrimary": true,
+          "$scopeId": "ogLdiMm4J",
           "gap": "30px",
           "height": "auto",
           "htmlTag": "div",
@@ -3456,17 +2471,27 @@
             "mass": 1,
             "delay": "0s"
           },
-          "width": "auto"
+          "width": "auto",
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 200,
+            "height": 200
+          }
         },
         {
           "id": "byfRur7Ix",
           "type": "FrameNode",
           "name": "Light",
+          "$groundNodeId": "byfRur7Ix",
+          "$isReplica": true,
+          "$originalId": "zL9h6fogD",
+          "$scopeId": "ogLdiMm4J",
           "gap": "30px",
           "height": "auto",
           "htmlTag": "div",
           "layout": "stack",
-          "left": "151px",
+          "left": "224px",
           "overflow": "hidden",
           "padding": "0px",
           "paddingBottom": "0px",
@@ -3485,7 +2510,13 @@
             "mass": 1,
             "delay": "0s"
           },
-          "width": "auto"
+          "width": "auto",
+          "$rect": {
+            "x": 224,
+            "y": 0,
+            "width": 200,
+            "height": 200
+          }
         }
       ]
     },

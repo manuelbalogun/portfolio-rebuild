@@ -20,13 +20,12 @@ const button: React.CSSProperties = { display: "grid", placeItems: "center", wid
 function MenuGlyph({ expanded, animateIn = false }: { expanded: boolean; animateIn?: boolean }) {
     const reduce = useReducedMotion()
     const transition = { duration: reduce ? 0 : 0.18, ease: "easeInOut" as const }
-    const top = expanded ? "M8 3L26 21" : "M0 2L34 2"
-    const bottom = expanded ? "M8 21L26 3" : "M0 22L25 22"
+    const top = expanded ? "M5.32 -3.08L26.18 17.78" : "M1 0.8L30.5 0.8"
+    const bottom = expanded ? "M5.32 17.78L26.18 -3.08" : "M1 13.9L30.5 13.9"
     return (
-        <svg width="34" height="24" viewBox="0 0 34 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
-            <motion.path initial={animateIn ? { d: "M0 2L34 2" } : false} animate={{ d: top }} transition={transition} />
-            <motion.path d="M0 12L15 12" initial={animateIn ? { opacity: 1 } : false} animate={{ opacity: expanded ? 0 : 1 }} transition={transition} />
-            <motion.path initial={animateIn ? { d: "M0 22L25 22" } : false} animate={{ d: bottom }} transition={transition} />
+        <svg width="31.5" height="14.7" viewBox="0 0 31.5 14.7" style={{ overflow: "visible" }} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true">
+            <motion.path initial={animateIn ? { d: "M1 0.8L30.5 0.8" } : false} animate={{ d: top }} transition={transition} />
+            <motion.path initial={animateIn ? { d: "M1 13.9L30.5 13.9" } : false} animate={{ d: bottom }} transition={transition} />
         </svg>
     )
 }
@@ -55,11 +54,18 @@ export default function PhoneMenu({ links = defaultLinks, resume = resumeUrl, st
         sync()
         readLocation()
         window.addEventListener("themeChange", onTheme)
+        const root = document.documentElement
+        const previousGutter = root.style.scrollbarGutter
+        root.style.scrollbarGutter = "stable"
+        const themeObserver = new MutationObserver(sync)
+        themeObserver.observe(root, { attributes: true, attributeFilter: ["data-theme"] })
         const previous = document.body.style.overflow
         document.body.style.overflow = "hidden"
         dialog.current?.showModal()
         return () => {
             document.body.style.overflow = previous
+            root.style.scrollbarGutter = previousGutter
+            themeObserver.disconnect()
             window.removeEventListener("themeChange", onTheme)
         }
     }, [open])
@@ -133,10 +139,10 @@ export default function PhoneMenu({ links = defaultLinks, resume = resumeUrl, st
                     <MenuGlyph expanded={!closing} animateIn={!canvasOpen} />
                 </button>
                 <a href="/" onClick={event => followLink(event, "/")} aria-label="Homepage" style={{ color: "inherit", display: "grid", placeItems: "center", width: 44, height: 44 }}>
-                    <svg width="28" height="35" viewBox="0 17 28 35" aria-hidden="true"><path fill="currentColor" d={mark}/></svg>
+                    <svg width="20" height="25" viewBox="0 17 28 35" aria-hidden="true"><path fill="currentColor" d={mark}/></svg>
                 </a>
-                <button type="button" role="switch" aria-label="Dark mode" aria-checked={dark} onClick={toggleTheme} style={{ ...button, justifySelf: "end", width: 65 }}>
-                    <span style={{ display: "flex", alignItems: "center", justifyContent: dark ? "flex-end" : "flex-start", width: 65, height: 35, padding: 4, transform: "scale(0.75)", transformOrigin: "right center", borderRadius: 99, background: dark ? "#282828" : "#dadada", boxSizing: "border-box" }}><span style={{ width: 27, height: 28, borderRadius: 99, background }}/></span>
+                <button type="button" role="switch" aria-label="Dark mode" aria-checked={dark} onClick={toggleTheme} style={{ ...button, justifySelf: "end", width: 52 }}>
+                    <span style={{ display: "flex", alignItems: "center", justifyContent: dark ? "flex-end" : "flex-start", width: 52, height: 28, padding: "2px 3px", transform: "scale(0.75)", transformOrigin: "right center", borderRadius: 99, background: dark ? "#282828" : "#dadada", boxSizing: "border-box" }}><span style={{ width: 24, height: 24, borderRadius: 99, background }}/></span>
                 </button>
             </header>
             <nav aria-label="Main navigation" style={{ marginTop: "clamp(32px, 9dvh, 86px)", marginInline: 24 }}>
@@ -189,4 +195,3 @@ addPropertyControls(PhoneMenu, {
     resume: { type: ControlType.Link, title: "Resume", defaultValue: resumeUrl },
     showOpenOnCanvas: { type: ControlType.Boolean, title: "Canvas Open", defaultValue: false },
 })
-

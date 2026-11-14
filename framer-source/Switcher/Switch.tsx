@@ -13,6 +13,8 @@ const THEME_STORAGE_KEY = "currentToggleState"
 const THEME_CHANGE_EVENT = "themeChange"
 const THEME_MEDIA_QUERY = "(prefers-color-scheme: dark)"
 const DEFAULT_THEME: ThemeMode = "light"
+let manualTheme: ThemeMode | undefined
+const originalMedia = new WeakMap<CSSMediaRule, string>()
 
 function isThemeMode(value: string | null): value is ThemeMode {
     return value === "light" || value === "dark"
@@ -28,14 +30,31 @@ function getUserPreferredTheme(): ThemeMode {
     return "light"
 }
 
-function getInitialTheme(): ThemeMode {
-    if (typeof window === "undefined") return DEFAULT_THEME
+function getManualTheme(): ThemeMode | undefined {
+    if (manualTheme || typeof window === "undefined") return manualTheme
     try {
         const stored = window.sessionStorage.getItem(THEME_STORAGE_KEY)
-        return isThemeMode(stored) ? stored : DEFAULT_THEME
-    } catch (error) {
-        return DEFAULT_THEME
+        return isThemeMode(stored) ? stored : undefined
+    } catch {
+        return undefined
     }
+}
+
+function getInitialTheme(): ThemeMode {
+    return getManualTheme() ?? getUserPreferredTheme()
+}
+
+function followSystemTheme(update: (theme: ThemeMode) => void) {
+    const media = window.matchMedia(THEME_MEDIA_QUERY)
+    const handleChange = () => {
+        const selected = getManualTheme()
+        const theme = selected ?? getUserPreferredTheme()
+        applyThemeToDocument(theme)
+        syncPrefersColorSchemeTokenRules(theme)
+        update(theme)
+    }
+    media.addEventListener("change", handleChange)
+    return () => media.removeEventListener("change", handleChange)
 }
 
 function applyThemeToDocument(theme: ThemeMode): void {
@@ -47,35 +66,31 @@ function applyThemeToDocument(theme: ThemeMode): void {
 
 function syncPrefersColorSchemeTokenRules(theme: ThemeMode): void {
     if (typeof document === "undefined") return
-    const systemTheme = getUserPreferredTheme()
-    const forcedMediaTheme: ThemeMode =
-        systemTheme === "light" ? (theme === "dark" ? "light" : "dark") : theme
-
-    const styleSheets = Array.from(document.styleSheets)
-    styleSheets.forEach((styleSheet) => {
+    const invertScheme = theme !== getUserPreferredTheme()
+    for (const sheet of Array.from(document.styleSheets)) {
         try {
-            const cssRules = Array.from(styleSheet.cssRules)
-            cssRules.forEach((rule, index) => {
-                if (
-                    rule instanceof CSSMediaRule &&
-                    rule.conditionText.includes("prefers-color-scheme")
-                ) {
-                    const newRule = `@media (prefers-color-scheme: ${forcedMediaTheme}) { ${rule.cssText.replace(
-                        /^@media[^{]+{|}$/g,
-                        ""
-                    )} }`
-                    styleSheet.deleteRule(index)
-                    styleSheet.insertRule(newRule, index)
+            for (const rule of Array.from(sheet.cssRules)) {
+                if (!(rule instanceof CSSMediaRule)) continue
+                const original = originalMedia.get(rule) ?? rule.media.mediaText
+                if (!original.includes("prefers-color-scheme")) continue
+                const query = invertScheme
+                    ? original.replace(/(prefers-color-scheme:\s*)(light|dark)/g,
+                        (_, prefix, scheme) => prefix + (scheme === "dark" ? "light" : "dark"))
+                    : original
+                if (rule.media.mediaText !== query) {
+                    originalMedia.set(rule, original)
+                    rule.media.mediaText = query
                 }
-            })
+            }
         } catch (error) {
             // Intentionally ignored: some external stylesheets are not readable.
         }
-    })
+    }
 }
 
 function persistAndBroadcastTheme(theme: ThemeMode): void {
     if (typeof window === "undefined") return
+    manualTheme = theme
     try {
         window.sessionStorage.setItem(THEME_STORAGE_KEY, theme)
     } catch (error) {
@@ -101,14 +116,17 @@ export function themeSwitcher(Component): ComponentType {
             const handleThemeChange = (event: Event) => {
                 const detail = (event as CustomEvent<ThemeMode>).detail
                 if (isThemeMode(detail)) {
+                    manualTheme = detail
                     startTransition(() => {
                         setTheme(detail)
                     })
                 }
             }
 
+            const stopFollowingSystem = followSystemTheme(setTheme)
             window.addEventListener(THEME_CHANGE_EVENT, handleThemeChange)
             return () => {
+                stopFollowingSystem()
                 window.removeEventListener(
                     THEME_CHANGE_EVENT,
                     handleThemeChange
@@ -162,14 +180,17 @@ export function variantSwitcher(Component): ComponentType {
             const handleThemeChange = (event: Event) => {
                 const detail = (event as CustomEvent<ThemeMode>).detail
                 if (isThemeMode(detail)) {
+                    manualTheme = detail
                     startTransition(() => {
                         setCurrentToggleState(detail)
                     })
                 }
             }
 
+            const stopFollowingSystem = followSystemTheme(setCurrentToggleState)
             window.addEventListener(THEME_CHANGE_EVENT, handleThemeChange)
             return () => {
+                stopFollowingSystem()
                 window.removeEventListener(
                     THEME_CHANGE_EVENT,
                     handleThemeChange
@@ -195,4 +216,3 @@ export function variantSwitcher(Component): ComponentType {
         )
     }
 }
-
