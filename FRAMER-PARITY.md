@@ -4,6 +4,7 @@ Use the published Framer site and its current layer definitions as the reference
 
 ## Shared components
 
+- [x] Remove the hidden intro icon from the 16 generated pages and check system light and dark defaults, system changes and session overrides.
 - [ ] Verify the sticky headers, phone menu, theme persistence, footer ticker and focus/reduced-motion behavior.
 - [ ] Compare project and writing cards, hover states and the phone-only 15-word/three-line cap.
 - [ ] Check shared typography, token resolution, horizontal alignment and breakpoint boundaries.
@@ -28,6 +29,8 @@ Use the published Framer site and its current layer definitions as the reference
 
 Check each route's content and media order, visibility, responsive layout, playback and Read Next links. Keep the hidden BlishPay FigJam embed out.
 
+Desktop media and Read Next destinations were compared across all five projects. BlishPay's Read Next now points to Better, as in published Framer.
+
 ## Article detail routes
 
 - [ ] `/writing/as-ai-makes-creation-easier-taste-becomes-everything`
@@ -36,6 +39,8 @@ Check each route's content and media order, visibility, responsive layout, playb
 - [ ] `/writing/your-marketing-team-shouldn-t-need-permission-to-move`
 
 Check title and metadata, hero media, rich text and related-post ordering on each route.
+
+Recent-post destinations and ordering match all four published articles. The static build verifies rich-text content across the five projects and four articles.
 
 ## Release checks
 
