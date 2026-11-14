@@ -167,6 +167,20 @@ sync()
   --switch:var(--token-c99a84af-9d9d-4867-bcd0-8455e9249c96);
 }
 .card-image:hover:after{background:var(--token-15e5045b-72d2-4863-9f3d-88403f3260e1)}
+.cards .card-image::after{
+  content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
+  background:var(--token-15e5045b-72d2-4863-9f3d-88403f3260e1);opacity:0;
+}
+@media (hover:hover){
+  .cards .card-image:hover::after{opacity:1}
+}
+@media (prefers-reduced-motion:no-preference){
+  .cards .card-image::after{
+    transition:opacity 550ms ease-out;
+    /* Sampled from the Framer hover spring (stiffness 500, damping 60, mass 1). */
+    transition-timing-function:linear(0,.262,.542,.721,.831,.897,.938,.962,.977,.986,.992,1);
+  }
+}
 #phone-menu .header-row{flex:none;margin-block:0}
 #phone-menu .logo{width:44px;height:44px}
 #phone-menu .phone-links,#phone-menu .phone-contact{width:auto;margin-inline:24px}
@@ -186,7 +200,8 @@ sync()
 .related-project-card{position:relative}
 .related-project-card .card-image{position:static}
 .related-project-card .card-image::before{content:"";position:absolute;inset:0;z-index:1}
-.related-project-card .card-image:hover::after,.related-project-card .card-image:focus-visible::after{content:"";position:absolute;inset:0 0 auto;aspect-ratio:1.6;background:var(--token-15e5045b-72d2-4863-9f3d-88403f3260e1);pointer-events:none;border-radius:4px}
+.related-project-card .card-image::after{inset:0 0 auto;aspect-ratio:1.6}
+.related-project-card .card-image:focus-visible::after{opacity:1}
 .related-project-card .card-image:focus-visible::before{outline:2px solid currentColor;outline-offset:4px}
 .related-project-card .card-image img,.related-project-card .card-image::after{height:580px;aspect-ratio:auto}
 @media (width < 810px){
