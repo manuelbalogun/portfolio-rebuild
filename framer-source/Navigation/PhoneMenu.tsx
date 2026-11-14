@@ -20,12 +20,12 @@ const button: React.CSSProperties = { display: "grid", placeItems: "center", wid
 function MenuGlyph({ expanded, animateIn = false }: { expanded: boolean; animateIn?: boolean }) {
     const reduce = useReducedMotion()
     const transition = { duration: reduce ? 0 : 0.18, ease: "easeInOut" as const }
-    const top = expanded ? "M5.32 -3.08L26.18 17.78" : "M1 0.8L30.5 0.8"
-    const bottom = expanded ? "M5.32 17.78L26.18 -3.08" : "M1 13.9L30.5 13.9"
+    const top = expanded ? "M6.8847 -1.5153L24.6153 16.2153" : "M3.2125 0.8L28.2875 0.8"
+    const bottom = expanded ? "M6.8847 16.2153L24.6153 -1.5153" : "M3.2125 13.9L28.2875 13.9"
     return (
         <svg width="31.5" height="14.7" viewBox="0 0 31.5 14.7" style={{ overflow: "visible" }} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true">
-            <motion.path initial={animateIn ? { d: "M1 0.8L30.5 0.8" } : false} animate={{ d: top }} transition={transition} />
-            <motion.path initial={animateIn ? { d: "M1 13.9L30.5 13.9" } : false} animate={{ d: bottom }} transition={transition} />
+            <motion.path initial={animateIn ? { d: "M3.2125 0.8L28.2875 0.8" } : false} animate={{ d: top }} transition={transition} />
+            <motion.path initial={animateIn ? { d: "M3.2125 13.9L28.2875 13.9" } : false} animate={{ d: bottom }} transition={transition} />
         </svg>
     )
 }
@@ -135,7 +135,7 @@ export default function PhoneMenu({ links = defaultLinks, resume = resumeUrl, st
     const content = (
         <div style={{ minHeight: canvasOpen ? 700 : "100%", boxSizing: "border-box", display: "flex", flexDirection: "column", padding: "0 0 max(22px, env(safe-area-inset-bottom))", background, color: foreground, fontFamily: '"DM Sans", sans-serif', letterSpacing: "-0.03em" }}>
             <header style={{ display: "grid", gridTemplateColumns: "1fr auto 1fr", alignItems: "center", height: 50, marginTop: headerPosition.top, marginInline: headerPosition.left }}>
-                <button type="button" onClick={close} autoFocus={!canvasOpen} aria-label="Close menu" style={{ ...button, justifyItems: "start" }}>
+                <button type="button" onClick={close} autoFocus={!canvasOpen} aria-label="Close menu" style={{ ...button, justifyItems: "start", color: dark ? "#bdbdbd" : "#5f5f5f" }}>
                     <MenuGlyph expanded={!closing} animateIn={!canvasOpen} />
                 </button>
                 <a href="/" onClick={event => followLink(event, "/")} aria-label="Homepage" style={{ color: "inherit", display: "grid", placeItems: "center", width: 44, height: 44 }}>
@@ -145,20 +145,22 @@ export default function PhoneMenu({ links = defaultLinks, resume = resumeUrl, st
                     <span style={{ display: "flex", alignItems: "center", justifyContent: dark ? "flex-end" : "flex-start", width: 52, height: 28, padding: "2px 3px", transform: "scale(0.75)", transformOrigin: "right center", borderRadius: 99, background: dark ? "#282828" : "#dadada", boxSizing: "border-box" }}><span style={{ width: 24, height: 24, borderRadius: 99, background }}/></span>
                 </button>
             </header>
-            <nav aria-label="Main navigation" style={{ marginTop: "clamp(32px, 9dvh, 86px)", marginInline: 24 }}>
+            <nav aria-label="Main navigation" style={{ marginBlock: "auto", marginInline: 24, textAlign: "center" }}>
                 {[...menuLinks, { label: "resume", href: resume || resumeUrl }].map(({ label, href }, index) => {
                     const external = index === menuLinks.length
                     const current = !external && (path === href || (href !== "/" && path.startsWith(href + "/")))
                     return (
                         <a key={href} href={href} onClick={event => followLink(event, href)} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} aria-current={current ? "page" : undefined}
-                            style={{ display: "flex", alignItems: "center", gap: 11, minHeight: "clamp(58px, 9dvh, 82px)", padding: "5px 0", boxSizing: "border-box", fontSize: "clamp(32px, 10vw, 44px)", letterSpacing: "-0.048em", fontWeight: 500, lineHeight: 1.05, color: "inherit", textDecoration: "none" }}>
-                            {current && <span aria-hidden="true" style={{ width: 9, height: 9, background: "currentColor", flex: "0 0 auto" }}/>}
-                            {label}{external && <span aria-hidden="true" style={{ fontSize: 20 }}>↗</span>}
+                            style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "clamp(58px, 9dvh, 82px)", padding: "5px 0", boxSizing: "border-box", fontSize: "clamp(32px, 10vw, 44px)", letterSpacing: "-0.048em", fontWeight: 500, lineHeight: 1.05, color: "inherit", textDecoration: "none" }}>
+                            <span style={{ position: "relative" }}>
+                                {current && <span aria-hidden="true" style={{ position: "absolute", insetInlineEnd: "calc(100% + 11px)", top: "50%", transform: "translateY(-50%)", width: 9, height: 9, background: "currentColor" }}/>}
+                            {label}{external && <span aria-hidden="true" style={{ position: "absolute", insetInlineStart: "calc(100% + 11px)", top: "50%", transform: "translateY(-50%)", fontSize: 20 }}>↗</span>}
+                            </span>
                         </a>
                     )
                 })}
             </nav>
-            <footer aria-label="Contact links" style={{ display: "flex", flexWrap: "wrap", columnGap: 20, marginTop: "auto", padding: "24px 24px 0", fontSize: 16, lineHeight: "170%", letterSpacing: "normal" }}>
+            <footer aria-label="Contact links" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: 20, padding: "0 24px", fontSize: 16, lineHeight: "170%", letterSpacing: "normal" }}>
                 {[
                     { label: "email", href: "mailto:manuelbalogun@gmail.com" },
                     { label: "linkedin", href: "https://linkedin.com/in/dejistudio" },
