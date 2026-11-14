@@ -29,7 +29,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
             <blockquote data-framer-text="LEAww0nCS">{review.quote}</blockquote>
             <figcaption>
               <img src={asset(review.image)} alt="" width="48" height="48" loading="lazy" />
-              <span><strong>{review.name}</strong><span class="review-company">{review.company}</span></span>
+              <span><strong data-framer-text="ynp2uU0R9">{review.name}</strong><span class="review-company" data-framer-text="JdFj7OAPm">{review.company}</span></span>
             </figcaption>
           </figure>
         </article>)}
@@ -85,7 +85,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
 </script>
 
 <style>
-  .about-page { padding-block:80px 80px; }
+  .about-page { padding-block:110px 120px; }
   .about-page h1 { margin:0 0 100px; text-align:center; }
   .about-sections,.about-bio,.about-block { display:grid; }
   .about-sections { gap:80px; }
@@ -95,37 +95,49 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   .about-bio p,.about-philosophy,.about-block h2 { margin:0; color:var(--fg); }
   .about-block { gap:28px; min-width:0; }
   .about-block h2 { font-family:"DM Sans",sans-serif; font-size:var(--framer-size); }
+  .reviews { grid-template-columns:minmax(0,1fr); }
   .review-track { position:relative; display:grid; grid-auto-flow:column; grid-auto-columns:353px; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
   .review-track::-webkit-scrollbar { display:none; }
   .review { display:flex; flex-direction:column; scroll-snap-align:start; }
-  .review-number { color:var(--muted); padding:8px 0 20px; border-bottom:1px solid var(--switch); margin-bottom:24px; }
+  .review-number { color:var(--token-cf7f1a36-59eb-4338-bfcc-22f5e0ac8819); padding:8px 0 20px; border-bottom:1px solid var(--token-b6662621-a415-40fc-9ad6-7fe115a62827); margin-bottom:24px; font-weight:600; line-height:24px; }
   .review figure { display:flex; flex:1; flex-direction:column; justify-content:space-between; gap:40px; min-height:580px; margin:0; padding:32px 24px 24px; background:var(--switch); border-radius:12px; }
   .review blockquote { margin:0; color:var(--fg); }
-  .review figcaption { display:flex; align-items:center; gap:14px; line-height:1.35; }
+  .review figcaption { display:flex; align-items:center; gap:13.7633px; }
   .review figcaption img { flex:none; border-radius:50%; object-fit:cover; }
-  .review-company { display:block; color:var(--muted); margin-top:4px; font-size:14px; }
-  .review-actions { display:flex; justify-content:flex-end; gap:8px; }
+  .review figcaption strong { display:block; min-height:26px; }
+  .review-company { display:block; }
+  .review-actions { display:flex; justify-content:flex-end; gap:8px; margin-top:4px; }
   .review-actions button { display:grid; place-items:center; padding:0; border:0; width:67px; height:67px; border-radius:50%; background:var(--fg); color:var(--bg); }
   .review-actions svg { transform:rotate(45deg); }
   .review-actions [data-review-step="-1"] svg { transform:rotate(225deg); }
   .review-actions button:disabled { opacity:.32; cursor:default; }
-  .listening iframe { width:100%; border:0; border-radius:12px; }
+  .listening iframe { display:block; width:100%; border:0; border-radius:12px; }
+  .capabilities { container-type:inline-size; }
+  .capabilities :global(.capability-grid) { grid-template-columns:1fr; }
+  @container (min-width:600px) {
+    .capabilities :global(.capability-grid) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  }
+  @container (min-width:900px) {
+    .capabilities :global(.capability-grid) { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .capabilities :global(.capability-grid h3) { --framer-size:22px; }
+  }
   @media (810px <= width < 1200px) {
     .about-sections { gap:40px; }
     .about-intro { gap:28px; }
     .about-portrait { height:450px; }
     .reviews,.capabilities { gap:64px; }
-    .review-track { grid-auto-columns:calc((100% - 16px) / 2); }
-    .review-actions { display:none; }
+    .reviews { row-gap:0; }
+    .reviews h2 { margin-bottom:64px; }
+    .review-actions { margin-top:32px; }
   }
   @media (width < 810px) {
     .about-page { padding-block:50px 100px; }
     .about-page h1 { margin-bottom:64px; }
     .about-sections { gap:36px; }
-    .about-intro { grid-template-columns:1fr; }
+    .about-intro { grid-template-columns:1fr; gap:28px; }
     .about-portrait { height:443px; }
     .reviews,.capabilities { padding-block:40px; }
-    .review-track { display:grid; grid-auto-flow:row; grid-auto-columns:auto; gap:24px; overflow:visible; }
+    .review-track { grid-auto-flow:row; grid-auto-columns:auto; gap:20px; overflow:visible; }
     .review-number,.review-actions { display:none; }
     .review figure { min-height:380px; gap:22px; }
     .listening { gap:20px; }
