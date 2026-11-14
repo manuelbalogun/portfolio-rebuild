@@ -22,7 +22,7 @@ const related = item?.work && work.filter(x => f.Works?.includes(x.id))
 const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', { dateStyle:'medium', timeZone:'UTC' }).format(new Date(date))
 // The Work template orders the visible layers independently of the CMS field order.
 const sections = [
-  'Content 1', 'Desktop Video', 'Video', 'Video caption', 'Video (Android)', 'Image', 'Image 7',
+  'Content 1', 'Desktop Video', 'Video', 'Video (Android)', 'Image', 'Image 7',
   'Content 2', 'Notion Embed', 'Image 2', 'Image 8',
   'Content 3', 'Image 3', 'Image 9',
   'Content 4', 'Desktop Video 2', 'Image 4', 'Image 10',
@@ -69,8 +69,11 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
       {sections.filter(k => f[k]).map(k => {
         const url=asset(f[k]);
         if (k === 'Notion Embed') return <section><iframe title="BlishPay case study notes" src="https://jolly-nannyberry-4bd.notion.site/ebd//669d487f8c594779acf948289e21de44" height="600" loading="lazy"></iframe></section>
-        if (k.startsWith('Content') || k === 'Video caption') return <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f[k])} />
-        return url && (k.includes('Video') ? <div class:list={["detail-video", {"portrait-video":!k.startsWith('Desktop'), "android-video":k.includes('Android') }]}><video src={url} muted loop playsinline preload="metadata" data-project-video></video></div> : <img src={url} alt={f[k]?.alt ?? ''} {...assetDimensions(f[k])} loading="lazy" />)
+        if (k.startsWith('Content')) return <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f[k])} />
+        return url && (k.includes('Video') ? <div class:list={["detail-video", {"portrait-video":!k.startsWith('Desktop'), "android-video":k.includes('Android') }]}>
+          <video src={url} muted loop playsinline preload="metadata" data-project-video></video>
+          {k === 'Video' && <div class="video-caption" data-framer-text="eOtSdnPmc" set:html={rich(f['Video caption'])} />}
+        </div> : <img src={url} alt={f[k]?.alt ?? ''} {...assetDimensions(f[k])} loading="lazy" />)
       })}
     </> : <div class="article-copy">
       {rich(f.Quote) && <div class="detail-copy article-quote" data-framer-text="aoSxOeeec" set:html={rich(f.Quote)} />}
@@ -117,11 +120,11 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   }
 </script>
 <style>
-  .not-found { min-height:90vh; padding:80px 0; text-align:center; }
-  .not-found h1 { margin:0 0 10px; }
+  .not-found { min-height:90vh; padding:80px 0; text-align:center; display:flex; flex-direction:column; justify-content:center; gap:100px; }
+  .not-found h1 { margin:0; }
   .not-found p { margin:0; }
   @media (width < 1200px) { .not-found { min-height:80vh; } }
-  @media (width < 810px) { .not-found { padding:50px 0; } }
+  @media (width < 810px) { .not-found { padding:50px 0; gap:64px; } }
   article.detail { padding-block:80px 120px; }
   .detail-intro { display:grid; gap:10px; margin-bottom:39px; }
   .project-detail .detail-intro { margin-bottom:40px; }
@@ -135,7 +138,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .article-copy { display:grid; gap:48px; width:min(100%,668px); justify-self:center; }
   .article-quote :global(blockquote) { margin:0; padding:30px 40px 30px 48px; }
   .article-quote :global(p) { font-size:26px; line-height:1.5; }
-  .article-copy .detail-copy :global(h5) { margin:40px 0 24px; font:600 22px/1.4 "DM Sans",sans-serif; }
+  .detail-copy :global(h5) { margin:40px 0 24px; font:600 22px/1.4 "DM Sans",sans-serif; }
   .article-copy :global(ol),.article-copy :global(ul) { padding-inline-start:24px; margin-block:20px 24px; }
   .article-copy :global(li > ol),.article-copy :global(li > ul) { margin-block:0; }
   .article-copy :global(ol ol) { list-style-type:lower-alpha; }
@@ -143,8 +146,10 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .detail-copy :global(:first-child) { margin-top:0; }
   .detail-copy :global(:last-child) { margin-bottom:0; }
   .detail-copy :global(h1),.detail-copy :global(h2),.detail-copy :global(h3),.detail-copy :global(h4) { font:600 1.2em/1.4 "DM Sans",sans-serif; margin:1.5em 0 .5em; }
-  .portrait-video { width:min(100%,343px); justify-self:center; }
+  .portrait-video { width:min(100%,343px); justify-self:center; padding-block:80px; }
   .android-video { width:min(100%,360px); }
+  .video-caption { margin-top:16px; text-align:center; }
+  .video-caption :global(p) { margin:0; }
   iframe { width:100%; border:0; border-radius:8px; }
   .case-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:68px; }
   .case-intro dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:35px; margin:0; align-content:start; }
@@ -161,8 +166,11 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     .article-detail.detail .detail-content .detail-hero { height:200px; }
     .article-detail .detail-content { gap:48px; }
     .article-quote :global(p) { font-size:20px; }
-    .article-copy .detail-copy :global(h5) { font-size:16px; }
-    .portrait-video { width:min(100%,240px); }
+    .detail-copy :global(h5) { font-size:16px; }
+    .project-detail .detail-copy :global(p) { margin-bottom:35px; }
+    .project-detail .detail-copy :global(h5) { margin-bottom:35px; }
+    .project-detail .detail-copy :global(:last-child) { margin-bottom:0; }
+    .portrait-video { width:min(100%,240px); padding-block:60px; }
     .android-video { width:min(100%,260px); }
     .related { padding-top:32px; }
     .article-detail .related { padding-top:48px; }

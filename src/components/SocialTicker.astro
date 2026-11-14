@@ -1,7 +1,7 @@
 ---
-const { links } = Astro.props
+const { links, tallOnTablet, contact } = Astro.props
 ---
-<footer class="social-ticker" aria-label="Contact and social links">
+<footer class:list={['social-ticker', { 'tall-on-tablet': tallOnTablet, 'contact-ticker': contact }]} aria-label="Contact and social links">
   <div class="social-track">
     {[false, true].map(copy => <div class="social-group" aria-hidden={copy ? 'true' : undefined}>
       {links.map(([label, href]) => <>
@@ -57,8 +57,11 @@ const { links } = Astro.props
   .keyboard-active { overflow-x: auto; }
   .keyboard-active .social-track { transform: none !important; }
   .keyboard-active [aria-hidden="true"].social-group { display: none; }
-  @media (810px <= width < 1200px) { .social-ticker { height: 250px; } }
-  @media (width < 810px) { .social-ticker { height: 200px; } }
+  @media (810px <= width < 1200px) { .social-ticker:not(.tall-on-tablet) { height: 250px; } }
+  @media (width < 810px) {
+    .social-ticker { height: 140px; }
+    .contact-ticker { height: 180px; }
+  }
   @media (prefers-reduced-motion: reduce) {
     .social-ticker { overflow-x: auto; }
     .social-group[aria-hidden="true"] { display: none; }
