@@ -4249,7 +4249,7 @@
                 "opacity": 1,
                 "position": "relative",
                 "tag": "p",
-                "text": "resume ↗",
+                "text": "resume",
                 "visible": true,
                 "width": "auto",
                 "children": [
@@ -4262,7 +4262,7 @@
                       {
                         "id": "v:ZAwnLyrNF:0:0",
                         "type": "TextRun",
-                        "text": "resume ↗",
+                        "text": "resume",
                         "bold": false,
                         "italic": false,
                         "inlineCode": false,
@@ -4870,7 +4870,7 @@
                 "opacity": 1,
                 "position": "relative",
                 "tag": "p",
-                "text": "resume ↗",
+                "text": "resume",
                 "visible": true,
                 "width": "auto",
                 "children": [
@@ -4883,7 +4883,7 @@
                       {
                         "id": "v:ghIr6gR2pZAwnLyrNF:0:0",
                         "type": "TextRun",
-                        "text": "resume ↗",
+                        "text": "resume",
                         "bold": false,
                         "italic": false,
                         "inlineCode": false,

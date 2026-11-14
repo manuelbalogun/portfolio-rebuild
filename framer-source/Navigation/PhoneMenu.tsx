@@ -154,7 +154,7 @@ export default function PhoneMenu({ links = defaultLinks, resume = resumeUrl, st
                             style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "clamp(58px, 9dvh, 82px)", padding: "5px 0", boxSizing: "border-box", fontSize: "clamp(32px, 10vw, 44px)", letterSpacing: "-0.048em", fontWeight: 500, lineHeight: 1.05, color: "inherit", textDecoration: "none" }}>
                             <span style={{ position: "relative" }}>
                                 {current && <span aria-hidden="true" style={{ position: "absolute", insetInlineEnd: "calc(100% + 11px)", top: "50%", transform: "translateY(-50%)", width: 9, height: 9, background: "currentColor" }}/>}
-                            {label}{external && <span aria-hidden="true" style={{ position: "absolute", insetInlineStart: "calc(100% + 11px)", top: "50%", transform: "translateY(-50%)", fontSize: 20 }}>↗</span>}
+                            {label}
                             </span>
                         </a>
                     )
