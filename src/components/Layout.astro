@@ -161,10 +161,10 @@ sync()
 .archive{padding-top:80px}
 .archive-hero{margin-bottom:100px}
 .archive-hero h1{font-size:min(180px,20vw);line-height:1.1;letter-spacing:-.02em;margin:0}
-.cards{gap:80px}
+.cards:has(.card-caption){gap:80px}
 .card-image{border-radius:8px}
-.card-caption{display:flex;align-items:flex-start;gap:40px;margin-top:20px;padding-inline:8px}
-.card-caption a{flex-shrink:0;font-weight:600;letter-spacing:-.03em}
+.cards .card-caption{display:flex;align-items:flex-start;gap:40px;margin-top:20px;padding-inline:8px}
+.cards .card-caption a{flex:0 0 auto;font-weight:600;letter-spacing:-.03em}
 .card-caption p{font-weight:300;max-width:760px}
 .writing-list{margin-bottom:80px}
 .writing-row{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:117px;border-bottom:1px solid var(--switch);text-decoration:none;font-size:20px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
@@ -187,7 +187,7 @@ sync()
   .home-section h2{font-size:30px;margin-bottom:0}
   .archive-hero{margin-bottom:64px}
   .archive-hero h1{font-size:min(80px,21vw)}
-  .cards{gap:60px}
+  .cards:has(.card-caption){gap:60px}
   .cards .card-caption{gap:40px;margin-top:20px;padding-inline:4px}
   .card-caption a{max-width:42%}
   .writing-list .writing-row{min-height:0;flex-direction:column;justify-content:flex-start;gap:4px;padding-bottom:24px;font-size:16px}
