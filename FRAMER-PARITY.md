@@ -9,6 +9,8 @@ Use the published Framer site and its current layer definitions as the reference
 - [ ] Compare project and writing cards, hover states and the phone-only 15-word/three-line cap.
 - [ ] Check shared typography, token resolution, horizontal alignment and breakpoint boundaries.
 
+Compared the open phone menu at 390 px and matched the navigation inset, link rows, and 44 px contact-link targets. Measured footer heights on desktop, tablet and mobile and applied the page-specific sizes.
+
 ## Static routes
 
 - [ ] `/` — verify hero typography and portrait motion, scroll cue and section spacing.
@@ -18,6 +20,8 @@ Use the published Framer site and its current layer definitions as the reference
 - [ ] `/history` — chronology and tools components rebuilt from the Framer definitions. Browser comparison pending.
 - [ ] `/contact` — form layout and social links rebuilt. The form opens an email draft while direct delivery is unconfigured.
 - [ ] `/404` — match the original typography, viewport spacing and inline Work link. Verify an unknown route returns HTTP 404.
+
+Verified the mobile 404 layout and HTTP 404 for an unknown route. Compared About’s desktop sections and mobile card heights, and exercised the desktop testimonial controls. History’s desktop chronology matches the source once its entrance animation settles.
 
 ## Project detail routes
 

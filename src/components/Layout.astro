@@ -118,11 +118,11 @@ sync()
 .card-image:hover:after{background:var(--token-15e5045b-72d2-4863-9f3d-88403f3260e1)}
 #phone-menu .header-row{flex:none;margin-block:0}
 #phone-menu .logo{width:44px;height:44px}
-.phone-links,.phone-contact{width:auto;margin-inline:24px}
-.phone-links{margin-top:clamp(12px,calc(9dvh - 20px),66px)}
-.phone-links a{gap:11px;padding-block:5px}
-.phone-contact{padding-top:0;color:var(--token-0d5fd483-64ce-449b-8a47-c563e3690c67)}
-.phone-contact a{display:flex;align-items:center;min-height:44px}
+#phone-menu .phone-links,#phone-menu .phone-contact{width:auto;margin-inline:24px}
+#phone-menu .phone-links{margin-top:clamp(12px,calc(9dvh - 20px),66px)}
+#phone-menu .phone-links a{gap:11px;padding-block:5px}
+#phone-menu .phone-contact{padding-top:0;color:var(--token-0d5fd483-64ce-449b-8a47-c563e3690c67)}
+#phone-menu .phone-contact a{display:flex;align-items:center;min-height:44px}
 .logo svg{width:20px;height:25px}
 .header-row .switch{width:52px;height:28px;padding:2px}
 .header-row .switch span{width:24px;height:24px}
@@ -166,8 +166,12 @@ sync()
 .hero-name h1 span{display:block}
 .hero-name img{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:176px;height:280px;object-fit:cover;border-radius:100px;background:var(--switch)}
 .hero-summary{max-width:600px;margin:16px auto;font-size:22px;line-height:1.5;letter-spacing:-.03em}
-.hero-scroll{display:inline-grid;justify-items:center;gap:10px;margin-top:44px;text-decoration:none}
-.hero-scroll:before{content:"";display:block;width:3px;height:33px;background:var(--switch);border-top:14px solid var(--muted)}
+.hero-scroll{position:relative;display:inline-grid;justify-items:center;gap:10px;margin-top:44px;text-decoration:none}
+.hero-scroll:before,.hero-scroll:after{content:"";width:3px}
+.hero-scroll:before{display:block;height:33px;background:color-mix(in srgb,var(--fg) 20%,transparent)}
+.hero-scroll:after{position:absolute;top:0;height:14px;background:color-mix(in srgb,var(--fg) 30%,transparent);animation:scroll-cue 1.5s ease-in-out infinite alternate}
+@keyframes scroll-cue{to{transform:translateY(19px)}}
+@media(prefers-reduced-motion:reduce){.hero-scroll:after{animation:none}}
 .home-section{margin-top:180px;scroll-margin-top:105px}
 .home-section h2{font-size:32px;line-height:1.4;letter-spacing:.04em;font-weight:700;margin:0 0 64px}
 .archive{padding-top:80px}
