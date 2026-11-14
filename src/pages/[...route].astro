@@ -160,7 +160,8 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     .detail .detail-content .detail-hero { height:auto; }
     .article-detail.detail .detail-content .detail-hero { height:200px; }
     .article-detail .detail-content { gap:48px; }
-    .article-quote :global(blockquote) { padding-inline:24px; }
+    .article-quote :global(p) { font-size:20px; }
+    .article-copy .detail-copy :global(h5) { font-size:16px; }
     .portrait-video { width:min(100%,240px); }
     .android-video { width:min(100%,260px); }
     .related { padding-top:32px; }
