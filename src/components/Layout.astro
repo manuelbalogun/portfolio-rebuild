@@ -24,14 +24,14 @@ const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.7
 </script>
 </head><body>
 <header class="site-header"><div class="header-row">
-<button class="menu-button" aria-label="Open menu" aria-controls="phone-menu" aria-expanded="false" type="button"><svg width="34" height="24" viewBox="0 0 34 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M0 2h34M0 12h15M0 22h25"/></svg></button>
+<button class="menu-button" aria-label="Open menu" aria-controls="phone-menu" aria-expanded="false" type="button"><svg width="34" height="21" viewBox="0 0 34 21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M1 0.8L33 0.8"/><path d="M1 20.2L33 20.2"/></svg></button>
 <a class="logo" href="/" aria-label="Homepage"><svg width="28" height="35" viewBox="0 0 28 35" aria-hidden="true"><path fill="currentColor" d={mark}/></svg></a>
 <nav class="wide-nav" aria-label="Main navigation">{links.map(label => <a data-framer-text="mLeog5MKD" data-framer-link="LrU_WZXZ4" href={'/' + label}>{label}</a>)}<a data-framer-text="mLeog5MKD" data-framer-link="LrU_WZXZ4" href={resume} target="_blank" rel="noopener noreferrer">resume <span aria-hidden="true">↗</span></a></nav>
 <button type="button" class="switch" role="switch" aria-label="Dark mode" aria-checked="false" data-theme-button><span></span></button>
 </div></header>
 <dialog id="phone-menu" aria-label="Mobile menu">
 <div class="header-row">
-<button type="button" class="menu-button close" aria-label="Close menu"><svg width="34" height="24" viewBox="0 0 34 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 3L26 21"/><path d="M0 12L15 12" opacity="0"/><path d="M8 21L26 3"/></svg></button>
+<button type="button" class="menu-button close" aria-label="Close menu"><svg width="34" height="21" viewBox="0 0 34 21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M7.5 1L26.5 20"/><path d="M7.5 20L26.5 1"/></svg></button>
 <a class="logo" href="/" aria-label="Homepage"><svg width="28" height="35" viewBox="0 0 28 35" aria-hidden="true"><path fill="currentColor" d={mark}/></svg></a>
 <button type="button" class="switch" role="switch" aria-label="Dark mode" aria-checked="false" data-theme-button><span></span></button>
 </div>
@@ -49,14 +49,13 @@ function animateMenuIcon(opening: boolean) {
     if (reduced.matches) return
     const paths = closeButton.querySelectorAll('path')
     const positions = [
-        ['path("M0 2L34 2")', 'path("M8 3L26 21")'],
-        ['path("M0 22L25 22")', 'path("M8 21L26 3")'],
+        ['path("M1 0.8L33 0.8")', 'path("M7.5 1L26.5 20")'],
+        ['path("M1 20.2L33 20.2")', 'path("M7.5 20L26.5 1")'],
     ]
     const options = {duration:180, easing:'ease-in-out', direction:opening ? 'normal' : 'reverse', fill:'both'} as const
     paths.forEach(path => path.getAnimations().forEach(animation => animation.cancel()))
     paths[0].animate(positions[0].map(d => ({d})), options)
-    paths[1].animate([{opacity:1}, {opacity:0}], options)
-    return paths[2].animate(positions[1].map(d => ({d})), options)
+    return paths[1].animate(positions[1].map(d => ({d})), options)
 }
 button.addEventListener('click', () => {
     menu.showModal()
