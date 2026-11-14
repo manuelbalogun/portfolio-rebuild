@@ -83,7 +83,8 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
         return url && (k.includes('Video') ? <div class:list={["detail-video", {"portrait-video":!k.startsWith('Desktop'), "android-video":k.includes('Android') }]}>
           <video src={url} muted loop playsinline preload="metadata" data-project-video></video>
           {k === 'Video' && <div class="video-caption" data-framer-text="eOtSdnPmc" set:html={rich(f['Video caption'])} />}
-        </div> : <img src={url} alt={f[k]?.alt ?? ''} {...assetDimensions(f[k])} loading="lazy" />)
+        </div> : <img class:list={{ 'case-image-spaced': k === 'Image 3' || k === 'Image 9', 'case-image-bottom-space': k === 'Image 5' }}
+          src={url} alt={f[k]?.alt ?? ''} {...assetDimensions(f[k])} loading="lazy" />)
       })}
     </> : <div class="article-copy">
       {rich(f.Quote) && <div class="detail-copy article-quote" set:html={rich(f.Quote)} />}
@@ -130,10 +131,10 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   }
 </script>
 <style>
-  .not-found { min-height:90vh; padding:80px 0; text-align:center; display:flex; flex-direction:column; justify-content:center; gap:100px; }
+  .not-found { height:90vh; padding:80px 0; text-align:center; display:flex; flex-direction:column; justify-content:center; gap:100px; }
   .not-found h1 { margin:0; }
   .not-found p { margin:0; }
-  @media (width < 1200px) { .not-found { min-height:80vh; } }
+  @media (width < 1200px) { .not-found { height:80vh; } }
   @media (width < 810px) { .not-found { padding:50px 0; gap:64px; } }
   article.detail { padding-block:80px 120px; }
   .detail-intro { display:grid; gap:10px; margin-bottom:39px; }
@@ -179,14 +180,19 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .android-video { width:min(100%,360px); }
   .video-caption { margin-top:16px; text-align:center; }
   .video-caption :global(p) { margin:0; }
-  iframe { width:100%; border:0; border-radius:8px; }
+  iframe { display:block; width:100%; border:0; border-radius:8px; }
   .case-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:68px; }
   .case-intro dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:35px; margin:0; align-content:start; }
-  .related { margin:0; padding-top:100px; }
+  .related { margin:0; padding-top:139px; }
+  .project-detail .related { padding-top:140px; }
   .detail .related { margin:0; }
   .related-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:24px; margin-bottom:24px; border-bottom:1px solid var(--switch); }
-  .related-heading h2 { margin:0; color:var(--token-b6662621-a415-40fc-9ad6-7fe115a62827); }
+  .article-detail .related-heading { padding-bottom:0; border-bottom:0; }
+  .article-detail .related-heading::after { content:""; position:absolute; inset:auto 0 -24px; height:1px; background:var(--switch); }
+  .article-detail .related-heading { position:relative; margin-bottom:49px; }
   .project-detail .related-heading { margin-bottom:40px; }
+  .project-detail .related :global(.related-cards) { gap:40px; }
+  .related-heading h2 { margin:0; color:var(--token-b6662621-a415-40fc-9ad6-7fe115a62827); }
   @media (810px <= width < 1200px) {
     .project-detail.detail .detail-content .detail-hero { height:auto; }
   }
@@ -195,6 +201,8 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     .detail-intro { margin-bottom:25px; }
     .project-detail .detail-intro { margin-bottom:25px; }
     .project-detail .detail-hero { margin-block:20px; }
+    .case-image-spaced { margin-block:20px 40px; }
+    .case-image-bottom-space { margin-bottom:20px; }
     .detail-content { gap:40px; }
     .detail .detail-content .detail-hero { height:auto; }
     .article-detail.detail .detail-content .detail-hero { height:200px; }
@@ -207,8 +215,9 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     .project-detail .detail-copy :global(:last-child) { margin-bottom:0; }
     .portrait-video { width:min(100%,240px); padding-block:60px; }
     .android-video { width:min(100%,260px); }
-    .related { padding-top:32px; }
-    .article-detail .related { padding-top:48px; }
+    .project-detail .related { padding-top:57px; }
+    .project-detail .related :global(.related-cards) { gap:32px; }
+    .article-detail .related { padding-top:73px; }
     .case-intro { grid-template-columns:1fr; gap:32px; }
   }
 </style>
