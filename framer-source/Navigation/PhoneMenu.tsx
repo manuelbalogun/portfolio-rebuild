@@ -135,7 +135,7 @@ export default function PhoneMenu({ links = defaultLinks, resume = resumeUrl, st
     const content = (
         <div style={{ minHeight: canvasOpen ? 700 : "100%", boxSizing: "border-box", display: "flex", flexDirection: "column", padding: "0 0 max(22px, env(safe-area-inset-bottom))", background, color: foreground, fontFamily: '"DM Sans", sans-serif', letterSpacing: "-0.03em" }}>
             <header style={{ display: "grid", gridTemplateColumns: "1fr auto 1fr", alignItems: "center", height: 50, marginTop: headerPosition.top, marginInline: headerPosition.left }}>
-                <button type="button" onClick={close} autoFocus={!canvasOpen} aria-label="Close menu" style={{ ...button, justifyItems: "start", color: dark ? "#bdbdbd" : "#5f5f5f" }}>
+                <button type="button" onClick={close} autoFocus={!canvasOpen} aria-label="Close menu" style={{ ...button, justifyItems: "start", outline: "none", color: dark ? "#bdbdbd" : "#5f5f5f" }}>
                     <MenuGlyph expanded={!closing} animateIn={!canvasOpen} />
                 </button>
                 <a href="/" onClick={event => followLink(event, "/")} aria-label="Homepage" style={{ color: "inherit", display: "grid", placeItems: "center", width: 44, height: 44 }}>
