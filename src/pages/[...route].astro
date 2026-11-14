@@ -4,7 +4,7 @@ import Cards from '../components/Cards.astro'
 import AboutPage from '../components/AboutPage.astro'
 import HistoryPage from '../components/HistoryPage.astro'
 import ContactPage from '../components/ContactPage.astro'
-import { asset, rich, work, writing } from '../lib/content'
+import { asset, assetDimensions, rich, work, writing } from '../lib/content'
 import pages from '../data/pages.json'
 
 export function getStaticPaths() {
@@ -70,7 +70,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
         const url=asset(f[k]);
         if (k === 'Notion Embed') return <section><iframe title="BlishPay case study notes" src="https://jolly-nannyberry-4bd.notion.site/ebd//669d487f8c594779acf948289e21de44" height="600" loading="lazy"></iframe></section>
         if (k.startsWith('Content') || k === 'Video caption') return <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f[k])} />
-        return url && (k.includes('Video') ? <div class:list={["detail-video", {"portrait-video":!k.startsWith('Desktop'), "android-video":k.includes('Android') }]}><video src={url} muted loop playsinline preload="metadata" data-project-video></video></div> : <img src={url} alt={f[k]?.alt ?? ''} loading="lazy" />)
+        return url && (k.includes('Video') ? <div class:list={["detail-video", {"portrait-video":!k.startsWith('Desktop'), "android-video":k.includes('Android') }]}><video src={url} muted loop playsinline preload="metadata" data-project-video></video></div> : <img src={url} alt={f[k]?.alt ?? ''} {...assetDimensions(f[k])} loading="lazy" />)
       })}
     </> : <div class="article-copy">
       {rich(f.Quote) && <div class="detail-copy article-quote" data-framer-text="aoSxOeeec" set:html={rich(f.Quote)} />}
@@ -142,7 +142,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .android-video { width:min(100%,360px); }
   iframe { width:100%; border:0; border-radius:8px; }
   .case-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:68px; }
-  .case-intro dl { display:grid; gap:35px; margin:0; align-content:start; }
+  .case-intro dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:35px; margin:0; align-content:start; }
   .related { margin:0; padding-top:100px; }
   .detail .related { margin:0; }
   .related-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:24px; margin-bottom:24px; border-bottom:1px solid var(--switch); }

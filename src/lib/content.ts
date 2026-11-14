@@ -1,6 +1,6 @@
 type Item = { id: string; work: boolean; fields: Record<string, any> }
 const entries = Object.values(import.meta.glob<Item>('../data/cms/*.json', { eager: true, import: 'default' }))
-const ordered = ['better','fanndrop-wallet','fanndrop-create','blish-pay','upace']
+const ordered = ['fanndrop-wallet','fanndrop-create','blish-pay','better','upace']
 const localAssets = new Set(Object.keys(import.meta.glob('../../public/media/*')).map(path => path.split('/').pop()))
 export const work = entries.filter(x => x.work).sort((a,b) => ordered.indexOf(a.fields.Slug) - ordered.indexOf(b.fields.Slug))
 export const writing = entries.filter(x => !x.work).sort((a,b) => String(b.fields.Date).localeCompare(String(a.fields.Date)))
@@ -13,6 +13,15 @@ export function asset(value: any): string | undefined {
         return 'https://framerusercontent.com/' + (/\.(mp4|webm|mov|pdf)$/i.test(ref[1]) ? 'assets/' : 'images/') + ref[1]
     }
     if (/^https?:\/\//.test(src)) return src
+}
+export function assetDimensions(value: any) {
+    const src = typeof value === 'string' ? value : value?.src ?? value?.url
+    const query = src?.split('?')[1]
+    const params = new URLSearchParams(query)
+    return {
+        width: Number(params.get('width')) || undefined,
+        height: Number(params.get('height')) || undefined,
+    }
 }
 const escape = (text: unknown) => String(text ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 const blockTags = new Set(['p','h1','h2','h3','h4','h5','h6','ul','ol','li','blockquote','pre'])

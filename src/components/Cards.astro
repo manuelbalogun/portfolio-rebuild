@@ -16,7 +16,7 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
   </article>)}
 </div> : kind === 'writing' ? <div class="writing-list">
   {items.map(({fields:f}) => <a class="writing-row" href={`/writing/${f.Slug}`}>
-    <span data-framer-text="CzIaZeG1b">{f.Title}</span>
+    <span class="writing-title"><span data-framer-text="CzIaZeG1b">{f.Title}</span></span>
     {f.Date && <time data-framer-text="JdFj7OAPm" datetime={f.Date.slice(0,10)}>{formatDate(f.Date)}</time>}
   </a>)}
 </div> : <div class:list={["cards", { "related-cards": related }]}>
@@ -31,6 +31,26 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
 </article>)}
 </div>}
 <style>
+  @media (width >= 810px) {
+    .writing-title { display:flex; align-items:center; }
+    .writing-title::before {
+      content:"";
+      flex:none;
+      width:1px;
+      height:8px;
+      background:currentColor;
+      opacity:0;
+      transition:width .25s ease, margin .25s ease, opacity .25s ease;
+    }
+    .writing-row:is(:hover,:focus-visible) .writing-title::before {
+      width:8px;
+      margin-inline-end:24px;
+      opacity:1;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .writing-title::before { transition:none; }
+  }
   .recent-cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
   .recent-cards article { display:grid; align-content:start; gap:16px; }
   .recent-cards img { height:300px; object-fit:cover; }
