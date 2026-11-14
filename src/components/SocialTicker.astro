@@ -57,6 +57,7 @@ const { links, tallOnTablet, contact } = Astro.props
   .keyboard-active { overflow-x: auto; }
   .keyboard-active .social-track { transform: none !important; }
   .keyboard-active [aria-hidden="true"].social-group { display: none; }
+  @media (width >= 810px) { .social-ticker { position:sticky; bottom:0; } }
   @media (810px <= width < 1200px) { .social-ticker:not(.tall-on-tablet) { height: 250px; } }
   @media (width < 810px) {
     .social-ticker { height: 140px; }

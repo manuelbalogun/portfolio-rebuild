@@ -1,16 +1,38 @@
 ---
 import '../framer.generated.css'
 import SocialTicker from './SocialTicker.astro'
-const { title, description } = Astro.props
+const siteTitle = 'Ayodeji Balogun | Senior Product Designer'
+const {
+  title = siteTitle,
+  description = 'Creating digital experiences that people love.',
+  socialImage = 'https://framerusercontent.com/images/0aLLBultJcawkjChZBx674OoXIQ.png',
+} = Astro.props
+const canonical = new URL(Astro.url.pathname, Astro.site)
 const pathname = Astro.url.pathname.replace(/\/$/, '')
 const isContact = pathname === '/contact'
 const isDetail = /^\/(work|writing)\//.test(pathname)
+const tallFooterOnTablet = isContact || isDetail || pathname === '/about'
 const links = ['about','work','history','writing','contact']
 const resume = 'https://drive.google.com/file/d/1AI8kH_4PX4sk9ctK2D1KClXD8ojAzzww/view'
 const socials = [['email','mailto:manuelbalogun@gmail.com'],['linkedin','https://linkedin.com/in/dejistudio'],['instagram','https://instagram.com/dejistudio']]
 const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.78-1.03-9.61-2.96-1.64-1.12-1.58-3.42-.53-5.1 3.43-5.42 3.43-12.64 0-18.07C-.3 6.38-.35 4.08 1.29 2.96A17 17 0 0 1 10.9 0Z'
 ---
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>{title === 'Home' ? 'Ayodeji Balogun | Senior Product Designer' : title + ' | Ayodeji Balogun'}</title>{description && <meta name="description" content={description}/>}
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>{title}</title>
+<meta name="description" content={description} />
+<meta name="robots" content="max-image-preview:large" />
+<link rel="canonical" href={canonical.href} />
+<link rel="icon" href="/media/O3y5aNZfu03dQKtHt5ey7U4GPc.png" media="(prefers-color-scheme: light)" />
+<link rel="icon" href="/media/P4ox0jKaBnqGodin5oMYAC2Cyng.png" media="(prefers-color-scheme: dark)" />
+<link rel="apple-touch-icon" href="/media/lfxw1oETybRXLDZSNSue4Fe1E.png" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content={canonical.href} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={socialImage} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={socialImage} />
 <script is:inline>
   let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
   try {
@@ -38,8 +60,8 @@ const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.7
 <nav class="phone-links" aria-label="Main navigation">{links.map(label => <a href={'/' + label} aria-current={Astro.url.pathname.split('/')[1] === label ? 'page' : undefined}><span>{label}</span></a>)}<a href={resume} target="_blank" rel="noopener noreferrer">resume</a></nav>
 <div class="phone-contact">{socials.map(([label,href]) => <a href={href}>{label}</a>)}</div>
 </dialog>
-<main><slot/></main>
-<SocialTicker links={socials} tallOnTablet={isContact || isDetail} contact={isContact} />
+<main class="page-surface"><div class="page-content"><slot/></div></main>
+<SocialTicker links={socials} tallOnTablet={tallFooterOnTablet} contact={isContact} />
 <script>
 const menu = document.querySelector<HTMLDialogElement>('#phone-menu')!
 const button = document.querySelector<HTMLButtonElement>('.site-header .menu-button')!
@@ -131,6 +153,15 @@ sync()
 .header-row .switch{width:52px;height:28px;padding:2px 3px}
 .header-row .switch span{width:24px;height:24px}
 .related-cards .card-image{border-radius:4px}
+.related-project-card{position:relative}
+.related-project-card .card-image{position:static}
+.related-project-card .card-image::before{content:"";position:absolute;inset:0;z-index:1}
+.related-project-card .card-image:hover::after,.related-project-card .card-image:focus-visible::after{content:"";position:absolute;inset:0 0 auto;aspect-ratio:1.6;background:var(--token-15e5045b-72d2-4863-9f3d-88403f3260e1);pointer-events:none;border-radius:4px}
+.related-project-card .card-image:focus-visible::before{outline:2px solid currentColor;outline-offset:4px}
+.related-project-card .card-image img,.related-project-card .card-image::after{height:580px;aspect-ratio:auto}
+@media (width < 810px){
+  .card-caption p{text-wrap:pretty}
+}
 .related-cards .card-caption{margin-top:24px}
 .card-caption p[data-framer-text]{color:var(--muted)}
 .card-caption a[data-framer-text],.card-caption p[data-framer-text],.writing-row [data-framer-text]{font-family:"DM Sans",sans-serif;font-size:var(--framer-size)}
@@ -162,10 +193,16 @@ sync()
 </style>
 <style is:global>
 .home-hero,.archive-hero{text-align:center}
+.page-surface{position:relative;z-index:1;width:100%;background:var(--bg)}
+.page-content{width:min(90%,928px);margin-inline:auto;display:flow-root}
+@media (810px <= width < 1200px){
+  main.page-surface{width:100%}
+  .page-content{width:min(90%,730px)}
+}
 .home-hero{padding-top:80px}
 .hero-eyebrow,.hero-scroll{font-size:14px;line-height:1.1;letter-spacing:.03em;color:var(--muted);font-weight:500}
 .hero-eyebrow{margin:0 0 10px}
-.hero-name{position:relative;container-type:inline-size}
+.hero-name{position:relative;container-type:inline-size;display:grid;place-items:center;height:535px;overflow:hidden}
 .hero-name h1{font-size:min(260px,28cqw);line-height:1.1;letter-spacing:-.03em;margin:0}
 .hero-name h1 span{display:block}
 .hero-name img{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:176px;height:280px;object-fit:cover;border-radius:100px;background:var(--switch)}
@@ -178,6 +215,21 @@ sync()
 @media(prefers-reduced-motion:reduce){.hero-scroll:after{animation:none}}
 .home-section{margin-top:180px;scroll-margin-top:105px}
 .home-section h2{font-size:32px;line-height:1.4;letter-spacing:.04em;font-weight:700;margin:0 0 64px}
+.home-section h2 a{display:flex;align-items:center;gap:40px;text-decoration:none}
+.home-heading-lines{position:relative;flex:1;height:4px}
+.home-heading-lines::before,.home-heading-lines::after,.home-heading-lines span::before,.home-heading-lines span::after{position:absolute;content:"";height:4px;border-radius:2px}
+.home-heading-lines::before{inset:0;background:var(--switch)}
+.home-heading-lines::after{right:0;width:40px;background:var(--fg)}
+.home-heading-lines span::before,.home-heading-lines span::after{right:0;width:20px;background:var(--fg)}
+@media (hover:hover){
+  .home-section a:is(:hover,:focus-visible) .home-heading-lines::before{right:180px}
+  .home-section a:is(:hover,:focus-visible) .home-heading-lines::after{right:40px;width:100px}
+  .home-section a:is(:hover,:focus-visible) .home-heading-lines span::before{transform:rotate(40deg);transform-origin:right center}
+  .home-section a:is(:hover,:focus-visible) .home-heading-lines span::after{transform:rotate(-40deg);transform-origin:right center}
+}
+@media (prefers-reduced-motion:no-preference){
+  .home-heading-lines::before,.home-heading-lines::after,.home-heading-lines span::before,.home-heading-lines span::after{transition:right .25s,width .25s,transform .25s}
+}
 .archive{padding-top:80px}
 .archive-hero{margin-bottom:100px}
 .archive-hero h1{font-size:min(180px,20vw);line-height:1.1;letter-spacing:-.02em;margin:0}
@@ -190,21 +242,19 @@ sync()
 .writing-row{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:117px;border-bottom:1px solid var(--switch);text-decoration:none;font-size:20px;font-weight:600;line-height:1.4;letter-spacing:-.03em}
 .writing-row time{flex-shrink:0;color:var(--muted);font-size:16px;font-weight:500}
 .writing-row:is(:hover,:focus-visible){color:var(--fg)}
-@media (width >= 810px){
-  .home-section h2{margin-bottom:24px}
-  #selected-work{margin-top:189px}
-  #selected-work + .home-section{margin-top:220px}
-}
 @media (min-width:810px) and (max-width:1199px){.archive-hero h1{font-size:min(160px,18vw)}}
+@media (810px <= width < 1200px){.hero-name{height:377px}.cards:has(.card-caption){gap:60px}}
 @media (max-width:809px){
   .home-hero,.archive{padding-top:50px}
   .hero-name h1{font-size:min(120px,24cqw);line-height:1.06;letter-spacing:-.02em}
   .hero-name img{width:88px;height:140px}
+  .hero-name{height:179px}
+  .hero-name img{top:17px;transform:translateX(-50%)}
   .hero-eyebrow,.hero-scroll{font-size:10px}
   .hero-summary{width:88%;font-size:16px}
   .hero-scroll{margin-top:16px}
-  .home-section{margin-top:144px}
-  .home-section h2{font-size:30px;margin-bottom:0}
+  .home-section{margin-top:120px}
+  .home-section h2{font-size:30px;margin-bottom:40px}
   .archive-hero{margin-bottom:64px}
   .archive-hero h1{font-size:min(80px,21vw)}
   .cards:has(.card-caption){gap:60px}

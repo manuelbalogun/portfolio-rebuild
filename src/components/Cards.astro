@@ -20,12 +20,12 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
     {f.Date && <time data-framer-text="JdFj7OAPm" datetime={f.Date.slice(0,10)}>{formatDate(f.Date)}</time>}
   </a>)}
 </div> : <div class:list={["cards", { "related-cards": related }]}>
-{items.map(({fields:f}) => <article>
+{items.map(({fields:f}) => <article class:list={{ 'related-project-card': related }}>
   <a class="card-image" href={`/${kind}/${f.Slug}`} aria-label={f['Project Title'] ?? f.Title}>
     {asset(f['Featured Image'] ?? f.Image) && <img src={asset(f['Featured Image'] ?? f.Image)} alt="" loading="lazy" width="960" height="600" />}
   </a>
   <div class="card-caption">
-    <a data-framer-text="ynp2uU0R9" data-framer-link="n8cnDcXiJ" href={`/${kind}/${f.Slug}`}>{f['Project Title'] ?? f.Title}</a>
+    <a data-framer-text="ynp2uU0R9" data-framer-link="n8cnDcXiJ" href={`/${kind}/${f.Slug}`} tabindex={related ? -1 : undefined}>{f['Project Title'] ?? f.Title}</a>
     {f['Archive Description Full'] && <><p class="long" data-framer-text="fdHdD5Rmf">{f['Archive Description Full']}</p><p class="short" data-framer-text="fdHdD5Rmf">{f['Archive Description']}</p></>}
   </div>
 </article>)}

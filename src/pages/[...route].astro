@@ -18,6 +18,16 @@ const {page, item} = Astro.props
 const route = page?.path
 const f = item?.fields
 const title = f?.['Project Title'] ?? f?.Title ?? (route === '/' ? 'Home' : page?.texts[0]?.text ?? 'Portfolio')
+const browserTitle = f && (item.work ? title : `${title} - Armchair Musings`)
+const browserDescription = item?.work ? [f.Scope, f.Industry].filter(Boolean).join(' — ') || undefined : undefined
+const heroAsset = f?.['Featured Image'] ?? f?.Image
+const heroDimensions = assetDimensions(heroAsset)
+const projectImage = item?.work ? asset(heroAsset) : undefined
+const socialImage = projectImage?.startsWith('/media/')
+  ? projectImage.replace('/media/', 'https://framerusercontent.com/images/') + (
+      heroDimensions.width && heroDimensions.height ? `?width=${heroDimensions.width}&height=${heroDimensions.height}` : ''
+    )
+  : projectImage || undefined
 const related = item?.work && work.filter(x => f.Works?.includes(x.id))
 const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', { dateStyle:'medium', timeZone:'UTC' }).format(new Date(date))
 // The Work template orders the visible layers independently of the CMS field order.
@@ -30,7 +40,7 @@ const sections = [
 ]
 const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
 ---
-<Layout title={title} description={f?.['Archive Description Full']}>
+<Layout title={browserTitle || undefined} description={browserDescription} socialImage={socialImage}>
   {route === '/' && <>
     <section class="home-hero">
       <p class="hero-eyebrow" data-framer-text="eOtSdnPmc">{page.texts[0].text}</p>
@@ -41,8 +51,8 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
       <p class="hero-summary" data-framer-text="JbPvkoGVY">{page.texts[3].text}</p>
       <a class="hero-scroll" data-framer-text="eOtSdnPmc" href="#selected-work">{page.texts[4].text}</a>
     </section>
-    <section class="home-section" id="selected-work"><h2 data-framer-text="xocPJXmc6"><a data-framer-link="LrU_WZXZ4" href="/work">WORK</a></h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} /></section>
-    <section class="home-section"><h2 data-framer-text="xocPJXmc6"><a data-framer-link="LrU_WZXZ4" href="/writing">WRITING</a></h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
+    <section class="home-section" id="selected-work"><h2 data-framer-text="xocPJXmc6"><a href="/work">WORK<span class="home-heading-lines" aria-hidden="true"><span></span></span></a></h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} /></section>
+    <section class="home-section"><h2 data-framer-text="xocPJXmc6"><a href="/writing">WRITING<span class="home-heading-lines" aria-hidden="true"><span></span></span></a></h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
   </>}
   {(route === '/work' || route === '/writing') && <>
     <div class="archive"><section class="archive-hero"><h1 data-framer-text="QI9b8UKJ4">{title}</h1></section>
@@ -64,7 +74,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     <div class="detail-content">
     {item.work && <div class="case-intro"><dl>{['Industry','Team','Scope','Date'].filter(k => f[k]).map(k => <div data-framer-text="JdFj7OAPm"><dt>{k}</dt><dd>{f[k]}</dd></div>)}</dl>
       <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f['Project Description'])} /></div>}
-    {asset(f['Featured Image'] ?? f.Image) && <img class="detail-hero" src={asset(f['Featured Image'] ?? f.Image)} alt={(f['Featured Image'] ?? f.Image)?.alt ?? ''} />}
+    {asset(heroAsset) && <img class="detail-hero" src={asset(heroAsset)} alt={heroAsset?.alt ?? ''} {...heroDimensions} />}
     {item.work ? <>
       {sections.filter(k => f[k]).map(k => {
         const url=asset(f[k]);
@@ -156,11 +166,16 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .related { margin:0; padding-top:100px; }
   .detail .related { margin:0; }
   .related-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:24px; margin-bottom:24px; border-bottom:1px solid var(--switch); }
-  .related-heading h2 { margin:0; color:var(--fg); }
+  .related-heading h2 { margin:0; color:var(--token-b6662621-a415-40fc-9ad6-7fe115a62827); }
+  .project-detail .related-heading { margin-bottom:40px; }
+  @media (810px <= width < 1200px) {
+    .project-detail.detail .detail-content .detail-hero { height:auto; }
+  }
   @media (width < 810px) {
     article.detail { padding-block:30px 80px; }
     .detail-intro { margin-bottom:25px; }
     .project-detail .detail-intro { margin-bottom:25px; }
+    .project-detail .detail-hero { margin-block:20px; }
     .detail-content { gap:40px; }
     .detail .detail-content .detail-hero { height:auto; }
     .article-detail.detail .detail-content .detail-hero { height:200px; }
