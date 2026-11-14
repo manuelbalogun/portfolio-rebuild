@@ -35,8 +35,16 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
         </article>)}
       </div>
       <div class="review-actions">
-        <button type="button" data-review-step="-1" aria-label="Previous testimonial" aria-controls="review-track" disabled>←</button>
-        <button type="button" data-review-step="1" aria-label="Next testimonial" aria-controls="review-track">→</button>
+        {[-1, 1].map(step => (
+          <button type="button" data-review-step={step}
+            aria-label={step === -1 ? 'Previous testimonial' : 'Next testimonial'}
+            aria-controls="review-track" disabled={step === -1}>
+            <svg width="17" height="17" viewBox="0 0 16 16" aria-hidden="true">
+              <path fill="currentColor" transform="translate(1.123 0.612)"
+                d="M 0 0.138 L 0 1.245 C 0 1.321 0.062 1.383 0.138 1.383 L 8.111 1.383 C 8.221 1.383 8.326 1.427 8.404 1.506 L 9.862 2.964 C 9.916 3.018 9.916 3.105 9.862 3.159 L 0.041 12.982 C -0.012 13.036 -0.012 13.123 0.041 13.177 L 0.824 13.96 C 0.878 14.013 0.965 14.013 1.019 13.96 L 10.841 4.138 C 10.895 4.084 10.982 4.084 11.036 4.138 L 12.497 5.599 C 12.574 5.676 12.618 5.783 12.618 5.892 L 12.618 13.861 C 12.617 13.937 12.679 14 12.755 14 L 13.862 14 C 13.938 14 14 13.937 14 13.861 L 14 5.317 C 14 5.206 13.956 5.101 13.878 5.023 L 8.976 0.122 C 8.899 0.044 8.793 0 8.683 0 L 0.138 0 C 0.062 0 0 0.062 0 0.138 Z" />
+            </svg>
+          </button>
+        ))}
       </div>
     </section>
 
@@ -97,8 +105,10 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   .review figcaption img { flex:none; border-radius:50%; object-fit:cover; }
   .review-company { display:block; color:var(--muted); margin-top:4px; font-size:14px; }
   .review-actions { display:flex; justify-content:flex-end; gap:8px; }
-  .review-actions button { border:0; width:67px; height:67px; border-radius:50%; background:var(--fg); color:var(--bg); font-size:24px; }
-  .review-actions button:disabled { opacity:.35; cursor:default; }
+  .review-actions button { display:grid; place-items:center; padding:0; border:0; width:67px; height:67px; border-radius:50%; background:var(--fg); color:var(--bg); }
+  .review-actions svg { transform:rotate(45deg); }
+  .review-actions [data-review-step="-1"] svg { transform:rotate(225deg); }
+  .review-actions button:disabled { opacity:.32; cursor:default; }
   .listening iframe { width:100%; border:0; border-radius:12px; }
   @media (810px <= width < 1200px) {
     .about-sections { gap:40px; }
