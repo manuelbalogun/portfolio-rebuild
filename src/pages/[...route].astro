@@ -45,7 +45,14 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     <section class="home-hero">
       <p class="hero-eyebrow" data-framer-text="eOtSdnPmc">{page.texts[0].text}</p>
       <div class="hero-name">
-        <h1 data-framer-text="b15kavnK2"><span>{page.texts[1].text}</span><span>{page.texts[2].text}</span></h1>
+        <h1 data-framer-text="b15kavnK2" aria-label={`${page.texts[1].text} ${page.texts[2].text}`}>
+          <span class="hero-first-name" aria-hidden="true">
+            {Array.from(page.texts[1].text, (letter, index) => (
+              <span class="hero-name-letter" style={{ '--letter-index': index }}>{letter}</span>
+            ))}
+          </span>
+          <span class="hero-last-name" aria-hidden="true">{page.texts[2].text}</span>
+        </h1>
         {portrait && <img data-portrait-parallax src={portrait} alt="Ayodeji Balogun" width="176" height="280" fetchpriority="high" />}
       </div>
       <p class="hero-summary" data-framer-text="JbPvkoGVY">{page.texts[3].text}</p>
