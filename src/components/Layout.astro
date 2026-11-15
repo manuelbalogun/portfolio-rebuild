@@ -203,7 +203,9 @@ sync()
 .related-project-card .card-image::after{inset:0 0 auto;aspect-ratio:1.6}
 .related-project-card .card-image:focus-visible::after{opacity:1}
 .related-project-card .card-image:focus-visible::before{outline:2px solid currentColor;outline-offset:4px}
-.related-project-card .card-image img,.related-project-card .card-image::after{height:580px;aspect-ratio:auto}
+@media (width >= 810px){
+  .related-project-card .card-image img,.related-project-card .card-image::after{height:580px;aspect-ratio:auto}
+}
 @media (width < 810px){
   .card-caption p{text-wrap:pretty}
 }
