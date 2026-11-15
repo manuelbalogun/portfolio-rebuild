@@ -55,8 +55,8 @@ const { links, tallOnTablet, contact } = Astro.props
     font-weight: 900;
     font-display: swap;
   }
-  /* These offsets leave 15% of the capital-letter height below the mask. */
-  .social-ticker { --drop: 51.6px; height: 300px; width: 100%; overflow: hidden; display: grid; align-items: end; }
+  /* These offsets leave 16% of the capital-letter height below the mask. */
+  .social-ticker { --drop: 53.04px; height: 300px; width: 100%; overflow: hidden; display: grid; align-items: end; }
   .social-track, .social-group { width: max-content; display: flex; align-items: center; }
   .social-track { translate: 0 var(--drop); }
   .social-group { gap: 60px; padding-inline: 30px; }
@@ -67,11 +67,11 @@ const { links, tallOnTablet, contact } = Astro.props
   .keyboard-active [aria-hidden="true"].social-group { display: none; }
   @media (width >= 810px) { .social-ticker { position:sticky; bottom:0; } }
   @media (810px <= width < 1200px) {
-    .social-ticker { --drop: 45.2px; }
+    .social-ticker { --drop: 46.48px; }
     .social-ticker:not(.tall-on-tablet) { height: 250px; }
   }
   @media (width < 810px) {
-    .social-ticker { --drop: 22.6px; height: 140px; }
+    .social-ticker { --drop: 23.24px; height: 140px; }
     .contact-ticker { height: 180px; }
   }
   @media (prefers-reduced-motion: reduce) {
