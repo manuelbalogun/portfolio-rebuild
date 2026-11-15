@@ -7,7 +7,7 @@ const { heading, bio, closing, sections, portrait, reviews, skills } = content
 const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
 ---
 <div class="about-page">
-  <h1 data-framer-text="QI9b8UKJ4">{heading}</h1>
+  <h1 class="visually-hidden">{heading}</h1>
 
   <div class="about-sections">
     <section class="about-intro" aria-label="Biography">
@@ -86,7 +86,6 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
 
 <style>
   .about-page { padding-block:80px 120px; }
-  .about-page h1 { margin:0 0 100px; text-align:center; }
   .about-sections,.about-bio,.about-block { display:grid; }
   .about-sections { gap:80px; }
   .about-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; align-items:start; }
@@ -132,7 +131,6 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   }
   @media (width < 810px) {
     .about-page { padding-block:50px 100px; }
-    .about-page h1 { margin-bottom:64px; }
     .about-sections { gap:36px; }
     .about-intro { grid-template-columns:1fr; gap:28px; }
     .about-portrait { height:443px; }

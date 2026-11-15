@@ -1,5 +1,5 @@
 <div class="contact-page">
-  <h1 data-framer-text="QI9b8UKJ4">CONTACT</h1>
+  <h1 class="visually-hidden">Contact</h1>
   <div class="contact-grid">
     <div class="contact-intro">
       <p data-framer-text="LcnP3gp7F">Are you building the next big thing? Or you just want to say hello? Send me an email or fill this quick form.</p>
@@ -38,7 +38,6 @@
 </script>
 <style>
   .contact-page { padding-block:80px 280px; }
-  h1 { margin:0 0 100px; text-align:center; }
   .contact-grid,.contact-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; }
   .contact-intro,form { display:grid; align-content:start; gap:40px; }
   .contact-intro { align-content:space-between; }
@@ -54,7 +53,6 @@
   #contact-delivery { color:var(--muted); }
   @media (width < 810px) {
     .contact-page { padding-block:50px; }
-    h1 { margin-bottom:64px; }
     .contact-grid { grid-template-columns:1fr; }
     .contact-intro { align-content:start; }
     .contact-intro > p { font-size:16px; line-height:1.8; }

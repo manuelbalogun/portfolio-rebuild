@@ -215,7 +215,6 @@ sync()
 .home-hero .hero-summary[data-framer-text]{font-size:var(--framer-size);text-align:center}
 .hero-name h1[data-framer-text]{font-size:min(var(--framer-size),28cqw)}
 .hero-name h1[data-framer-text]{font-family:"Hero Big Shoulders",sans-serif}
-.archive-hero h1[data-framer-text]{font-size:min(var(--framer-size),20vw)}
 .home-section h2[data-framer-text]{font-size:var(--framer-size);color:var(--fg)}
 .card-caption{margin-top:20px;padding-top:4px}
 .card-caption p{margin:0;line-height:1.2;text-wrap:balance}
@@ -230,12 +229,12 @@ sync()
 @media(max-width:809px){
   html{scrollbar-gutter:stable}
   .hero-name h1[data-framer-text]{font-size:min(80px,24cqw)}
-  .archive-hero h1[data-framer-text]{font-size:min(var(--framer-size),21vw)}
   .writing-list{gap:24px}
 }
 </style>
 <style is:global>
-.home-hero,.archive-hero{text-align:center}
+.home-hero{text-align:center}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 .page-surface{position:relative;z-index:1;width:100%;background:var(--bg)}
 @media (width >= 810px){body{padding-top:30px}}
 .page-content{width:min(90%,928px);margin-inline:auto;display:flow-root}
@@ -299,8 +298,6 @@ sync()
   .home-heading-lines::before,.home-heading-lines::after,.home-heading-lines span::before,.home-heading-lines span::after{transition:right .25s,width .25s,transform .25s}
 }
 .archive{padding-top:80px}
-.archive-hero{margin-bottom:100px}
-.archive-hero h1{font-size:min(180px,20vw);line-height:1.1;letter-spacing:-.02em;margin:0}
 .cards:has(.card-caption){gap:80px}
 .card-image{border-radius:8px}
 .cards .card-caption{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:20px;padding-inline:8px}
@@ -312,7 +309,6 @@ sync()
 .writing-title{flex:0 1 649px;min-width:0}
 .writing-row time{flex-shrink:0;color:var(--muted);font-size:16px;font-weight:500}
 .writing-row:is(:hover,:focus-visible){color:var(--fg)}
-@media (min-width:810px) and (max-width:1199px){.archive-hero h1{font-size:min(160px,18vw)}}
 @media (810px <= width < 1200px){
   .hero-name{height:377px}
   .hero-name h1{letter-spacing:-.02em}
@@ -332,9 +328,7 @@ sync()
   .hero-scroll{margin-top:26px}
   .home-section{margin-top:120px}
   .home-section h2{font-size:30px;margin-bottom:40px}
-  .archive-hero{margin-bottom:64px}
   .home-section:last-child,.archive,.archive:has(.writing-list){padding-bottom:100px}
-  .archive-hero h1{font-size:min(80px,21vw)}
   .cards:has(.card-caption){gap:60px}
   .cards .card-caption{padding-inline:4px}
   .writing-list .writing-row{min-height:0;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:4px;padding-bottom:24px;font-size:16px}

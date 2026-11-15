@@ -3,7 +3,7 @@ import history from '../data/history.json'
 import ProgramGrid from './ProgramGrid.astro'
 ---
 <div class="history-page">
-  <h1 data-framer-text="QI9b8UKJ4">HISTORY</h1>
+  <h1 class="visually-hidden">History</h1>
   <div class="chronology">
     {[history.jobs.slice(0, 2), history.jobs.slice(2)].map(jobs => <div class="chronology-column">
       {jobs.map(job => <article>
@@ -20,7 +20,6 @@ import ProgramGrid from './ProgramGrid.astro'
 </div>
 <style>
   .history-page { padding-block:80px 120px; }
-  h1 { text-align:center; margin:0 0 100px; }
   .chronology { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:68px; }
   .chronology-column { display:grid; align-content:start; gap:75px; }
   article { display:grid; gap:24px; }
@@ -32,7 +31,6 @@ import ProgramGrid from './ProgramGrid.astro'
   @media (width < 1200px) { .chronology { gap:56px; } }
   @media (width < 810px) {
     .history-page { padding-block:50px 100px; }
-    h1 { margin-bottom:64px; }
     .chronology { grid-template-columns:1fr; }
     .chronology-column { gap:56px; }
     article + article { border:0; padding:0; }
