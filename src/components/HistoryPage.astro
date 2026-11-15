@@ -23,17 +23,16 @@ import ProgramGrid from './ProgramGrid.astro'
   .chronology { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:68px; }
   .chronology-column { display:grid; align-content:start; gap:75px; }
   article { display:grid; gap:24px; }
-  article + article { border-top:1px solid var(--switch); padding-top:75px; }
   h2,p { margin:0; }
   h2 { margin-bottom:8px; }
   .dates { color:var(--muted); }
   .history-tools { padding-block:12px; margin-top:64px; }
+  @media (width >= 1200px) { .history-tools :global(.capability-grid h3) { --framer-size:22px; } }
   @media (width < 1200px) { .chronology { gap:56px; } }
   @media (width < 810px) {
     .history-page { padding-block:50px 100px; }
     .chronology { grid-template-columns:1fr; }
     .chronology-column { gap:56px; }
-    article + article { border:0; padding:0; }
     .history-tools { margin-top:40px; }
   }
 </style>
