@@ -98,7 +98,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "Instagram is for polished content. Streaming platforms are for finished music. This leaves a huge gap for the rough, uncut process between the first spark of inspiration and the final release, where creativity actually takes shape. FannDrop Create is designed for everything in between.",
+            "text": "An artist with a rough track to share shouldn’t have to think through genre, vibe, credits, and album details all at once. FannDrop still needed enough structure to help fans discover and make sense of what artists posted.",
             "bold": false,
             "italic": false,
             "inlineCode": false
@@ -114,7 +114,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "As one half of a two-person design team, I worked on a couple of key features, including Create. I designed how artists create and share their work, from work-in-progress content to finished work, turning moments of inspiration into engaging experiences for their fans.",
+            "text": "I led the design of Create around that tension. The flow asks for information when it becomes relevant, with different steps for a quick post and a campaign that needs a fundraising goal and eligibility checks.",
             "bold": false,
             "italic": false,
             "inlineCode": false
@@ -578,39 +578,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "The final experience enabled artists to create and share different types of content through a consistent, cohesive, and intuitive workflow. Whether publishing music, launching campaigns, sharing stories, or engaging fans through polls, creators could move from idea to publication with minimal friction.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Designed to balance flexibility with simplicity, FannDrop Create turned an intricate set of publishing tools into a streamlined creation ecosystem that encouraged expression, increased engagement, and supported the needs of budding artists.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "By unifying multiple content formats within a scalable creation framework, I helped turn FannDrop Create into an intuitive publishing experience that empowered artists to create, engage, and fund their work with ease.",
+            "text": "The final design gives music posts, stories, polls, and campaigns a familiar starting point. From there, each format asks for what it needs. An artist can link an album when it’s relevant or see a campaign target in a familiar currency. The shared structure keeps the experience recognisable while giving each format room for its own requirements.",
             "bold": false,
             "italic": false,
             "inlineCode": false

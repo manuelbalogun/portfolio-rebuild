@@ -89,7 +89,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "Enterprise fitness platforms are built for commercial gyms. Legacy municipal software is built around rigid databases rather than member experience. This leaves a massive gap for mission-driven community hubs—like YMCAs, JCCs, and Parks & Rec centres—where digital convenience and human connection need to work together. Upace is built specifically for that space, but its web presence needed to evolve from a basic marketing site into a cohesive B2B growth engine.",
+            "text": "A recreation director might visit Upace looking for one specific tool, like a way to manage instructor substitutions. Another might want to see what Upace can do for a YMCA. The site had to answer both questions across five products and three types of facilities.",
             "bold": false,
             "italic": false,
             "inlineCode": false
@@ -105,7 +105,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "Leading the web design and Webflow development, I redesigned and built the flagship marketing experience from the ground up. I shaped how facility directors, operations leaders, and community managers discover Upace's five-part product suite, turning complex B2B software capabilities into an approachable, conversion-ready digital journey.",
+            "text": "I led the redesign and Webflow build, organising the site around two ways in: what you need to do and what kind of facility you run.",
             "bold": false,
             "italic": false,
             "inlineCode": false
@@ -581,23 +581,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "The final website positioned Upace as the definitive engagement platform for community recreation centres, uniting its expanding product suite under a clear, credible, and modern digital identity. Whether a visitor arrived looking for a mobile app for members, sub-management for instructors, or full administrative automation, they could move from initial discovery to booking a call with minimal friction.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Designed and built to balance B2B authority with community warmth, the new Webflow platform transformed a complex software ecosystem into an engaging, motion-rich web experience that strengthened brand trust and accelerated demo bookings.",
+            "text": "The redesigned site gives buyers a route into the product suite by tool or facility type, then leads them to relevant product details and a demo request. I built the pages with reusable Webflow components so the Upace team could extend the site as the product suite grew.",
             "bold": false,
             "italic": false,
             "inlineCode": false

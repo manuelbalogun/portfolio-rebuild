@@ -96,7 +96,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "Instagram is for polished content. Streaming platforms are for finished music. This leaves a huge gap in the rough, uncut process between the first inspo and the final edit - the part that actually connects fans with their favourite artists. FannDrop is for everything in between.",
+            "text": "FannDrop needed a wallet that made two kinds of money easy to tell apart. Artists earn Picks, while Drops are what users spend on the platform. The distinction mattered to how FannDrop worked, but showing both balances side by side risked making people feel like they were managing two wallets.",
             "bold": false,
             "italic": false,
             "inlineCode": false
@@ -112,7 +112,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "As one half of a two-person design team, I worked on a couple of key features, including the FannDrop Wallet. I designed how artists manage their earnings and how fans show real, cash-backed support to the artists that match their vibe.",
+            "text": "As one of two designers on the team, I led the wallet design and worked with product, engineering, and compliance to make both balances work within one experience.",
             "bold": false,
             "italic": false,
             "inlineCode": false
@@ -488,72 +488,6 @@
                     "__class": "TextRun",
                     "children": [],
                     "type": "TextRun",
-                    "text": "Maintained continuity by keeping users within the same wallet surface when changing balances.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Unified wallet activity through a consolidated notification centre.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Designed elegant filtering mechanisms that improved discoverability without cluttering the interface.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
                     "text": "Prioritised a single mental model for the wallet despite the existence of multiple underlying balances.",
                     "bold": false,
                     "italic": false,
@@ -592,59 +526,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "The final experience allowed users to interact with ",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Picks",
-            "bold": true,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": " and ",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Drops",
-            "bold": true,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": " without feeling like they were managing separate financial products. Balance switching became lightweight and intuitive, while the unified notification system provided a clear overview of wallet activity. Together, these decisions reduced cognitive load, increased transparency, and helped the FannDrop economy feel cohesive, scalable, and easy to understand.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "By combining a contextual balance switcher with a unified, filter-driven notification system, I transformed a potentially complex two-balance economy into a wallet experience that felt singular, elegant, and effortless to navigate.",
+            "text": "The final design keeps Picks and Drops distinct. Users can switch balances from the wallet screen and see activity from both in one notification centre. Filters let them narrow the view when they’re looking for a particular update. The two balances stay separate where it matters, and there’s one place to see what happened.",
             "bold": false,
             "italic": false,
             "inlineCode": false

@@ -75,7 +75,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "Social commerce has become one of the fastest-growing ways to buy and sell across Africa, but trust remains a major barrier. Buyers often worry about losing money to fraudulent vendors, while sellers need assurance that customers will honour their commitments. BlishPay was created to bridge this trust gap through a personalised, escrow-like payment experience that safeguards transactions for both parties.",
+            "text": "A buyer finds something they want on social media. The seller wants a commitment before fulfilling the order. The buyer needs to know what happens to their money if the seller doesn’t deliver. A regular payment gets the money from one person to the other and leaves both questions open.",
             "bold": false,
             "italic": false,
             "inlineCode": false
@@ -91,7 +91,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "As the founding designer, I led the end-to-end design of the product, from research and product strategy to user experience and interface design. Working closely with the founder and developers, I designed the core transaction experience, including Blish Secure, a trust-first payment system that helps buyers and sellers transact with confidence.",
+            "text": "As BlishPay’s founding designer, I worked with the founder and developers to design Blish Secure, an escrow-style payment flow that gave both sides a way to agree on the terms and follow the transaction.",
             "bold": false,
             "italic": false,
             "inlineCode": false
@@ -737,23 +737,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "BlishPay transformed high-risk social commerce transactions into a structured, trust-driven experience. By combining payment protection, shared agreements, transaction visibility, and dispute resolution within a single workflow, the platform enabled buyers and sellers to transact with greater confidence and accountability.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "As founding designer, I helped establish trust as a core product capability, turning a complex financial challenge into an intuitive experience that made online commerce safer, more accessible, and scalable.",
+            "text": "Blish Secure brought the agreement, payment status, and dispute process into one flow. Buyers and sellers could see what they’d agreed to, where the transaction stood, and what to do if something went wrong. Designing those steps together made the agreement useful from the moment both sides accepted it through to fulfilment or a dispute.",
             "bold": false,
             "italic": false,
             "inlineCode": false

@@ -80,7 +80,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "People rarely miss a dose because they stopped caring. They miss it because the alarm goes off at a time that has nothing to do with their day. A pill meant for breakfast is set for 8:00 am. On Monday, they eat at 7:30; on Saturday, at 11. The alarm fires anyway, gets dismissed, and the dose slips.",
+            "text": "A reminder for a medicine you take with breakfast might go off at 8 a.m. On Monday, you eat at 7:30. On Saturday, you eat at 11. The alarm goes off at the same time either way, and once you dismiss it, there’s one more thing to remember.",
             "bold": false,
             "italic": false,
             "inlineCode": false
@@ -96,7 +96,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "Most reminder apps make this worse by scoring the result — red marks, broken streaks, a daily percentage. That treats someone managing a long-term condition like a player losing a game. I designed and built Better to test a different idea.",
+            "text": "I designed and built Better around a different idea. If a reminder belongs to a routine, it should move when the routine moves.",
             "bold": false,
             "italic": false,
             "inlineCode": false
@@ -332,22 +332,6 @@
         ],
         "type": "TextBlock",
         "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "There are 69 screens in all, counting every state. They fall into six places plus first-run.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
       },
       {
         "__class": "TextBlock",
@@ -748,7 +732,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "Better runs on a real phone today: 69 screens in light and dark modes, a documented design system, and an Android app that puts privacy first.",
+            "text": "Better runs on Android. If dinner moves, every reminder tied to dinner moves with it in one edit. The app also shows what can stop a reminder from arriving and lets you send yourself a test notification. Those two decisions address different parts of the same problem: setting a reminder that fits your day and knowing it can actually reach you.",
             "bold": false,
             "italic": false,
             "inlineCode": false
