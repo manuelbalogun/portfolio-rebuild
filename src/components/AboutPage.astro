@@ -75,7 +75,14 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
       button.addEventListener('click', () => {
         const cards = track.querySelectorAll<HTMLElement>('.review')
         const step = cards[1].offsetLeft - cards[0].offsetLeft
-        track.scrollBy({left: step * Number(button.dataset.reviewStep), behavior: reducedMotion.matches ? 'instant' : 'smooth'})
+        const direction = Number(button.dataset.reviewStep)
+        const behavior = reducedMotion.matches ? 'instant' : 'smooth'
+        if (matchMedia('(width >= 1200px)').matches) {
+          const current = Math.round(track.scrollLeft / step)
+          track.scrollTo({left: (current + direction) * step, behavior})
+        } else {
+          track.scrollBy({left: step * direction, behavior})
+        }
       })
     }
     track.addEventListener('scroll', updateButtons, {passive:true})
@@ -95,7 +102,14 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   .about-block { gap:28px; min-width:0; }
   .about-block h2 { font-family:"DM Sans",sans-serif; font-size:var(--framer-size); }
   .reviews { grid-template-columns:minmax(0,1fr); }
-  .review-track { position:relative; display:grid; grid-auto-flow:column; grid-auto-columns:353px; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
+  .review-track {
+    --review-card-width:353px;
+    --review-gap:16px;
+    position:relative; display:grid; grid-auto-flow:column; grid-auto-columns:var(--review-card-width); gap:var(--review-gap); overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none;
+  }
+  @media (width >= 1200px) {
+    .review-track { padding-inline-end:max(0px, calc(100% - 2 * var(--review-card-width) - var(--review-gap))); }
+  }
   .review-track::-webkit-scrollbar { display:none; }
   .review { display:flex; flex-direction:column; scroll-snap-align:start; }
   .review-number { color:var(--token-cf7f1a36-59eb-4338-bfcc-22f5e0ac8819); padding:8px 0 20px; border-bottom:1px solid var(--token-b6662621-a415-40fc-9ad6-7fe115a62827); margin-bottom:24px; font-weight:600; line-height:24px; }
