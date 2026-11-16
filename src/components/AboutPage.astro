@@ -110,6 +110,12 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   .review-actions svg { transform:rotate(45deg); }
   .review-actions [data-review-step="-1"] svg { transform:rotate(225deg); }
   .review-actions button:disabled { opacity:.32; cursor:default; }
+  @media (width >= 1200px) and (hover: hover) and (pointer: fine) {
+    .review-actions button:enabled:hover { background-color:color-mix(in srgb, var(--fg) 82%, transparent); }
+  }
+  @media (width >= 1200px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .review-actions button:enabled { transition:background-color 160ms ease; }
+  }
   .listening iframe { display:block; width:100%; border:0; border-radius:12px; }
   .capabilities { container-type:inline-size; }
   .capabilities :global(.capability-grid) { grid-template-columns:1fr; }
