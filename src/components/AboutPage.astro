@@ -107,6 +107,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   .reviews { grid-template-columns:minmax(0,1fr); }
   .review-track { position:relative; display:grid; grid-auto-flow:column; grid-auto-columns:353px; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
   @media (width >= 1200px) {
+    .reviews h2 { margin-bottom:12px; }
     .review:last-child { scroll-snap-align:end; }
   }
   .review-track::-webkit-scrollbar { display:none; }
