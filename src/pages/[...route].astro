@@ -150,6 +150,8 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .detail-intro p { margin:0; }
   .article-detail .detail-intro { gap:16px; }
   .article-detail .detail-intro > * { text-align:center; }
+  .article-detail .detail-intro > :is(time,p)[data-framer-text] { letter-spacing:-.03em; }
+  .article-detail .detail-intro > p[data-framer-text] { color:var(--fg); }
   .detail-content { display:grid; gap:60px; }
   .detail-content img,.detail-content video { display:block; border-radius:8px; }
   .detail .detail-content .detail-hero { height:624px; object-fit:cover; }
@@ -175,7 +177,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     border-radius:2px;
     background:var(--token-b6662621-a415-40fc-9ad6-7fe115a62827);
   }
-  .detail-copy :global(h5) { margin:40px 0 24px; font:600 22px/1.4 "DM Sans",sans-serif; }
+  .detail-copy :global(h5) { margin:40px 0 24px; font:600 22px/1.4 "DM Sans",sans-serif; letter-spacing:-.03em; }
   .article-copy :global(ol),.article-copy :global(ul) { padding-inline-start:24px; margin-block:20px 24px; }
   .article-copy :global(li > ol),.article-copy :global(li > ul) { margin-block:0; }
   .article-copy :global(ol ol) { list-style-type:lower-alpha; }
@@ -188,6 +190,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .android-video { width:min(100%,360px); }
   .video-caption { margin-top:16px; text-align:center; }
   .video-caption :global(p) { margin:0; }
+  .video-caption[data-framer-text] { --framer-size:14px; font-size:14px; font-weight:400; letter-spacing:-.03em; color:#ababab; }
   iframe { display:block; width:100%; border:0; border-radius:8px; }
   .case-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:68px; }
   .case-intro dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:35px; margin:0; align-content:start; }
@@ -203,6 +206,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .project-detail .related :global(.related-cards) { gap:40px; }
   .related-heading h2 { margin:0; color:var(--token-b6662621-a415-40fc-9ad6-7fe115a62827); }
   @media (810px <= width < 1200px) {
+    .detail-copy :global(h5) { font-size:20px; }
     .project-detail.detail .detail-content .detail-hero { height:auto; }
   }
   @media (width < 810px) {
