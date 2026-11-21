@@ -56,7 +56,10 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
   .recent-cards .card-image { border-radius:8px; }
   .recent-cards article { display:grid; align-content:start; gap:16px; }
   .recent-cards img { height:300px; object-fit:cover; border-radius:8px; }
-  .recent-meta { display:flex; gap:8px; justify-content:space-between; color:var(--muted); }
+  .recent-title { width:75%; }
+  .recent-cards article:nth-child(even) .recent-title { justify-self:end; text-align:right; }
+  .recent-meta { display:flex; flex-direction:column; align-items:flex-start; gap:8px; color:var(--token-b6662621-a415-40fc-9ad6-7fe115a62827); }
+  .recent-cards article:nth-child(even) .recent-meta { align-items:flex-end; }
   .recent-meta time { color:var(--token-cf7f1a36-59eb-4338-bfcc-22f5e0ac8819); }
   @media (810px <= width < 1200px) {
     .recent-cards img { height:240px; }
@@ -65,5 +68,7 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
     .related-project-card .card-image img,.related-project-card .card-image::after { aspect-ratio:1.60256; }
     .recent-cards { grid-template-columns:1fr; gap:36px; }
     .recent-cards img { height:200px; }
+    .recent-cards article:nth-child(n) .recent-title { width:100%; text-align:left; }
+    .recent-cards article:nth-child(n) .recent-meta { align-items:flex-start; }
   }
 </style>
