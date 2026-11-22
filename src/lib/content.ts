@@ -23,6 +23,39 @@ export function assetDimensions(value: any) {
         height: Number(params.get('height')) || undefined,
     }
 }
+// Match Framer's responsive CDN delivery rather than scaling full palette PNGs
+// entirely in the browser. Keep asset() unchanged for video, masks and metadata.
+export const fullImageSizes = '(min-width: 1200px) 928px, (min-width: 810px) 730px, 90vw'
+export const recentImageSizes = '(min-width: 1200px) 452px, (min-width: 810px) 353px, 90vw'
+export function imageSources(value: any, sizes = fullImageSizes) {
+    const src = asset(value)
+    if (!src) return {}
+    const original = typeof value === 'string' ? value : value?.src ?? value?.url
+    const ref = /^data:framer\/asset-reference,([\w.-]+)/.exec(original)
+    const remote = ref
+        ? 'https://framerusercontent.com/images/' + ref[1]
+        : src.startsWith('https://framerusercontent.com/images/') ? src : undefined
+    if (!remote || !/\.(png|jpe?g|webp|avif)(?:\?|$)/i.test(remote)) return { src }
+    const { width, height } = assetDimensions(value)
+    if (!width || !height) return { src }
+    const url = new URL(remote)
+    url.searchParams.delete('scale-down-to')
+    url.searchParams.set('width', String(width))
+    url.searchParams.set('height', String(height))
+    const widths = [...[512, 1024, 2048].filter(candidate => candidate < width), width]
+    const srcset = widths.map(candidate => {
+        const variant = new URL(url)
+        if (candidate < width) {
+            variant.searchParams.delete('width')
+            variant.searchParams.delete('height')
+            variant.searchParams.set('scale-down-to', String(candidate))
+            variant.searchParams.set('width', String(width))
+            variant.searchParams.set('height', String(height))
+        }
+        return variant.href + ' ' + candidate + 'w'
+    }).join(', ')
+    return { src: url.href, srcset, sizes }
+}
 const escape = (text: unknown) => String(text ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 const blockTags = new Set(['p','h1','h2','h3','h4','h5','h6','ul','ol','li','blockquote','pre'])
 export function rich(value: any): string {

@@ -4,7 +4,7 @@ import Cards from '../components/Cards.astro'
 import AboutPage from '../components/AboutPage.astro'
 import HistoryPage from '../components/HistoryPage.astro'
 import ContactPage from '../components/ContactPage.astro'
-import { asset, assetDimensions, rich, work, writing } from '../lib/content'
+import { asset, assetDimensions, imageSources, rich, work, writing } from '../lib/content'
 import pages from '../data/pages.json'
 
 export function getStaticPaths() {
@@ -53,7 +53,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
           </span>
           <span class="hero-last-name" aria-hidden="true">{page.texts[2].text}</span>
         </h1>
-        {portrait && <img data-portrait-parallax src={portrait} alt="Ayodeji Balogun" width="176" height="280" fetchpriority="high" />}
+        {portrait && <img data-portrait-parallax {...imageSources(pages.find(p => p.path === '/about')?.images[0]?.[1], '(max-width: 809.98px) 88px, 176px')} alt="Ayodeji Balogun" width="176" height="280" fetchpriority="high" />}
       </div>
       <p class="hero-summary" data-framer-text="JbPvkoGVY">{page.texts[3].text}</p>
       <a class="hero-scroll" data-framer-text="eOtSdnPmc" href="#selected-work">{page.texts[4].text}</a>
@@ -81,7 +81,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     <div class="detail-content">
     {item.work && <div class="case-intro"><dl>{['Industry','Team','Scope','Date'].filter(k => f[k]).map(k => <div data-framer-text="JdFj7OAPm"><dt>{k}</dt><dd>{f[k]}</dd></div>)}</dl>
       <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f['Project Description'])} /></div>}
-    {asset(heroAsset) && <img class="detail-hero" src={asset(heroAsset)} alt={heroAsset?.alt ?? ''} {...heroDimensions} />}
+    {asset(heroAsset) && <img class="detail-hero" {...imageSources(heroAsset)} alt={heroAsset?.alt ?? ''} {...heroDimensions} />}
     {item.work ? <>
       {sections.filter(k => f[k]).map(k => {
         const url=asset(f[k]);
@@ -91,7 +91,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
           <video src={url} muted loop playsinline preload="metadata" data-project-video></video>
           {k === 'Video' && <div class="video-caption" data-framer-text="eOtSdnPmc" set:html={rich(f['Video caption'])} />}
         </div> : <img class:list={{ 'case-image-spaced': k === 'Image 3' || k === 'Image 9', 'case-image-bottom-space': k === 'Image 5' }}
-          src={url} alt={f[k]?.alt ?? ''} {...assetDimensions(f[k])} loading="lazy" />)
+          {...imageSources(f[k])} alt={f[k]?.alt ?? ''} {...assetDimensions(f[k])} loading="lazy" />)
       })}
     </> : <div class="article-copy">
       {rich(f.Quote) && <div class="detail-copy article-quote" set:html={rich(f.Quote)} />}
