@@ -25,7 +25,7 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
     {asset(f['Featured Image'] ?? f.Image) && <img {...imageSources(f['Featured Image'] ?? f.Image)} alt="" loading="lazy" width="960" height="600" />}
   </a>
   <div class="card-caption">
-    <a data-framer-text="ynp2uU0R9" data-framer-link="n8cnDcXiJ" href={`/${kind}/${f.Slug}`} tabindex="-1">{f['Project Title'] ?? f.Title}</a>
+    <a data-framer-text="ynp2uU0R9" data-framer-link={related ? 'Gs1F4qtm8' : 'n8cnDcXiJ'} href={`/${kind}/${f.Slug}`} tabindex="-1">{f['Project Title'] ?? f.Title}</a>
     {f['Archive Description Full'] && <><p class="long" data-framer-text="fdHdD5Rmf">{f['Archive Description Full']}</p><p class="short" data-framer-text="fdHdD5Rmf">{f['Archive Description']}</p></>}
   </div>
 </article>)}

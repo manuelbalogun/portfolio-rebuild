@@ -101,7 +101,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     <section class="related">
       <div class="related-heading">
         <h2 data-framer-text="JdFj7OAPm">{item.work ? 'READ NEXT' : 'RECENT POSTS'}</h2>
-        <a data-framer-text="JdFj7OAPm" data-framer-link="LrU_WZXZ4" href={item.work ? '/work' : '/writing'}>{item.work ? 'VIEW ALL' : 'VIEW ALL POSTS'}</a>
+        <a data-framer-text="JdFj7OAPm" data-framer-link={item.work ? 'Gs1F4qtm8' : 'LrU_WZXZ4'} href={item.work ? '/work' : '/writing'}>{item.work ? 'VIEW ALL' : 'VIEW ALL POSTS'}</a>
       </div>
       <Cards items={item.work ? related : writing.filter(x=>x.id!==item.id).slice(0,2)} kind={item.work ? 'work' : 'writing'} related />
     </section>
