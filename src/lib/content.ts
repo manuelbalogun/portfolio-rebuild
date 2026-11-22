@@ -58,11 +58,11 @@ export function imageSources(value: any, sizes = fullImageSizes) {
 }
 const escape = (text: unknown) => String(text ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 const blockTags = new Set(['p','h1','h2','h3','h4','h5','h6','ul','ol','li','blockquote','pre'])
-export function rich(value: any): string {
+export function rich(value: any, linkPreset?: string): string {
     if (typeof value === 'string') return escape(value)
-    if (Array.isArray(value)) return value.map(rich).join('')
+    if (Array.isArray(value)) return value.map(item => rich(item, linkPreset)).join('')
     if (!value) return ''
-    let inner = rich(value.type === 'TextRun' ? value.text : value.children ?? value.text ?? '')
+    let inner = rich(value.type === 'TextRun' ? value.text : value.children ?? value.text ?? '', linkPreset)
     if (value.type === 'TextLineBreak') return '<br>'
     if (value.type === 'TextRun') {
         if (value.bold) inner = '<strong>' + inner + '</strong>'
@@ -71,7 +71,7 @@ export function rich(value: any): string {
         const href = value.link?.href
         if (typeof href === 'string' && /^(https?:|mailto:|\/|#)/i.test(href)) {
             const target = value.link.openInNewTab ? ' target="_blank" rel="noopener noreferrer"' : ''
-            inner = '<a href="' + escape(href) + '"' + target + '>' + inner + '</a>'
+            inner = '<a' + (linkPreset ? ' data-framer-link="' + escape(linkPreset) + '"' : '') + ' href="' + escape(href) + '"' + target + '>' + inner + '</a>'
         }
         return inner
     }

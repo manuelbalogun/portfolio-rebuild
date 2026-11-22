@@ -80,16 +80,16 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     </header>
     <div class="detail-content">
     {item.work && <div class="case-intro"><dl>{['Industry','Team','Scope','Date'].filter(k => f[k]).map(k => <div data-framer-text="JdFj7OAPm"><dt>{k}</dt><dd>{f[k]}</dd></div>)}</dl>
-      <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f['Project Description'])} /></div>}
+      <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f['Project Description'], 'Gs1F4qtm8')} /></div>}
     {asset(heroAsset) && <img class="detail-hero" {...imageSources(heroAsset)} alt={heroAsset?.alt ?? ''} {...heroDimensions} />}
     {item.work ? <>
       {sections.filter(k => f[k]).map(k => {
         const url=asset(f[k]);
         if (k === 'Notion Embed') return <section><iframe title="BlishPay case study notes" src="https://jolly-nannyberry-4bd.notion.site/ebd//669d487f8c594779acf948289e21de44" height="600" loading="lazy"></iframe></section>
-        if (k.startsWith('Content')) return <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f[k])} />
+        if (k.startsWith('Content')) return <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f[k], 'Gs1F4qtm8')} />
         return url && (k.includes('Video') ? <div class:list={["detail-video", {"portrait-video":!k.startsWith('Desktop'), "android-video":k.includes('Android') }]}>
           <video src={url} muted loop playsinline preload="metadata" data-project-video></video>
-          {k === 'Video' && <div class="video-caption" data-framer-text="eOtSdnPmc" set:html={rich(f['Video caption'])} />}
+          {k === 'Video' && <div class="video-caption" data-framer-text="eOtSdnPmc" set:html={rich(f['Video caption'], 'Gs1F4qtm8')} />}
         </div> : <img class:list={{ 'case-image-spaced': k === 'Image 3' || k === 'Image 9', 'case-image-bottom-space': k === 'Image 5' }}
           {...imageSources(f[k])} alt={f[k]?.alt ?? ''} {...assetDimensions(f[k])} loading="lazy" />)
       })}
