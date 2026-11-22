@@ -86,7 +86,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
       {sections.filter(k => f[k]).map(k => {
         const url=asset(f[k]);
         if (k === 'Notion Embed') return <section><iframe title="BlishPay case study notes" src="https://jolly-nannyberry-4bd.notion.site/ebd//669d487f8c594779acf948289e21de44" height="600" loading="lazy"></iframe></section>
-        if (k.startsWith('Content')) return <div class="detail-copy" data-framer-text="LEAww0nCS" set:html={rich(f[k], 'Gs1F4qtm8')} />
+        if (k.startsWith('Content')) return <div class="detail-copy" data-framer-text="LEAww0nCS" style={{ "--project-list-gap": k === "Content 2" ? "12px" : k === "Content 5" ? "22px" : "16px" }} set:html={rich(f[k], 'Gs1F4qtm8')} />
         return url && (k.includes('Video') ? <div class:list={["detail-video", {"portrait-video":!k.startsWith('Desktop'), "android-video":k.includes('Android') }]}>
           <video src={url} muted loop playsinline preload="metadata" data-project-video></video>
           {k === 'Video' && <div class="video-caption" data-framer-text="eOtSdnPmc" set:html={rich(f['Video caption'], 'Gs1F4qtm8')} />}
@@ -182,7 +182,11 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .article-copy :global(li > ol),.article-copy :global(li > ul) { margin-block:0; }
   .article-copy :global(ol ol) { list-style-type:lower-alpha; }
   /* Match Framer rich-text bullets: markers sit on the copy edge, text is inset 2ch. */
-  .project-detail .detail-copy :global(ul) { padding-inline-start:0; position:relative; }
+  .project-detail .detail-copy :global(ul) { padding-inline-start:0; position:relative; margin-block:var(--project-list-gap,16px) 0; }
+  .project-detail .detail-copy :global(ul:first-child) { margin-top:0; }
+  /* Framer uses 12px role lists, 16px research lists and 22px decision lists. */
+  .project-detail .detail-copy :global(p:has(+ ul)),.project-detail .detail-copy :global(h5:has(+ ul)) { margin-bottom:0; }
+  .project-detail .detail-copy :global(ul + p) { margin-top:24px; }
   .project-detail .detail-copy :global(ul > li) { padding-inline-start:2ch; list-style:""; }
   .project-detail .detail-copy :global(ul > li)::before { content:"•"; position:absolute; inset-inline-start:0; }
   .detail-copy :global(p) { margin:0 0 24px; }
@@ -228,6 +232,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     .article-quote :global(p + p) { margin-top:35px; }
     .detail-copy :global(h5) { font-size:16px; }
     .project-detail .detail-copy :global(p) { margin-bottom:35px; }
+    .project-detail .detail-copy :global(ul + p) { margin-top:35px; }
     .project-detail .detail-copy :global(h5) { margin-bottom:35px; }
     .project-detail .detail-copy :global(:last-child) { margin-bottom:0; }
     .portrait-video { width:min(100%,240px); padding-block:60px; }
