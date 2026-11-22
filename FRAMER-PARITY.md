@@ -51,3 +51,16 @@ Recent-post destinations and ordering match all four published articles. The sta
 - [ ] Build all 16 routes and check internal links, assets and metadata.
 - [ ] Confirm the published Vercel preview and record remaining differences or external blockers.
 - [ ] Leave domain cutover for review. The draft-only Framer Education page is outside the public route list.
+
+
+## 2026-11-22 scheduled audit (Africa/Lagos)
+
+Published fix: `24fa9cef8f363f742dee534640f925ab574ebb13` replaces the browser's fixed 40px project bullet indentation with Framer's 2ch inset and copy-edge bullet markers. Scope: unordered lists in the five project detail routes only; article list styles and deliberately different link treatments remain unchanged.
+
+Build: all 16 routes generated successfully from main 03788d2 plus this patch. Vercel reported successful production deployment. Live Better list text offsets match Framer: desktop 24.6238px, tablet 21.888px, phone 19.152px. Actual live screenshots inspected at each width, including dark theme.
+
+Coverage: discovered 15 linked routes plus /404. Collected rendered DOM typography and geometry on both sites for 16 routes at CSS widths 1363, 1090 and 454, in light and dark themes. Font readiness was checked; an early phone-light sample taken while fonts were loading was repeated. Browser zoom provided the narrower CSS viewports; this does not verify real touch-device behavior. Compared selected real screenshots, rather than claiming a full screenshot review of every route/state.
+
+Desktop About testimonials: next-card settled author alignment matches the reference (Kimberly x=295.75); production final card reaches x=1138, flush with the component right edge, and Next disables at the end. Theme switching exercised on both sites. Settled phone home typography and portrait were visually compared.
+
+Still open: full entry/exit motion sampling, cold-cache hero reload, reduced-motion interaction verification, hover/focus coverage across all components, all breakpoint boundaries and full-page settled screenshot comparisons. Rich-text list surrounding margins also differ (Better reference 12/22px list margins vs native 18/16/14px defaults); this release only corrects indentation. Absolute downstream coordinates can shift as video metadata and lazy media arrive, so transient offsets were not treated as confirmed spacing errors. No unchecked route or interaction above is certified as passing. Recurring audit remains active.
