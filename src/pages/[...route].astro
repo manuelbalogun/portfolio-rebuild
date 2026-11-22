@@ -181,6 +181,10 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .article-copy :global(ol),.article-copy :global(ul) { padding-inline-start:24px; margin-block:20px 24px; }
   .article-copy :global(li > ol),.article-copy :global(li > ul) { margin-block:0; }
   .article-copy :global(ol ol) { list-style-type:lower-alpha; }
+  /* Match Framer rich-text bullets: markers sit on the copy edge, text is inset 2ch. */
+  .project-detail .detail-copy :global(ul) { padding-inline-start:0; position:relative; }
+  .project-detail .detail-copy :global(ul > li) { padding-inline-start:2ch; list-style:""; }
+  .project-detail .detail-copy :global(ul > li)::before { content:"•"; position:absolute; inset-inline-start:0; }
   .detail-copy :global(p) { margin:0 0 24px; }
   .detail-copy :global(:first-child) { margin-top:0; }
   .detail-copy :global(:last-child) { margin-bottom:0; }
