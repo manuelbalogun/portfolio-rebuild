@@ -29,6 +29,7 @@ export function assetDimensions(value: any) {
 // Serve checked-in originals and responsive copies without a Framer runtime dependency.
 export const fullImageSizes = '(min-width: 1200px) 928px, (min-width: 810px) 730px, 90vw'
 export const recentImageSizes = '(min-width: 1200px) 452px, (min-width: 810px) 353px, 90vw'
+const imageWidths = (width: number) => [...[512, 1024, 2048].filter(candidate => candidate < width), width]
 export function imageSources(value: any, sizes = fullImageSizes) {
     const src = asset(value)
     if (!src) return {}
@@ -37,7 +38,7 @@ export function imageSources(value: any, sizes = fullImageSizes) {
     if (!width || !height) return { src }
     const id = src.split('/').pop()!
     const extension = id.split('.').pop()
-    const widths = [...[512, 1024, 2048].filter(candidate => candidate < width), width]
+    const widths = imageWidths(width)
     const srcset = widths.map(candidate => {
         if (candidate === width) return src + ' ' + width + 'w'
         const file = id + '.' + candidate + '.' + extension
@@ -45,6 +46,27 @@ export function imageSources(value: any, sizes = fullImageSizes) {
         return '/media/responsive/' + file + ' ' + candidate + 'w'
     }).join(', ')
     return { src, srcset, sizes }
+}
+export function colorImageSources(value: unknown, sizes = fullImageSizes) {
+    const src = asset(value)
+    const { width, height } = assetDimensions(value)
+    if (!src?.startsWith('/media/') || !width || !height) return
+    const id = src.split('/').pop()
+    const prefix = id + '.' + width
+    if (!responsiveAssets.has(prefix + '.avif')) return
+
+    const widths = imageWidths(width)
+    const srcset = (format: 'avif' | 'webp') => widths.map(candidate => {
+        const file = id + '.' + candidate + '.' + format
+        if (!responsiveAssets.has(file)) throw new Error('Missing repository color image: ' + file)
+        return '/media/responsive/' + file + ' ' + candidate + 'w'
+    }).join(', ')
+    return {
+        src: '/media/responsive/' + prefix + '.webp',
+        avif: srcset('avif'),
+        webp: srcset('webp'),
+        sizes,
+    }
 }
 const escape = (text: unknown) => String(text ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!))
 const blockTags = new Set(['p','h1','h2','h3','h4','h5','h6','ul','ol','li','blockquote','pre'])

@@ -1,12 +1,13 @@
 ---
-import {asset, imageSources, recentImageSizes} from '../lib/content'
+import {asset, recentImageSizes} from '../lib/content'
+import ResponsiveImage from './ResponsiveImage.astro'
 const {items, kind = 'work', related = false} = Astro.props
 const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', {month:'short', day:'numeric', year:'numeric', timeZone:'UTC'}).format(new Date(value))
 ---
 {kind === 'writing' && related ? <div class="recent-cards">
   {items.map(({fields:f}) => <article>
     <a class="card-image" href={`/writing/${f.Slug}`} aria-label={f.Title}>
-      <img {...imageSources(f.Image, recentImageSizes)} alt="" loading="lazy" width="1000" height="560" />
+      <ResponsiveImage image={f.Image} sizes={recentImageSizes} alt="" loading="lazy" width="1000" height="560" />
     </a>
     <a class="recent-title" data-framer-text="ZEoQfvVE0" data-framer-link="LrU_WZXZ4" href={`/writing/${f.Slug}`}>{f.Title}</a>
     <div class="recent-meta" data-framer-text="JdFj7OAPm">
@@ -22,7 +23,7 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
 </div> : <div class:list={["cards", { "related-cards": related }]}>
 {items.map(({fields:f}) => <article class:list={{ 'related-project-card': related }} data-work-reveal={!related ? '' : undefined}>
   <a class="card-image" href={`/${kind}/${f.Slug}`} aria-label={f['Project Title'] ?? f.Title}>
-    {asset(f['Featured Image'] ?? f.Image) && <img {...imageSources(f['Featured Image'] ?? f.Image)} alt="" loading="lazy" width="960" height="600" />}
+    {asset(f['Featured Image'] ?? f.Image) && <ResponsiveImage image={f['Featured Image'] ?? f.Image} alt="" loading="lazy" width="960" height="600" />}
   </a>
   <div class="card-caption">
     <a data-framer-text="ynp2uU0R9" data-framer-link="n8cnDcXiJ" href={`/${kind}/${f.Slug}`} tabindex="-1">{f['Project Title'] ?? f.Title}</a>
