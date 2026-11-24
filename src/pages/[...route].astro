@@ -23,11 +23,7 @@ const browserDescription = item?.work ? [f.Scope, f.Industry].filter(Boolean).jo
 const heroAsset = f?.['Featured Image'] ?? f?.Image
 const heroDimensions = assetDimensions(heroAsset)
 const projectImage = item?.work ? asset(heroAsset) : undefined
-const socialImage = projectImage?.startsWith('/media/')
-  ? projectImage.replace('/media/', 'https://framerusercontent.com/images/') + (
-      heroDimensions.width && heroDimensions.height ? `?width=${heroDimensions.width}&height=${heroDimensions.height}` : ''
-    )
-  : projectImage || undefined
+const socialImage = projectImage || undefined
 const related = item?.work && work.filter(x => f.Works?.includes(x.id))
 const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', { dateStyle:'medium', timeZone:'UTC' }).format(new Date(date))
 // The Work template orders the visible layers independently of the CMS field order.
@@ -246,3 +242,4 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     .case-intro { grid-template-columns:1fr; gap:32px; }
   }
 </style>
+

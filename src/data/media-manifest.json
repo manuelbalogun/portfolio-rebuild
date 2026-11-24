@@ -1,0 +1,1586 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-24T19:54:44.318Z",
+  "baselineCommit": "e87145c1811db8a566d3dd71576b4dc876262a7e",
+  "description": "Checked-in originals and exact responsive CDN copies; source URLs are provenance only and are not requested by the site.",
+  "assets": [
+    {
+      "path": "public/media/0aLLBultJcawkjChZBx674OoXIQ.png",
+      "url": "https://framerusercontent.com/images/0aLLBultJcawkjChZBx674OoXIQ.png",
+      "original": true,
+      "bytes": 28658,
+      "sha256": "163adbb4abefb54147ebaf375066ac7374eb3f39b5ce5cb0e9c8848a5dc3382c",
+      "pixelWidth": 1200,
+      "pixelHeight": 630
+    },
+    {
+      "path": "public/media/y9HF9EWOAQ7QamAIGrs1NxazyA.png",
+      "url": "https://framerusercontent.com/images/y9HF9EWOAQ7QamAIGrs1NxazyA.png?width=561&height=561",
+      "original": true,
+      "bytes": 68290,
+      "sha256": "973057e4ebf14da60a46d5b83551079aa2bf4da29052bca7b95385a946a72d9e",
+      "pixelWidth": 561,
+      "pixelHeight": 561
+    },
+    {
+      "path": "public/media/responsive/y9HF9EWOAQ7QamAIGrs1NxazyA.png.512.png",
+      "url": "https://framerusercontent.com/images/y9HF9EWOAQ7QamAIGrs1NxazyA.png?scale-down-to=512&width=561&height=561",
+      "original": false,
+      "width": 512,
+      "bytes": 58275,
+      "sha256": "cf55e77621926491996c5c2901b0a75cbc5725941ac636aa1278d2c33db423df",
+      "pixelWidth": 512,
+      "pixelHeight": 512
+    },
+    {
+      "path": "public/media/fsQxaLNc8w4vgIv2WjEQ9EjDH3k.jpg",
+      "url": "https://framerusercontent.com/images/fsQxaLNc8w4vgIv2WjEQ9EjDH3k.jpg?width=100&height=100",
+      "original": true,
+      "bytes": 4126,
+      "sha256": "017e60559cdbfe8cb44f8cb46e60d95da3092451d30931e7600380afb7206cf5"
+    },
+    {
+      "path": "public/media/uklmgj5LbuC0foUmjRNzwSwr7cs.jpg",
+      "url": "https://framerusercontent.com/images/uklmgj5LbuC0foUmjRNzwSwr7cs.jpg?width=100&height=100",
+      "original": true,
+      "bytes": 3902,
+      "sha256": "edcec9f095e4ccd49f7f0f0de529092d9fffa99a8a4730afe8461757d137284c"
+    },
+    {
+      "path": "public/media/OBtsrRTC1EC6eT8McOqJhr4Lho.jpg",
+      "url": "https://framerusercontent.com/images/OBtsrRTC1EC6eT8McOqJhr4Lho.jpg?width=100&height=100",
+      "original": true,
+      "bytes": 3546,
+      "sha256": "b2cd64be45b741e7c7f529ea8550f0574fe5824e6b375f1fb930164f27b3a8f0"
+    },
+    {
+      "path": "public/media/i0LfbwpOhHzdk8XYxgScA1g995Y.png",
+      "url": "https://framerusercontent.com/images/i0LfbwpOhHzdk8XYxgScA1g995Y.png?width=1024&height=1024",
+      "original": true,
+      "bytes": 373014,
+      "sha256": "5ab09f1d5af21e043a34d6cf40b0592b51b210cbe1e45c7dbbc345e7e331b3a9",
+      "pixelWidth": 1024,
+      "pixelHeight": 1024
+    },
+    {
+      "path": "public/media/responsive/i0LfbwpOhHzdk8XYxgScA1g995Y.png.512.png",
+      "url": "https://framerusercontent.com/images/i0LfbwpOhHzdk8XYxgScA1g995Y.png?scale-down-to=512&width=1024&height=1024",
+      "original": false,
+      "width": 512,
+      "bytes": 90292,
+      "sha256": "76814e7a6cb5efe5ab7dddb1ae6c36ce0d43aeaa6d32e49fbe7fbb3ddd96f588",
+      "pixelWidth": 512,
+      "pixelHeight": 512
+    },
+    {
+      "path": "public/media/O5Ru1IVxCrOnBZ95AniTnYYL7o.jpg",
+      "url": "https://framerusercontent.com/images/O5Ru1IVxCrOnBZ95AniTnYYL7o.jpg?width=100&height=100",
+      "original": true,
+      "bytes": 2966,
+      "sha256": "e00c2a2e4c51c8f9cd16827ba98a0fd8bd259768e63309095e50d865ce052d10"
+    },
+    {
+      "path": "public/media/R3FW0yUaZPKpHhWu2vzRxH1wthk.svg",
+      "url": "https://framerusercontent.com/images/R3FW0yUaZPKpHhWu2vzRxH1wthk.svg?width=24&height=24",
+      "original": true,
+      "bytes": 373,
+      "sha256": "953ad7af55cc3c81ae0c781e98d94d7600c4c7394b0babd86fa3e4973411f1e3"
+    },
+    {
+      "path": "public/media/rzgEAfjCHyIH9dZDpDagAChjbw.svg",
+      "url": "https://framerusercontent.com/images/rzgEAfjCHyIH9dZDpDagAChjbw.svg?width=24&height=24",
+      "original": true,
+      "bytes": 540,
+      "sha256": "5045940f734d784f33724ef24359b4756bd1c4f7b43c620684575292e65a86bc"
+    },
+    {
+      "path": "public/media/Mz93EE4ddi9u9ZgvsgaWy1pRBk.svg",
+      "url": "https://framerusercontent.com/images/Mz93EE4ddi9u9ZgvsgaWy1pRBk.svg?width=24&height=24",
+      "original": true,
+      "bytes": 323,
+      "sha256": "db391f8707bfa419664d180b40b70498162a668063a73b99dfa19d1be106de62"
+    },
+    {
+      "path": "public/media/1YtJYjhlxyxB9xVwQwghzsfW0.svg",
+      "url": "https://framerusercontent.com/images/1YtJYjhlxyxB9xVwQwghzsfW0.svg?width=24&height=24",
+      "original": true,
+      "bytes": 327,
+      "sha256": "9a707fe836ec9c2a77e960f6aab9bcde55121dc7acae887590a30244f4ef783b"
+    },
+    {
+      "path": "public/media/va42UF596gStIEnOEa9kTQp2aJg.svg",
+      "url": "https://framerusercontent.com/images/va42UF596gStIEnOEa9kTQp2aJg.svg?width=24&height=24",
+      "original": true,
+      "bytes": 589,
+      "sha256": "6b5072c902c70c11d1923a6ed66946ecd93eafb801ad47d60ba568a1e829f736"
+    },
+    {
+      "path": "public/media/rlrFirnjNTO6nEwdWQ2b4xoQ2c.svg",
+      "url": "https://framerusercontent.com/images/rlrFirnjNTO6nEwdWQ2b4xoQ2c.svg?width=24&height=24",
+      "original": true,
+      "bytes": 555,
+      "sha256": "50b0cc1c6e518195213fbd2c1ae9f596f59817943c688f39301d48ac96a6f121"
+    },
+    {
+      "path": "public/media/NMZA3mwcpngP1q5jDVoLGWdhXg.png",
+      "url": "https://framerusercontent.com/images/NMZA3mwcpngP1q5jDVoLGWdhXg.png?width=1000&height=560",
+      "original": true,
+      "bytes": 35757,
+      "sha256": "def3d9c8f69d0f38a5ea5fc5bb660805f3b1ef722118e8e097b8e887ec12e2b7",
+      "pixelWidth": 1000,
+      "pixelHeight": 560
+    },
+    {
+      "path": "public/media/responsive/NMZA3mwcpngP1q5jDVoLGWdhXg.png.512.png",
+      "url": "https://framerusercontent.com/images/NMZA3mwcpngP1q5jDVoLGWdhXg.png?scale-down-to=512&width=1000&height=560",
+      "original": false,
+      "width": 512,
+      "bytes": 13665,
+      "sha256": "e85f82574a277e67f332c586130209a1f0a50ef3193fcc3aa848b9968c782485",
+      "pixelWidth": 512,
+      "pixelHeight": 287
+    },
+    {
+      "path": "public/media/MflvlYBGPh2IpyDsQ3iDeezw6VY.png",
+      "url": "https://framerusercontent.com/images/MflvlYBGPh2IpyDsQ3iDeezw6VY.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 95002,
+      "sha256": "bb08d84647a07d2fa62457e6b1ccbefc43143931b2c9925793330cba1a848f71",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/MflvlYBGPh2IpyDsQ3iDeezw6VY.png.512.png",
+      "url": "https://framerusercontent.com/images/MflvlYBGPh2IpyDsQ3iDeezw6VY.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 7780,
+      "sha256": "cc7ba61e3bb8ae5300cfb539c4e5cfea01e8264fef9abcc55248609bc8bf5a53",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/MflvlYBGPh2IpyDsQ3iDeezw6VY.png.1024.png",
+      "url": "https://framerusercontent.com/images/MflvlYBGPh2IpyDsQ3iDeezw6VY.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 20292,
+      "sha256": "4f753c0a014f1bc98b89be8b96c27530a62296ac6a6d06c952c45dccda29fa49",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/MflvlYBGPh2IpyDsQ3iDeezw6VY.png.2048.png",
+      "url": "https://framerusercontent.com/images/MflvlYBGPh2IpyDsQ3iDeezw6VY.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 57573,
+      "sha256": "a8499aa91b0c1a859546dd175fb19fb93453d1189944a3b66267cb1abd699dfa",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/bDLunDUgrnSLAWBE08J48Y9avSA.mp4",
+      "url": "https://framerusercontent.com/assets/bDLunDUgrnSLAWBE08J48Y9avSA.mp4",
+      "original": true,
+      "bytes": 2914743,
+      "sha256": "a8d28456f774c0d9a23d3cce0ea8be5aee00f5dcd957fc5a04bb62b49b3b4236"
+    },
+    {
+      "path": "public/media/8CzeKlKQIkANb6YwfuplC7jMcXU.png",
+      "url": "https://framerusercontent.com/images/8CzeKlKQIkANb6YwfuplC7jMcXU.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 304186,
+      "sha256": "654826bae0ba757e86aeb814cc7dbec244f732f8bf0b43ea48bbe8341da65ef5",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/8CzeKlKQIkANb6YwfuplC7jMcXU.png.512.png",
+      "url": "https://framerusercontent.com/images/8CzeKlKQIkANb6YwfuplC7jMcXU.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 17957,
+      "sha256": "3c56e6966a54e00b7e4ac00e809ffe92b4434dee87ea12edd84ac3af640fc610",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/8CzeKlKQIkANb6YwfuplC7jMcXU.png.1024.png",
+      "url": "https://framerusercontent.com/images/8CzeKlKQIkANb6YwfuplC7jMcXU.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 50351,
+      "sha256": "7fd9f18d6c8fc024d1136e6852e7ec6b1a9971e3e0789f1e1f941fcec0660e0c",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/8CzeKlKQIkANb6YwfuplC7jMcXU.png.2048.png",
+      "url": "https://framerusercontent.com/images/8CzeKlKQIkANb6YwfuplC7jMcXU.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 132738,
+      "sha256": "2f68e4c6ab95f6e970b012fdbf2cd95ce2f2e5dd109a7a9bc54fbf202d04275e",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/OKr6W0nB4k2MirIPW0swi9dRUE.png",
+      "url": "https://framerusercontent.com/images/OKr6W0nB4k2MirIPW0swi9dRUE.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 203390,
+      "sha256": "670dd487a2a6a1c9ff1e9d25a4993286c0bfacbe446183ff76a3e47aeee7f510",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/OKr6W0nB4k2MirIPW0swi9dRUE.png.512.png",
+      "url": "https://framerusercontent.com/images/OKr6W0nB4k2MirIPW0swi9dRUE.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 16811,
+      "sha256": "64552d374274c25408cd121cc5dd897b338d1f5116d4f9bda75d8ff461239b9c",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/OKr6W0nB4k2MirIPW0swi9dRUE.png.1024.png",
+      "url": "https://framerusercontent.com/images/OKr6W0nB4k2MirIPW0swi9dRUE.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 49309,
+      "sha256": "5a8f3437d652e8971af21b957f5c7d9263846519c460d8aad331f56bd04bb117",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/OKr6W0nB4k2MirIPW0swi9dRUE.png.2048.png",
+      "url": "https://framerusercontent.com/images/OKr6W0nB4k2MirIPW0swi9dRUE.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 132873,
+      "sha256": "3fa0c9d0f6a953645593fd3e776b33d6208304ba02efb37ce50ab63fb367e028",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/f6Lvl9UbVOfTvZ43uRmRKBNAFg.png",
+      "url": "https://framerusercontent.com/images/f6Lvl9UbVOfTvZ43uRmRKBNAFg.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 240798,
+      "sha256": "1e01ee596e75c63479e6ce145d314283d7a6a32e5cac00167a044bb56e1cea41",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/f6Lvl9UbVOfTvZ43uRmRKBNAFg.png.512.png",
+      "url": "https://framerusercontent.com/images/f6Lvl9UbVOfTvZ43uRmRKBNAFg.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 14265,
+      "sha256": "9009f686cae0239dd5992d66b84eff3f50eca230d0aca8d274c68df38f151315",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/f6Lvl9UbVOfTvZ43uRmRKBNAFg.png.1024.png",
+      "url": "https://framerusercontent.com/images/f6Lvl9UbVOfTvZ43uRmRKBNAFg.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 41192,
+      "sha256": "2a4623ace537489a5afd810290f44b16d53afb1e9ae24b39a4686c3a69569a85",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/f6Lvl9UbVOfTvZ43uRmRKBNAFg.png.2048.png",
+      "url": "https://framerusercontent.com/images/f6Lvl9UbVOfTvZ43uRmRKBNAFg.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 131901,
+      "sha256": "1484a0e74386011a8b34ae2afd7466a41738f3921b644ecde91fbab65f3eb3e7",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/kUBQkymEvEdKvYHzz1u6iaJcwvU.png",
+      "url": "https://framerusercontent.com/images/kUBQkymEvEdKvYHzz1u6iaJcwvU.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 238596,
+      "sha256": "ac3321f233418253ee8fa98c7794824a38bfc3094510536a287b6ca772af756f",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/kUBQkymEvEdKvYHzz1u6iaJcwvU.png.512.png",
+      "url": "https://framerusercontent.com/images/kUBQkymEvEdKvYHzz1u6iaJcwvU.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 16328,
+      "sha256": "500603544e7eaed2693d159c5a5a2664be45753f8fb60e3a40cf5c4e6e273a8c",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/kUBQkymEvEdKvYHzz1u6iaJcwvU.png.1024.png",
+      "url": "https://framerusercontent.com/images/kUBQkymEvEdKvYHzz1u6iaJcwvU.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 43449,
+      "sha256": "e34f0c6232c7f599b600501de0e656144a049e06b3a6bdda2482c1dd355bdf9a",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/kUBQkymEvEdKvYHzz1u6iaJcwvU.png.2048.png",
+      "url": "https://framerusercontent.com/images/kUBQkymEvEdKvYHzz1u6iaJcwvU.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 185798,
+      "sha256": "dcf2534cd73f157985580abb619b1e9032f84eff8f0f671d87012e310eb55f94",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/UqlYh9ABfWJeHsAIPYUAiRvww.png",
+      "url": "https://framerusercontent.com/images/UqlYh9ABfWJeHsAIPYUAiRvww.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 268245,
+      "sha256": "ce1896a0d9d97d7c037bd611decf7c9f9da685999f3963415830c669297d3347",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/UqlYh9ABfWJeHsAIPYUAiRvww.png.512.png",
+      "url": "https://framerusercontent.com/images/UqlYh9ABfWJeHsAIPYUAiRvww.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 14323,
+      "sha256": "b6697a3e1c6b43b18eccc38456a921c364fc6bf868d1c682be29316cd7ebfa81",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/UqlYh9ABfWJeHsAIPYUAiRvww.png.1024.png",
+      "url": "https://framerusercontent.com/images/UqlYh9ABfWJeHsAIPYUAiRvww.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 42841,
+      "sha256": "433a21cb8809b50141759b6a9cdd3ad72b25cd8a1659c00a06348eca73eaa5c7",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/UqlYh9ABfWJeHsAIPYUAiRvww.png.2048.png",
+      "url": "https://framerusercontent.com/images/UqlYh9ABfWJeHsAIPYUAiRvww.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 142002,
+      "sha256": "5c5b8bc0155e80507e7b7a521a9e03eebffac43c87a0703d8191d09732efd336",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/BIeXMnj7V4Er4ij8n2XaThhNzOs.png",
+      "url": "https://framerusercontent.com/images/BIeXMnj7V4Er4ij8n2XaThhNzOs.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 156648,
+      "sha256": "4ff79ab6ec0d79c3a3e22623dba7fc35feb07a95556f5f0aa440808b635327e4",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/BIeXMnj7V4Er4ij8n2XaThhNzOs.png.512.png",
+      "url": "https://framerusercontent.com/images/BIeXMnj7V4Er4ij8n2XaThhNzOs.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 11637,
+      "sha256": "4420a45681170ab6bec394d57f1df12078a9c3d0ff1a8983d4d5013cc7e2501f",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/BIeXMnj7V4Er4ij8n2XaThhNzOs.png.1024.png",
+      "url": "https://framerusercontent.com/images/BIeXMnj7V4Er4ij8n2XaThhNzOs.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 31991,
+      "sha256": "52cff8201f2fd91f21db1f66620d715f0c8dfbb6a606de31fa79f6e4dc1084d6",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/BIeXMnj7V4Er4ij8n2XaThhNzOs.png.2048.png",
+      "url": "https://framerusercontent.com/images/BIeXMnj7V4Er4ij8n2XaThhNzOs.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 175649,
+      "sha256": "4a4d54010543442eead953049704ac02c02f83e857d431de423323c6f1a61542",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/7aLb64nsVnlIQyig8Ey9mYksY.png",
+      "url": "https://framerusercontent.com/images/7aLb64nsVnlIQyig8Ey9mYksY.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 219887,
+      "sha256": "81d47b493194faea05e3a6c76c8a9be0e309313754a0565c3bda7fd0e4b25db2",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/7aLb64nsVnlIQyig8Ey9mYksY.png.512.png",
+      "url": "https://framerusercontent.com/images/7aLb64nsVnlIQyig8Ey9mYksY.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 12885,
+      "sha256": "f11bfd87a6a9ed3965b8ec4f9a3d221c8c6dfcfa37523d26f4c49da3409855fc",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/7aLb64nsVnlIQyig8Ey9mYksY.png.1024.png",
+      "url": "https://framerusercontent.com/images/7aLb64nsVnlIQyig8Ey9mYksY.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 37381,
+      "sha256": "bf048bec1c0e1f88263082fa5d94a70146ae2930d11bbf326a6bd712ef76eb53",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/7aLb64nsVnlIQyig8Ey9mYksY.png.2048.png",
+      "url": "https://framerusercontent.com/images/7aLb64nsVnlIQyig8Ey9mYksY.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 116235,
+      "sha256": "a19d83bd98f79b4814f6fd4bfc8ec872bd80a1dcfef642c4bd45ce49bfc3da33",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/HPJ36aO571E60QuygGYcCQk.png",
+      "url": "https://framerusercontent.com/images/HPJ36aO571E60QuygGYcCQk.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 178741,
+      "sha256": "c8eb60d1efd078ee0f81c614b9d25d99dc03b914046f322dc1689d5beb82f0c6",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/HPJ36aO571E60QuygGYcCQk.png.512.png",
+      "url": "https://framerusercontent.com/images/HPJ36aO571E60QuygGYcCQk.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 11751,
+      "sha256": "5193229e1c6140149d229fea9f1a331938797065b763ad1d74c2ef11dbba388d",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/HPJ36aO571E60QuygGYcCQk.png.1024.png",
+      "url": "https://framerusercontent.com/images/HPJ36aO571E60QuygGYcCQk.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 32160,
+      "sha256": "4f3858f2f000049390ef55c6daee8ee777d85d5e18e0505fda58911125a99e42",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/HPJ36aO571E60QuygGYcCQk.png.2048.png",
+      "url": "https://framerusercontent.com/images/HPJ36aO571E60QuygGYcCQk.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 99829,
+      "sha256": "d6328ef61efa8e6d31ad858ed109c25b26537d08b83eac9fa569ede4353568fc",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/qIEUYnuPgOsoVwKM65hKw7N5qUU.png",
+      "url": "https://framerusercontent.com/images/qIEUYnuPgOsoVwKM65hKw7N5qUU.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 314953,
+      "sha256": "1b42685893dddc2a2ec25a7e7101c499cb6e999cef3175b28b9261776ab2185f",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/qIEUYnuPgOsoVwKM65hKw7N5qUU.png.512.png",
+      "url": "https://framerusercontent.com/images/qIEUYnuPgOsoVwKM65hKw7N5qUU.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 13989,
+      "sha256": "7d5e2756eb9c379a4b0f1bb25553f38572cead8070c4946926df2eafcca34f08",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/qIEUYnuPgOsoVwKM65hKw7N5qUU.png.1024.png",
+      "url": "https://framerusercontent.com/images/qIEUYnuPgOsoVwKM65hKw7N5qUU.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 50551,
+      "sha256": "5e217ea4a6463fe06350acd7050b42cb6224290d37d2f45e4aa2e01b7fe32e2b",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/qIEUYnuPgOsoVwKM65hKw7N5qUU.png.2048.png",
+      "url": "https://framerusercontent.com/images/qIEUYnuPgOsoVwKM65hKw7N5qUU.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 171781,
+      "sha256": "62eea7485d6eff1119831484b05e2018d7df4681675093388b9dd717ee1293da",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/G4BXmjXPAnND501bpHwXerC68.png",
+      "url": "https://framerusercontent.com/images/G4BXmjXPAnND501bpHwXerC68.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 184954,
+      "sha256": "fa38471f5df6f090e1a044fd85448a23b8303d2a6afd3d991830e0a0766d82e1",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/G4BXmjXPAnND501bpHwXerC68.png.512.png",
+      "url": "https://framerusercontent.com/images/G4BXmjXPAnND501bpHwXerC68.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 10549,
+      "sha256": "e816e2e2503c46931293728a7d4edb6896d8aadf30563af96fdf0debb4a477c0",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/G4BXmjXPAnND501bpHwXerC68.png.1024.png",
+      "url": "https://framerusercontent.com/images/G4BXmjXPAnND501bpHwXerC68.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 31293,
+      "sha256": "a9dcd7fcf01e39c53e10680a91eee1b55656e7f0ee8e07cd9e5e7bcccfc2faa2",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/G4BXmjXPAnND501bpHwXerC68.png.2048.png",
+      "url": "https://framerusercontent.com/images/G4BXmjXPAnND501bpHwXerC68.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 81339,
+      "sha256": "3052ab7ba1e178d7ed13b1ff4bc0c7564ae70abaadb03f8de9c43bfde44a1d4a",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/B8kfHWvk4lOUiDAmegUqZCilx88.png",
+      "url": "https://framerusercontent.com/images/B8kfHWvk4lOUiDAmegUqZCilx88.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 95157,
+      "sha256": "9e7c31cdcad1b88e94cad46a0eaf2b6f71b00b5c5cf1660e30910367c892b43d",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/B8kfHWvk4lOUiDAmegUqZCilx88.png.512.png",
+      "url": "https://framerusercontent.com/images/B8kfHWvk4lOUiDAmegUqZCilx88.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 10074,
+      "sha256": "6db5d38e5100e3b3bd54e92826c444b0c9e5501ed21f1040f2d4fcd98e81730b",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/B8kfHWvk4lOUiDAmegUqZCilx88.png.1024.png",
+      "url": "https://framerusercontent.com/images/B8kfHWvk4lOUiDAmegUqZCilx88.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 30138,
+      "sha256": "81f56b05b0df38e357afe32ff8d72b121a26ab8fc6de4ba34306a2f8f5c52b6e",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/B8kfHWvk4lOUiDAmegUqZCilx88.png.2048.png",
+      "url": "https://framerusercontent.com/images/B8kfHWvk4lOUiDAmegUqZCilx88.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 69557,
+      "sha256": "1105831c3e6c435733168f1285ae6c7baeae17f6e21f09ae6269e1955812d358",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/xlKZGHPawxuw3mL3VX2ICW6L0.png",
+      "url": "https://framerusercontent.com/images/xlKZGHPawxuw3mL3VX2ICW6L0.png?width=3840&height=3852",
+      "original": true,
+      "bytes": 244720,
+      "sha256": "2b9d56ef2ce9fbcb53afb576a27c2fce8e6ca60e628d3dc19f77b2dfe38852b9",
+      "pixelWidth": 3840,
+      "pixelHeight": 3852
+    },
+    {
+      "path": "public/media/responsive/xlKZGHPawxuw3mL3VX2ICW6L0.png.512.png",
+      "url": "https://framerusercontent.com/images/xlKZGHPawxuw3mL3VX2ICW6L0.png?scale-down-to=512&width=3840&height=3852",
+      "original": false,
+      "width": 512,
+      "bytes": 27111,
+      "sha256": "e118d64909868053c542a2c508f390137c5c0bc0d177b6f3bf7512d7360a5ad7",
+      "pixelWidth": 510,
+      "pixelHeight": 512
+    },
+    {
+      "path": "public/media/responsive/xlKZGHPawxuw3mL3VX2ICW6L0.png.1024.png",
+      "url": "https://framerusercontent.com/images/xlKZGHPawxuw3mL3VX2ICW6L0.png?scale-down-to=1024&width=3840&height=3852",
+      "original": false,
+      "width": 1024,
+      "bytes": 68901,
+      "sha256": "4d91b81336dd6151ba0ba08bfbabccfa0f858678a6ad9df75aab48afd6032283",
+      "pixelWidth": 1021,
+      "pixelHeight": 1024
+    },
+    {
+      "path": "public/media/responsive/xlKZGHPawxuw3mL3VX2ICW6L0.png.2048.png",
+      "url": "https://framerusercontent.com/images/xlKZGHPawxuw3mL3VX2ICW6L0.png?scale-down-to=2048&width=3840&height=3852",
+      "original": false,
+      "width": 2048,
+      "bytes": 151081,
+      "sha256": "6a4e896f5444c5322a1aa740a0170c68d711f02c2a0727faae7554f4f9041e0d",
+      "pixelWidth": 2042,
+      "pixelHeight": 2048
+    },
+    {
+      "path": "public/media/9mEKlyeikgTuQSHWwEGoneyGc.png",
+      "url": "https://framerusercontent.com/images/9mEKlyeikgTuQSHWwEGoneyGc.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 108192,
+      "sha256": "f1271068e639eb43c84cf4e16abb050bfee34d0b3c52886bd657cd950d9a7ea8",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/9mEKlyeikgTuQSHWwEGoneyGc.png.512.png",
+      "url": "https://framerusercontent.com/images/9mEKlyeikgTuQSHWwEGoneyGc.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 13741,
+      "sha256": "f0bd81f1a436104b25b116c187949c815a07125068cd9c24e806ac8bd940460a",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/9mEKlyeikgTuQSHWwEGoneyGc.png.1024.png",
+      "url": "https://framerusercontent.com/images/9mEKlyeikgTuQSHWwEGoneyGc.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 28640,
+      "sha256": "3405b51dbef2898d59fee59d33286677fbcc0ac0d7f8279a27f8ea58ee176718",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/9mEKlyeikgTuQSHWwEGoneyGc.png.2048.png",
+      "url": "https://framerusercontent.com/images/9mEKlyeikgTuQSHWwEGoneyGc.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 80646,
+      "sha256": "77b3f4b43bb19bd33a7bbf3a59e03024853a4ce61874db032c995d056029bfad",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/6fdUoJhKhFhHqZtwIRqnJ8OBY.png",
+      "url": "https://framerusercontent.com/images/6fdUoJhKhFhHqZtwIRqnJ8OBY.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 63468,
+      "sha256": "27fb994220d792842316714c0dfe3ea7ad558bad46e72590ed8d83c754e07671",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/6fdUoJhKhFhHqZtwIRqnJ8OBY.png.512.png",
+      "url": "https://framerusercontent.com/images/6fdUoJhKhFhHqZtwIRqnJ8OBY.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 5538,
+      "sha256": "2c2228b19a2e1bce965f619ee75d99ff25a644e181c993e229f6eb41a16b4545",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/6fdUoJhKhFhHqZtwIRqnJ8OBY.png.1024.png",
+      "url": "https://framerusercontent.com/images/6fdUoJhKhFhHqZtwIRqnJ8OBY.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 28949,
+      "sha256": "82399dadb7dbaf6f6cbe8c902d73faff6aaa83d23b5000f763da2a0a4cc217f8",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/6fdUoJhKhFhHqZtwIRqnJ8OBY.png.2048.png",
+      "url": "https://framerusercontent.com/images/6fdUoJhKhFhHqZtwIRqnJ8OBY.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 40376,
+      "sha256": "072bc47066456a498e99fc4c1f6577eb15a7a5823ec5eefdc3177c89ca07fcb2",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/ftTACKlXuCNsebbGwDy74yzh70.png",
+      "url": "https://framerusercontent.com/images/ftTACKlXuCNsebbGwDy74yzh70.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 129462,
+      "sha256": "c32a25c7df493e58ec0c8db1d1510f3c46121c4585547bc5101e7ab62dc84eee",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/ftTACKlXuCNsebbGwDy74yzh70.png.512.png",
+      "url": "https://framerusercontent.com/images/ftTACKlXuCNsebbGwDy74yzh70.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 14024,
+      "sha256": "0c070f585fc0d5fe85e2a05f41a884d88853ee814d2a1fbb0210e662fb3cbcff",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/ftTACKlXuCNsebbGwDy74yzh70.png.1024.png",
+      "url": "https://framerusercontent.com/images/ftTACKlXuCNsebbGwDy74yzh70.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 40634,
+      "sha256": "a25f4663bfdc6177826f09a5dd74b51240b3693e783762a156bb1f44b069afa9",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/ftTACKlXuCNsebbGwDy74yzh70.png.2048.png",
+      "url": "https://framerusercontent.com/images/ftTACKlXuCNsebbGwDy74yzh70.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 88783,
+      "sha256": "a1a0e6e00259245e1023d3df0bd016ea9988c027831820f41a4056569fdb8a59",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/gs8mo42nNj1s0FrSwWFr0RHbE.png",
+      "url": "https://framerusercontent.com/images/gs8mo42nNj1s0FrSwWFr0RHbE.png?width=2596&height=1464",
+      "original": true,
+      "bytes": 48705,
+      "sha256": "ce875926ea04c7f285cf3a07d20a9996d0e4731d7903be2a28d604cfb10e919b",
+      "pixelWidth": 2596,
+      "pixelHeight": 1464
+    },
+    {
+      "path": "public/media/responsive/gs8mo42nNj1s0FrSwWFr0RHbE.png.512.png",
+      "url": "https://framerusercontent.com/images/gs8mo42nNj1s0FrSwWFr0RHbE.png?scale-down-to=512&width=2596&height=1464",
+      "original": false,
+      "width": 512,
+      "bytes": 8294,
+      "sha256": "2f197519f95b967de3146088dcc91bc59bcbf6670eb6b825d3b98c4416287ec6",
+      "pixelWidth": 512,
+      "pixelHeight": 289
+    },
+    {
+      "path": "public/media/responsive/gs8mo42nNj1s0FrSwWFr0RHbE.png.1024.png",
+      "url": "https://framerusercontent.com/images/gs8mo42nNj1s0FrSwWFr0RHbE.png?scale-down-to=1024&width=2596&height=1464",
+      "original": false,
+      "width": 1024,
+      "bytes": 21859,
+      "sha256": "f0d18e4030f36caf0178603f520864cfd5b38f58cee0a57250f3f63eb0cf3471",
+      "pixelWidth": 1024,
+      "pixelHeight": 577
+    },
+    {
+      "path": "public/media/responsive/gs8mo42nNj1s0FrSwWFr0RHbE.png.2048.png",
+      "url": "https://framerusercontent.com/images/gs8mo42nNj1s0FrSwWFr0RHbE.png?scale-down-to=2048&width=2596&height=1464",
+      "original": false,
+      "width": 2048,
+      "bytes": 52559,
+      "sha256": "e8ff646eba96201f526f2d1afc4ab05e7485a897d613bc7c5e8f7bb26b646e0b",
+      "pixelWidth": 2048,
+      "pixelHeight": 1155
+    },
+    {
+      "path": "public/media/NUKP08v0p2QixC5e2ROPLFeI0.png",
+      "url": "https://framerusercontent.com/images/NUKP08v0p2QixC5e2ROPLFeI0.png?width=2597&height=1464",
+      "original": true,
+      "bytes": 63331,
+      "sha256": "454f2900ec8fdf98df1a4e38252f3bd0db829ea974987ff8e0b8b9cab660e915",
+      "pixelWidth": 2597,
+      "pixelHeight": 1464
+    },
+    {
+      "path": "public/media/responsive/NUKP08v0p2QixC5e2ROPLFeI0.png.512.png",
+      "url": "https://framerusercontent.com/images/NUKP08v0p2QixC5e2ROPLFeI0.png?scale-down-to=512&width=2597&height=1464",
+      "original": false,
+      "width": 512,
+      "bytes": 11346,
+      "sha256": "e12ccaffa5430e2e8b7a6aa134add5a31750bc325ddc311216ad97c37de0e71f",
+      "pixelWidth": 512,
+      "pixelHeight": 289
+    },
+    {
+      "path": "public/media/responsive/NUKP08v0p2QixC5e2ROPLFeI0.png.1024.png",
+      "url": "https://framerusercontent.com/images/NUKP08v0p2QixC5e2ROPLFeI0.png?scale-down-to=1024&width=2597&height=1464",
+      "original": false,
+      "width": 1024,
+      "bytes": 28225,
+      "sha256": "565d5ff4604b9aeacc7b134dfda3ee9321dcb0e44467a55eeac7466b6715855b",
+      "pixelWidth": 1024,
+      "pixelHeight": 577
+    },
+    {
+      "path": "public/media/responsive/NUKP08v0p2QixC5e2ROPLFeI0.png.2048.png",
+      "url": "https://framerusercontent.com/images/NUKP08v0p2QixC5e2ROPLFeI0.png?scale-down-to=2048&width=2597&height=1464",
+      "original": false,
+      "width": 2048,
+      "bytes": 69665,
+      "sha256": "46b4999130286348ff6f1af4fdd66ad83319233388ebefe47a0d736e3b5bf11a",
+      "pixelWidth": 2048,
+      "pixelHeight": 1155
+    },
+    {
+      "path": "public/media/TWb6M0v6brykzOxlM3IfefKxiyU.png",
+      "url": "https://framerusercontent.com/images/TWb6M0v6brykzOxlM3IfefKxiyU.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 461244,
+      "sha256": "c3de588592b614afd86112cff54c2e286f56774c234ab40efe20f432e2731686",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/TWb6M0v6brykzOxlM3IfefKxiyU.png.512.png",
+      "url": "https://framerusercontent.com/images/TWb6M0v6brykzOxlM3IfefKxiyU.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 20159,
+      "sha256": "6fcd00049d74e76a2f24e944a941dd4ea51b2a0f96a5b2593c4de27216fae70f",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/TWb6M0v6brykzOxlM3IfefKxiyU.png.1024.png",
+      "url": "https://framerusercontent.com/images/TWb6M0v6brykzOxlM3IfefKxiyU.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 67018,
+      "sha256": "49a26e4324dc1c4c37e81f3771f6c9f7e8a43b731dc536bc8f162b18038aaaf4",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/TWb6M0v6brykzOxlM3IfefKxiyU.png.2048.png",
+      "url": "https://framerusercontent.com/images/TWb6M0v6brykzOxlM3IfefKxiyU.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 240353,
+      "sha256": "4a53e72e8a7c9ac64d9a01062e1ffbe90d2c1f077b5162e1d7ff8933c2190180",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/oVLIaKfI0MCxOJwVnatRgcwvx0.mp4",
+      "url": "https://framerusercontent.com/assets/oVLIaKfI0MCxOJwVnatRgcwvx0.mp4",
+      "original": true,
+      "bytes": 4375880,
+      "sha256": "79edab4ba1915e100fedceccc0e85a0e9c311c4bae785de221543155e121516e"
+    },
+    {
+      "path": "public/media/Xy3VqQdUlyTVzjHvfTYMnixQWY.png",
+      "url": "https://framerusercontent.com/images/Xy3VqQdUlyTVzjHvfTYMnixQWY.png?width=3134&height=2688",
+      "original": true,
+      "bytes": 659150,
+      "sha256": "5122658e80c37ae57014c838488af764c99790e62c0f21d405fc978528f6befa",
+      "pixelWidth": 3134,
+      "pixelHeight": 2688
+    },
+    {
+      "path": "public/media/responsive/Xy3VqQdUlyTVzjHvfTYMnixQWY.png.512.png",
+      "url": "https://framerusercontent.com/images/Xy3VqQdUlyTVzjHvfTYMnixQWY.png?scale-down-to=512&width=3134&height=2688",
+      "original": false,
+      "width": 512,
+      "bytes": 28651,
+      "sha256": "f32cb55e21f4710ee2ef595a2655b8a73d90cf11c0a0e6506e12f402da815e9e",
+      "pixelWidth": 512,
+      "pixelHeight": 439
+    },
+    {
+      "path": "public/media/responsive/Xy3VqQdUlyTVzjHvfTYMnixQWY.png.1024.png",
+      "url": "https://framerusercontent.com/images/Xy3VqQdUlyTVzjHvfTYMnixQWY.png?scale-down-to=1024&width=3134&height=2688",
+      "original": false,
+      "width": 1024,
+      "bytes": 91695,
+      "sha256": "15a6b1102c25dc93deee9d08734d34e3f82c2f3b4f3e03ba015aed4aa6bde1a8",
+      "pixelWidth": 1024,
+      "pixelHeight": 878
+    },
+    {
+      "path": "public/media/responsive/Xy3VqQdUlyTVzjHvfTYMnixQWY.png.2048.png",
+      "url": "https://framerusercontent.com/images/Xy3VqQdUlyTVzjHvfTYMnixQWY.png?scale-down-to=2048&width=3134&height=2688",
+      "original": false,
+      "width": 2048,
+      "bytes": 309886,
+      "sha256": "78a927ea204079a3006a85deec0bc52ecd2a8a02f5e3c6cf191efb97b6d11aad",
+      "pixelWidth": 2048,
+      "pixelHeight": 1757
+    },
+    {
+      "path": "public/media/ilzBDBnMknnq7xoP4ZEVGpd8U.png",
+      "url": "https://framerusercontent.com/images/ilzBDBnMknnq7xoP4ZEVGpd8U.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 442639,
+      "sha256": "420b3742ebc05705b622cd9f97402eee02f0d57eb4c9582bad369e3464fce8bc",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/ilzBDBnMknnq7xoP4ZEVGpd8U.png.512.png",
+      "url": "https://framerusercontent.com/images/ilzBDBnMknnq7xoP4ZEVGpd8U.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 21542,
+      "sha256": "7721f98435ff70b4f145471c04b6b07400729cc624aa07afccb0f4249aa405b6",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/ilzBDBnMknnq7xoP4ZEVGpd8U.png.1024.png",
+      "url": "https://framerusercontent.com/images/ilzBDBnMknnq7xoP4ZEVGpd8U.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 66532,
+      "sha256": "6f5da112be421b210117315b11e4d17682c7622d6cdb066aca596c5c5dde70c6",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/ilzBDBnMknnq7xoP4ZEVGpd8U.png.2048.png",
+      "url": "https://framerusercontent.com/images/ilzBDBnMknnq7xoP4ZEVGpd8U.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 215870,
+      "sha256": "0200778920f01b35d9c76455581ecef6f85ca7052cb0a4895313705c3513a45c",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/zlmTmxarg0pRW4y6VylSOmTkrU.png",
+      "url": "https://framerusercontent.com/images/zlmTmxarg0pRW4y6VylSOmTkrU.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 294736,
+      "sha256": "5bed324e1f23a65b17755533c789c4981f22b51212f5240dab363fcca0a914e5",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/zlmTmxarg0pRW4y6VylSOmTkrU.png.512.png",
+      "url": "https://framerusercontent.com/images/zlmTmxarg0pRW4y6VylSOmTkrU.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 16929,
+      "sha256": "bc16a68ab6899987f1aa83da7b6af16a0a31f02e5c7dd7a066dd7f6cbb2d317c",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/zlmTmxarg0pRW4y6VylSOmTkrU.png.1024.png",
+      "url": "https://framerusercontent.com/images/zlmTmxarg0pRW4y6VylSOmTkrU.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 49780,
+      "sha256": "2c937051b63dc7c93669af9ef703d15b6952b6b21d865bcce03f15f70ca29c16",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/zlmTmxarg0pRW4y6VylSOmTkrU.png.2048.png",
+      "url": "https://framerusercontent.com/images/zlmTmxarg0pRW4y6VylSOmTkrU.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 163215,
+      "sha256": "608189936779dc97b58926e9de15df08063e7e0d8bb9b7418f47c08fb797c1b1",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/rnzot9WyZIqIdk2ysDYSqNi5bS8.png",
+      "url": "https://framerusercontent.com/images/rnzot9WyZIqIdk2ysDYSqNi5bS8.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 396783,
+      "sha256": "3b9562d6e2abf6fc7d325731d03d9cab9fade0f63ba9412fc745acb4f692995a",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/rnzot9WyZIqIdk2ysDYSqNi5bS8.png.512.png",
+      "url": "https://framerusercontent.com/images/rnzot9WyZIqIdk2ysDYSqNi5bS8.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 24469,
+      "sha256": "c45bc2fee0b57b95e8e9a0fd045523032df9f1b063596399db96cdd1765897b8",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/rnzot9WyZIqIdk2ysDYSqNi5bS8.png.1024.png",
+      "url": "https://framerusercontent.com/images/rnzot9WyZIqIdk2ysDYSqNi5bS8.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 76995,
+      "sha256": "a8aff7d203c70e632201b3feb259a2beef717cb81a316a0fbb7ac01b204e1a27",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/rnzot9WyZIqIdk2ysDYSqNi5bS8.png.2048.png",
+      "url": "https://framerusercontent.com/images/rnzot9WyZIqIdk2ysDYSqNi5bS8.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 225041,
+      "sha256": "57e50577b2b315b8725182b5fa60d0c2583ac523a8e9bcea2f5943358533aab9",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/cgWkeGG41cGwDTq9FYXm8eQXp5s.png",
+      "url": "https://framerusercontent.com/images/cgWkeGG41cGwDTq9FYXm8eQXp5s.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 657065,
+      "sha256": "e69356445e4597d7b2826bd1793e49840c1af57bb476f87851865c9ddb4e3fef",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/cgWkeGG41cGwDTq9FYXm8eQXp5s.png.512.png",
+      "url": "https://framerusercontent.com/images/cgWkeGG41cGwDTq9FYXm8eQXp5s.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 34480,
+      "sha256": "77f6d6c6f50d1579ce8652a9790dbfcd977b5a031d58d2187ba80c6f0854658a",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/cgWkeGG41cGwDTq9FYXm8eQXp5s.png.1024.png",
+      "url": "https://framerusercontent.com/images/cgWkeGG41cGwDTq9FYXm8eQXp5s.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 108161,
+      "sha256": "9c8b5746062402f7701c22eb913dc941e1769d74b06b2b169039f57d5177ad18",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/cgWkeGG41cGwDTq9FYXm8eQXp5s.png.2048.png",
+      "url": "https://framerusercontent.com/images/cgWkeGG41cGwDTq9FYXm8eQXp5s.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 347666,
+      "sha256": "202defdbb9bcdaa3f985bee960ae8eb3edb9ea252778833b8ff30b36fe5afd8c",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/7VMsrNf6LfFt4etUnZMQLNVZ7Y.png",
+      "url": "https://framerusercontent.com/images/7VMsrNf6LfFt4etUnZMQLNVZ7Y.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 406686,
+      "sha256": "b36a69a1bbb1d7b4feece305f73ba834f32cffa0e43a018f35cfcc5c4862e7b6",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/7VMsrNf6LfFt4etUnZMQLNVZ7Y.png.512.png",
+      "url": "https://framerusercontent.com/images/7VMsrNf6LfFt4etUnZMQLNVZ7Y.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 22545,
+      "sha256": "27889f18194590c686440c0400289e4c6c0e21bad56644f4facbb369ead904f6",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/7VMsrNf6LfFt4etUnZMQLNVZ7Y.png.1024.png",
+      "url": "https://framerusercontent.com/images/7VMsrNf6LfFt4etUnZMQLNVZ7Y.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 71898,
+      "sha256": "7774f604603e364f30d7b08adfa720b4f851d162ab13d0b4f2c8088c15009d18",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/7VMsrNf6LfFt4etUnZMQLNVZ7Y.png.2048.png",
+      "url": "https://framerusercontent.com/images/7VMsrNf6LfFt4etUnZMQLNVZ7Y.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 224789,
+      "sha256": "1d1f99badc86a466efe8c6f9ed5bf1a91a911e3ff3a8e607bb7e12f21b476285",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/dCvPc1gxyxvPEN6wtm8zpkor4Ic.png",
+      "url": "https://framerusercontent.com/images/dCvPc1gxyxvPEN6wtm8zpkor4Ic.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 410669,
+      "sha256": "3d1ec9d9aaea6285d27f5035efee0e668ac16c940a877d8c56e8cd32d1ea2be9",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/dCvPc1gxyxvPEN6wtm8zpkor4Ic.png.512.png",
+      "url": "https://framerusercontent.com/images/dCvPc1gxyxvPEN6wtm8zpkor4Ic.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 21870,
+      "sha256": "45830085d1139ebee329e83193233afa0594cada7b6c1eff48c18d95f242d1c9",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/dCvPc1gxyxvPEN6wtm8zpkor4Ic.png.1024.png",
+      "url": "https://framerusercontent.com/images/dCvPc1gxyxvPEN6wtm8zpkor4Ic.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 66908,
+      "sha256": "22fb68405ea55ea60fe637b7a585c66ab38f00fb679f911325625370d664fc60",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/dCvPc1gxyxvPEN6wtm8zpkor4Ic.png.2048.png",
+      "url": "https://framerusercontent.com/images/dCvPc1gxyxvPEN6wtm8zpkor4Ic.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 216940,
+      "sha256": "56b49975ba903be3f97ea273cbd6c909894c680f14d37e6ab91be33688c2237b",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/ev1A6vVKDsI8TkKflM3UzQsTQU.png",
+      "url": "https://framerusercontent.com/images/ev1A6vVKDsI8TkKflM3UzQsTQU.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 384003,
+      "sha256": "3eef042422bae37d0338fb2278f4a205ea26e5e554adf1874934e633ef33593a",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/ev1A6vVKDsI8TkKflM3UzQsTQU.png.512.png",
+      "url": "https://framerusercontent.com/images/ev1A6vVKDsI8TkKflM3UzQsTQU.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 19598,
+      "sha256": "f90b0ec91581200f1c95c1cea3cdc5316d3c935bfb9defded9cbcf0f83f3fb6c",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/ev1A6vVKDsI8TkKflM3UzQsTQU.png.1024.png",
+      "url": "https://framerusercontent.com/images/ev1A6vVKDsI8TkKflM3UzQsTQU.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 61203,
+      "sha256": "6f49eabcd0d3b76804bef8953d810a5cd9b8bd53ff6db0637736de7f32204a4a",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/ev1A6vVKDsI8TkKflM3UzQsTQU.png.2048.png",
+      "url": "https://framerusercontent.com/images/ev1A6vVKDsI8TkKflM3UzQsTQU.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 207190,
+      "sha256": "66c48c81c3fd1a8630e754227d918c3845f64a299920106118823c1d9b6d0a43",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/c9Mt1Sla7Bg0APQD9rBvuUGnKo.png",
+      "url": "https://framerusercontent.com/images/c9Mt1Sla7Bg0APQD9rBvuUGnKo.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 274142,
+      "sha256": "970bfd2ce0183b3fe17b8c54fd5df95fd33b8d9a1928178e4d9e37678063467c",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/c9Mt1Sla7Bg0APQD9rBvuUGnKo.png.512.png",
+      "url": "https://framerusercontent.com/images/c9Mt1Sla7Bg0APQD9rBvuUGnKo.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 13528,
+      "sha256": "ea30b218d737ae9fb189e9ac2de42a2b0f054db85ffb88674c88113cd51e8f7d",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/c9Mt1Sla7Bg0APQD9rBvuUGnKo.png.1024.png",
+      "url": "https://framerusercontent.com/images/c9Mt1Sla7Bg0APQD9rBvuUGnKo.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 42279,
+      "sha256": "9221de4b613243175918e3649cc47431e6b4186645f40d8422447c84ea91d4dd",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/c9Mt1Sla7Bg0APQD9rBvuUGnKo.png.2048.png",
+      "url": "https://framerusercontent.com/images/c9Mt1Sla7Bg0APQD9rBvuUGnKo.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 141956,
+      "sha256": "4adc61ab5e46425ec4aef9d8d62906019c198e6d05c0a00a75d50735abe53815",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/lkStQEiCmT9bQfv4TuOkdpsFxLg.png",
+      "url": "https://framerusercontent.com/images/lkStQEiCmT9bQfv4TuOkdpsFxLg.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 247296,
+      "sha256": "27c10dccd4aac7f521fb55a4e0f9b25726d22bb25b1f9d7fc2904fab0682a2e7",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/lkStQEiCmT9bQfv4TuOkdpsFxLg.png.512.png",
+      "url": "https://framerusercontent.com/images/lkStQEiCmT9bQfv4TuOkdpsFxLg.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 11446,
+      "sha256": "d87e01cb1c15d985ca2d2c4a5e9111d1dfb9cc88a70a8d775a489b28e5ebff03",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/lkStQEiCmT9bQfv4TuOkdpsFxLg.png.1024.png",
+      "url": "https://framerusercontent.com/images/lkStQEiCmT9bQfv4TuOkdpsFxLg.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 38902,
+      "sha256": "9dda0968c330d1a63d4363e4b7ce04e938f57b260e35e5071d1af54f764e6e60",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/lkStQEiCmT9bQfv4TuOkdpsFxLg.png.2048.png",
+      "url": "https://framerusercontent.com/images/lkStQEiCmT9bQfv4TuOkdpsFxLg.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 124970,
+      "sha256": "b282db892809005ac3ad8c630694cb56b233e75cbfcc5b7ffac3d6f2c1dd113f",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/pnl0Te4libSuNbsKI0XNaHCAdQ.png",
+      "url": "https://framerusercontent.com/images/pnl0Te4libSuNbsKI0XNaHCAdQ.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 423048,
+      "sha256": "cbd0b9e817f8c672a3172f2171148a1a38abeda453e054d52f5e84bb9e1f1269",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/pnl0Te4libSuNbsKI0XNaHCAdQ.png.512.png",
+      "url": "https://framerusercontent.com/images/pnl0Te4libSuNbsKI0XNaHCAdQ.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 21498,
+      "sha256": "efec436b0f56248082a5c6013141e3b1cc922d687a494007eb900f472bf43d2a",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/pnl0Te4libSuNbsKI0XNaHCAdQ.png.1024.png",
+      "url": "https://framerusercontent.com/images/pnl0Te4libSuNbsKI0XNaHCAdQ.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 70740,
+      "sha256": "641b055f277a550bf7bebe0d3c313561bd41a5369bec3e7dbfb682319a3571c9",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/pnl0Te4libSuNbsKI0XNaHCAdQ.png.2048.png",
+      "url": "https://framerusercontent.com/images/pnl0Te4libSuNbsKI0XNaHCAdQ.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 225802,
+      "sha256": "5044eec14a85538ae5ee300988efbd44c200937ff5a9373cd04cf27addca8e35",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/PDUwe6JTlkxfzzqc3045xaaVFEU.png",
+      "url": "https://framerusercontent.com/images/PDUwe6JTlkxfzzqc3045xaaVFEU.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 410849,
+      "sha256": "2a571b86161f724d44ea0db09557d334e8eed32b409e74bbfc0d18e797455d4a",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/PDUwe6JTlkxfzzqc3045xaaVFEU.png.512.png",
+      "url": "https://framerusercontent.com/images/PDUwe6JTlkxfzzqc3045xaaVFEU.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 20999,
+      "sha256": "5088998868dd5f6d638a2a42a34ea8227800a13b6670bc60fb57adc49e5af50d",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/PDUwe6JTlkxfzzqc3045xaaVFEU.png.1024.png",
+      "url": "https://framerusercontent.com/images/PDUwe6JTlkxfzzqc3045xaaVFEU.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 66892,
+      "sha256": "a7602b7ba570299ca82d41da13ca6d7269b5f109bd7d3b74bcbe4319ed8664e4",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/PDUwe6JTlkxfzzqc3045xaaVFEU.png.2048.png",
+      "url": "https://framerusercontent.com/images/PDUwe6JTlkxfzzqc3045xaaVFEU.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 207788,
+      "sha256": "dfe7a155e85d9259cec4868d0978054a51160a07a7f7b58389eea192f733c398",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/buZlzMTZlibg5W0W33TcY3qhM.png",
+      "url": "https://framerusercontent.com/images/buZlzMTZlibg5W0W33TcY3qhM.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 351057,
+      "sha256": "2051d29a02e38304c4792afd17bd135f612456ec6e216cf9ac691637036cca5b",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/buZlzMTZlibg5W0W33TcY3qhM.png.512.png",
+      "url": "https://framerusercontent.com/images/buZlzMTZlibg5W0W33TcY3qhM.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 22290,
+      "sha256": "383631b2ec08ffbaceec9f3fe0dab66da8fdd30701e8169b162c2fafb5ff0001",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/buZlzMTZlibg5W0W33TcY3qhM.png.1024.png",
+      "url": "https://framerusercontent.com/images/buZlzMTZlibg5W0W33TcY3qhM.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 63611,
+      "sha256": "88b18c2092376026d41b8db80c346a38c902b3d285bd573215cc5cb78f43f93b",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/buZlzMTZlibg5W0W33TcY3qhM.png.2048.png",
+      "url": "https://framerusercontent.com/images/buZlzMTZlibg5W0W33TcY3qhM.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 201222,
+      "sha256": "92af500be1c62edfe6112740d39565e246c36ce4a894fe8e6f8e53896def5afa",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/UoAlDQ9L7kjYJLIyjm5r79PE.png",
+      "url": "https://framerusercontent.com/images/UoAlDQ9L7kjYJLIyjm5r79PE.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 271352,
+      "sha256": "643de50469b94129f859a1f8d0fe9509b5c7f705bfa4783c6bcc36cc9465aeb5",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/UoAlDQ9L7kjYJLIyjm5r79PE.png.512.png",
+      "url": "https://framerusercontent.com/images/UoAlDQ9L7kjYJLIyjm5r79PE.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 16679,
+      "sha256": "7bdaab4188dd433c42bfc511ad5ae586c34865e4dedc2acd9ca7b96e3d546fe7",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/UoAlDQ9L7kjYJLIyjm5r79PE.png.1024.png",
+      "url": "https://framerusercontent.com/images/UoAlDQ9L7kjYJLIyjm5r79PE.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 44961,
+      "sha256": "a367df44d290bcbdade37c8cc797eb20e334718cda17ca070e34a20b61d85e3e",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/UoAlDQ9L7kjYJLIyjm5r79PE.png.2048.png",
+      "url": "https://framerusercontent.com/images/UoAlDQ9L7kjYJLIyjm5r79PE.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 152909,
+      "sha256": "aa6556f0454fc99c834893f0f5b03b6d5e983b97a30a938b21508decacf09487",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/UAUIGoUkH4oBJnqUWOOZJhXe6Bk.mp4",
+      "url": "https://framerusercontent.com/assets/UAUIGoUkH4oBJnqUWOOZJhXe6Bk.mp4",
+      "original": true,
+      "bytes": 14085526,
+      "sha256": "b8a5ebfe77eb14722b3076274c9c69fe19f77466de7533e44f62a0b7eb6f1c71"
+    },
+    {
+      "path": "public/media/Vugf6wS5j4EEHFGXvORpCJV29A.mp4",
+      "url": "https://framerusercontent.com/assets/Vugf6wS5j4EEHFGXvORpCJV29A.mp4",
+      "original": true,
+      "bytes": 7546625,
+      "sha256": "7f3299cc90be5743ab3a40844aaa205d1372e70f8d5c29b4f951a7a28f24a20a"
+    },
+    {
+      "path": "public/media/e02LUY4dhRwO8ZhlBKotFWncf0.mp4",
+      "url": "https://framerusercontent.com/assets/e02LUY4dhRwO8ZhlBKotFWncf0.mp4",
+      "original": true,
+      "bytes": 3981782,
+      "sha256": "c484c703cce8f7ec0792534ae1ee25dbaf1af008454533f5b50942349d6147f5"
+    },
+    {
+      "path": "public/media/1FOtx53JQ7pTFAuPYi9ZiZUtO4A.png",
+      "url": "https://framerusercontent.com/images/1FOtx53JQ7pTFAuPYi9ZiZUtO4A.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 381860,
+      "sha256": "6d120222b74657b4764ae141ac9896dba5467b219ecf7e61c8f0714068dca29f",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/1FOtx53JQ7pTFAuPYi9ZiZUtO4A.png.512.png",
+      "url": "https://framerusercontent.com/images/1FOtx53JQ7pTFAuPYi9ZiZUtO4A.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 25691,
+      "sha256": "322f3cd5bccc1663c53a41596e5714ef408da5bddfa8b9796ba6759b1df66af5",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/1FOtx53JQ7pTFAuPYi9ZiZUtO4A.png.1024.png",
+      "url": "https://framerusercontent.com/images/1FOtx53JQ7pTFAuPYi9ZiZUtO4A.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 74756,
+      "sha256": "5b24b085dc06df60e7d4d8921c12a234d79abd4445a15a9d63c34d64eba58e1a",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/1FOtx53JQ7pTFAuPYi9ZiZUtO4A.png.2048.png",
+      "url": "https://framerusercontent.com/images/1FOtx53JQ7pTFAuPYi9ZiZUtO4A.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 218521,
+      "sha256": "2358b0a1745f3da6dc7d00cd78a8d966b25e8c1fa96ca6c867ce526bb97ecb26",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/UnPTPjtlhT8U1Ni20E06T1ec.png",
+      "url": "https://framerusercontent.com/images/UnPTPjtlhT8U1Ni20E06T1ec.png?width=3000&height=1872",
+      "original": true,
+      "bytes": 342023,
+      "sha256": "6a9b00f4cd0a2500a080ce75318404c8b05905449a8264ba6584346e98235ba4",
+      "pixelWidth": 3000,
+      "pixelHeight": 1872
+    },
+    {
+      "path": "public/media/responsive/UnPTPjtlhT8U1Ni20E06T1ec.png.512.png",
+      "url": "https://framerusercontent.com/images/UnPTPjtlhT8U1Ni20E06T1ec.png?scale-down-to=512&width=3000&height=1872",
+      "original": false,
+      "width": 512,
+      "bytes": 19365,
+      "sha256": "3cefc90c6c4532b0c4dac9e5f7ce7b07cc131274ac33f30668ce48f28b2c5a04",
+      "pixelWidth": 512,
+      "pixelHeight": 319
+    },
+    {
+      "path": "public/media/responsive/UnPTPjtlhT8U1Ni20E06T1ec.png.1024.png",
+      "url": "https://framerusercontent.com/images/UnPTPjtlhT8U1Ni20E06T1ec.png?scale-down-to=1024&width=3000&height=1872",
+      "original": false,
+      "width": 1024,
+      "bytes": 73439,
+      "sha256": "6b399682c9e2d22925466b0de43b34a7ffdf18bf5fe99499feadc25a7b4e9caf",
+      "pixelWidth": 1024,
+      "pixelHeight": 639
+    },
+    {
+      "path": "public/media/responsive/UnPTPjtlhT8U1Ni20E06T1ec.png.2048.png",
+      "url": "https://framerusercontent.com/images/UnPTPjtlhT8U1Ni20E06T1ec.png?scale-down-to=2048&width=3000&height=1872",
+      "original": false,
+      "width": 2048,
+      "bytes": 244160,
+      "sha256": "ce59d49ffbdcc3c17c28c8f6609f64aa6cb22e087af8eda7995f0616def14f4b",
+      "pixelWidth": 2048,
+      "pixelHeight": 1278
+    },
+    {
+      "path": "public/media/7WnlFjJPoXhcE4g03PTtFHj5e4Y.svg",
+      "url": "https://framerusercontent.com/images/7WnlFjJPoXhcE4g03PTtFHj5e4Y.svg?width=1667&height=2500",
+      "original": true,
+      "bytes": 860,
+      "sha256": "85f3b96c6edb0ef846f7fa5d9cb93128620a40be7d9d25eb5305e76ea2f8f802"
+    },
+    {
+      "path": "public/media/ADH6EGK7VN9Lk2iYCOFXbJ1PDA.svg",
+      "url": "https://framerusercontent.com/images/ADH6EGK7VN9Lk2iYCOFXbJ1PDA.svg?width=256&height=384",
+      "original": true,
+      "bytes": 176,
+      "sha256": "5b5cfaccf17bc1b7084d1acf2dee3b9a201097ec36c48ca6492f5c8ea881fc94"
+    },
+    {
+      "path": "public/media/o1KmE7BTzHcViNsbUYnvAd9tJHU.svg",
+      "url": "https://framerusercontent.com/images/o1KmE7BTzHcViNsbUYnvAd9tJHU.svg?width=1080&height=674",
+      "original": true,
+      "bytes": 364,
+      "sha256": "940417297e1c491d3dd633b2632e368cf4d63a059129192cbd6d8d4871b0bfdd"
+    },
+    {
+      "path": "public/media/jJwE7CQW5x3YCYIvjvloQBVWlFM.svg",
+      "url": "https://framerusercontent.com/images/jJwE7CQW5x3YCYIvjvloQBVWlFM.svg?width=24&height=24",
+      "original": true,
+      "bytes": 1571,
+      "sha256": "2bd1dde09e9303d2c78abd4e9121dbc24626650c1342d93aae2469deec9e2f2c"
+    },
+    {
+      "path": "public/media/j1rs8edhfAtwBZKF3Oinq1U5N4M.svg",
+      "url": "https://framerusercontent.com/images/j1rs8edhfAtwBZKF3Oinq1U5N4M.svg?width=139&height=64",
+      "original": true,
+      "bytes": 225,
+      "sha256": "657ef7c397abcc6c98e029e972c35e9ff319c4fb4afbac36b14ff87f393287b7"
+    },
+    {
+      "path": "public/media/kmZtRtHBC6OmiGx9gfmhqP6ibc.svg",
+      "url": "https://framerusercontent.com/images/kmZtRtHBC6OmiGx9gfmhqP6ibc.svg?width=100&height=100",
+      "original": true,
+      "bytes": 3279,
+      "sha256": "fa07801f3b4461c4b16b1c5f8ee61d731a4c84c2ba2fd8963922941b4b5327d0"
+    }
+  ]
+}
