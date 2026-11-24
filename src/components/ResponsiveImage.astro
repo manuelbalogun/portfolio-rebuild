@@ -11,7 +11,8 @@ const colorSources = colorImageSources(image, sizes)
 ---
 {colorSources ? (
   <picture style="display: contents">
-    <source type="image/avif" srcset={colorSources.avif} sizes={colorSources.sizes} />
+    <!-- Keep the source out of grid and flex layout when the picture has no box. -->
+    <source style="display: none" type="image/avif" srcset={colorSources.avif} sizes={colorSources.sizes} />
     <img {...attributes} src={colorSources.src} srcset={colorSources.webp} sizes={colorSources.sizes} />
   </picture>
 ) : <img {...attributes} {...imageSources(image, sizes)} />}
