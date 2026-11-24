@@ -181,14 +181,17 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .article-copy :global(ol),.article-copy :global(ul) { padding-inline-start:24px; margin-block:20px 24px; }
   .article-copy :global(li > ol),.article-copy :global(li > ul) { margin-block:0; }
   .article-copy :global(ol ol) { list-style-type:lower-alpha; }
-  /* Match Framer rich-text bullets: markers sit on the copy edge, text is inset 2ch. */
+  /* Match Framer rich-text lists: markers sit on the copy edge, text is inset 2ch. */
   .project-detail .detail-copy :global(ul) { padding-inline-start:0; position:relative; margin-block:var(--project-list-gap,16px) 0; }
-  .project-detail .detail-copy :global(ul:first-child) { margin-top:0; }
+  .project-detail .detail-copy :global(ul:first-child),.project-detail .detail-copy :global(ol:first-child) { margin-top:0; }
   /* Framer uses 12px role lists, 16px research lists and 22px decision lists. */
-  .project-detail .detail-copy :global(p:has(+ ul)),.project-detail .detail-copy :global(h5:has(+ ul)) { margin-bottom:0; }
+  .project-detail .detail-copy :global(p:has(+ ul)),.project-detail .detail-copy :global(h5:has(+ ul)),.project-detail .detail-copy :global(p:has(+ ol)),.project-detail .detail-copy :global(h5:has(+ ol)) { margin-bottom:0; }
   .project-detail .detail-copy :global(ul + p) { margin-top:24px; }
   .project-detail .detail-copy :global(ul > li) { padding-inline-start:2ch; list-style:""; }
   .project-detail .detail-copy :global(ul > li)::before { content:"•"; position:absolute; inset-inline-start:0; }
+  .project-detail .detail-copy :global(ol) { padding-inline-start:0; position:relative; margin-block:12px 0; }
+  .project-detail .detail-copy :global(ol > li) { padding-inline-start:2ch; list-style:""; }
+  .project-detail .detail-copy :global(ol > li)::before { content:counter(list-item) "."; position:absolute; inset-inline-start:0; }
   .detail-copy :global(p) { margin:0 0 24px; }
   .detail-copy :global(:first-child) { margin-top:0; }
   .detail-copy :global(:last-child) { margin-bottom:0; }
