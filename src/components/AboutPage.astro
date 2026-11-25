@@ -1,7 +1,7 @@
 ---
 import content from '../data/about.json'
 import ProgramGrid from './ProgramGrid.astro'
-import { asset } from '../lib/content'
+import { imageSources } from '../lib/content'
 import ResponsiveImage from './ResponsiveImage.astro'
 
 const { heading, bio, closing, sections, portrait, reviews, skills } = content
@@ -29,7 +29,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
           <figure>
             <blockquote data-framer-text="LEAww0nCS">{review.quote}</blockquote>
             <figcaption>
-              <img src={asset(review.image)} alt="" width="48" height="48" loading="lazy" />
+              <img {...imageSources(review.image, '48px')} alt="" width="48" height="48" loading="lazy" />
               <span><strong data-framer-text="ynp2uU0R9">{review.name}</strong><span class="review-company" data-framer-text="JdFj7OAPm">{review.company}</span></span>
             </figcaption>
           </figure>

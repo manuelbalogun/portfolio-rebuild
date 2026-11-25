@@ -4,7 +4,7 @@ The production site serves its images, videos, icons and fonts from files checke
 
 - CMS content: all nine published case-study/article entries are in `src/data/cms/`; About, History and page content are also in `src/data/`.
 - Original media: `public/media/` contains the existing repository copies and any missing files discovered in the active content.
-- Responsive delivery: local image variants are in `public/media/responsive/`. The About portrait and eight FannDrop Wallet graphics use full-color AVIF with responsive WebP fallbacks. The manifest distinguishes original CDN responses from local transcodes.
+- Responsive delivery: visible images formerly using indexed PNG variants use local full-color variants. The About portrait and Wallet graphics use AVIF with WebP fallbacks. The other images use local WebP at the available responsive sizes. The manifest distinguishes direct Framer responses from local transcodes.
 - Fonts: DM Sans, DM Mono and Big Shoulders are served from `public/fonts/`, with their OFL licences included.
 - Provenance and recovery: `src/data/media-manifest.json` records original download URLs, local paths, file sizes, image dimensions where available and SHA-256 checksums. URLs in that manifest and historical Framer exports are documentation, not runtime requests.
 - The asset resolver throws during build if a required local media file or responsive variant is missing.

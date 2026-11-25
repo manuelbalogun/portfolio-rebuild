@@ -37,8 +37,17 @@ export function imageSources(value: any, sizes = fullImageSizes) {
     const { width, height } = assetDimensions(value)
     if (!width || !height) return { src }
     const id = src.split('/').pop()!
-    const extension = id.split('.').pop()
     const widths = imageWidths(width)
+    const colorWidths = widths.filter(candidate => responsiveAssets.has(id + '.' + candidate + '.webp'))
+    if (colorWidths.length) {
+        const colorPath = (candidate: number) => '/media/responsive/' + id + '.' + candidate + '.webp'
+        return {
+            src: colorPath(colorWidths[colorWidths.length - 1]),
+            srcset: colorWidths.map(candidate => colorPath(candidate) + ' ' + candidate + 'w').join(', '),
+            sizes,
+        }
+    }
+    const extension = id.split('.').pop()
     const srcset = widths.map(candidate => {
         if (candidate === width) return src + ' ' + width + 'w'
         const file = id + '.' + candidate + '.' + extension
