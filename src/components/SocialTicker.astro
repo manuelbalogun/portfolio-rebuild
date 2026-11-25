@@ -21,8 +21,7 @@ const { links, tallOnTablet, contact } = Astro.props
   let animation: Animation | undefined
   let pointerInside = false
   const sync = () => {
-    const focused = ticker.contains(document.activeElement)
-    ticker.classList.toggle('keyboard-active', focused)
+    const focused = ticker.querySelector('a:focus-visible') !== null
     if (animation) {
       animation.playbackRate = pointerInside ? 0.3 : 1
       if (focused) animation.pause()
@@ -54,6 +53,8 @@ const { links, tallOnTablet, contact } = Astro.props
   reducedMotion.addEventListener('change', measure)
   ticker.addEventListener('mouseenter', () => { pointerInside = true; sync() })
   ticker.addEventListener('mouseleave', () => { pointerInside = false; sync() })
+  ticker.addEventListener('pointerdown', () => requestAnimationFrame(sync))
+  ticker.addEventListener('keydown', () => requestAnimationFrame(sync))
   ticker.addEventListener('focusin', sync)
   ticker.addEventListener('focusout', () => requestAnimationFrame(sync))
 </script>
@@ -68,9 +69,9 @@ const { links, tallOnTablet, contact } = Astro.props
   :global([data-big-shoulders="loading"]) .social-track { visibility: hidden; }
   :global([data-big-shoulders="fallback"]) .social-group a[data-framer-text] { font-family: sans-serif; }
   .social-group svg { color: var(--switch); flex: none; }
-  .keyboard-active { overflow-x: auto; }
-  .keyboard-active .social-track { transform: none !important; }
-  .keyboard-active [aria-hidden="true"].social-group { display: none; }
+  .social-ticker:has(a:focus-visible) { overflow-x: auto; }
+  .social-ticker:has(a:focus-visible) .social-track { transform: none !important; }
+  .social-ticker:has(a:focus-visible) [aria-hidden="true"].social-group { display: none; }
   @media (width >= 810px) { .social-ticker { position:sticky; bottom:0; } }
   @media (810px <= width < 1200px) {
     .social-ticker { --drop: 46.48px; }
