@@ -1,0 +1,959 @@
+# Ayodeji Balogun Portfolio — Project History and Maintenance Record
+
+**Record created:** 22 November 2026  
+**Last updated:** 25 November 2026 — Contact form direct delivery, X social links, footer ticker font readiness, and custom domain cutover to Vercel  
+**Timezone for dates and times:** Africa/Lagos (UTC+1)  
+**Coverage:** Initial Framer connection on 13 November 2026 through the latest confirmed change on 25 November 2026  
+**Owner:** Ayodeji Balogun  
+**Purpose:** A durable reference for the work, decisions, implementation history, verification, rollback options, and unfinished items.
+
+## 1. How to read this record
+
+This document combines the conversation history, retrieved earlier project context, the GitHub commit history, the current Framer project state, and saved project artifacts.
+
+Evidence labels used below:
+
+- **Verified this session:** A change, deployment, source state, or test result directly observed during the recent work recorded in this conversation.
+- **Repository history:** A change recorded by a commit. The commit subject establishes the recorded implementation intent; it does not establish that every device, theme, route, and interaction passed a complete audit.
+- **Conversation history:** Earlier work and decisions reconstructed from our discussions and retrieved context. Exact dates and deployment IDs are omitted where they could not be established.
+- **Historical artifact:** A saved report, model, or rollback snapshot. Its measurements and conclusions apply to that artifact/version, not automatically to later versions.
+- **Open:** Requested work, a known discrepancy, or verification that has not been completed.
+
+This is a reconstructed project history, not a complete transcript or a claim that every earlier action has a recoverable audit trail. Abandoned experiments are included where they explain the final implementation. The full available GitHub log appears in Appendix A.
+
+## 2. Project map
+
+| Resource | Identifier or location | Role |
+| --- | --- | --- |
+| Live production portfolio (Vercel) | https://ayodejibalogun.com (`www.ayodejibalogun.com` 308 → apex) | Primary public domain cut over to Vercel Astro build on 25 November 2026 |
+| Published Framer reference | https://wondrous-perspective-211470.framer.app | Design reference (formerly served on `ayodejibalogun.com` prior to 25 November 2026 cutover), except where a later explicit user instruction takes precedence |
+| Vercel deployment URL | https://portfolio-rebuild-pi.vercel.app | Stable Vercel project hostname for the Astro implementation |
+| GitHub repository | https://github.com/manuelbalogun/portfolio-rebuild | Versioned Vercel source and implementation history |
+| Framer editor project | https://framer.com/projects/Yzu7sEGGwQLVNvYOkk5v | Ayodeji Balogun &#124; Senior Product Designer |
+| Framer branch used | main | Production edits |
+| Latest Vercel source at this record | f27a8a6fe40ef04ee2ad8d94164d031b4499ae18 | Waits for Big Shoulders before revealing scrolling socials |
+| Latest observed Framer production publication | 9b5291d23 | Indents Document Everything subpoints in stakeholder article (following 73f2ce076 and 9217ee474) |
+| Framer publishing state checked for this record | Ready; custom domain disconnected, `.framer.app` reference active at Latest version | Checked 25 November 2026 during domain cutover |
+
+### Public route inventory
+
+The rebuild has 16 generated routes:
+
+| Type | Routes |
+| --- | --- |
+| Main pages | /, /work, /about, /history, /contact, /writing |
+| Error page | /404; also test an unknown URL for a real HTTP 404 |
+| Case studies | /work/better, /work/fanndrop-wallet, /work/blish-pay, /work/fanndrop-create, /work/upace |
+| Articles | /writing/as-ai-makes-creation-easier-taste-becomes-everything |
+| Articles | /writing/navigating-friction-with-stakeholders-as-a-designer |
+| Articles | /writing/understanding-onboarding-in-product-design |
+| Articles | /writing/your-marketing-team-shouldn-t-need-permission-to-move |
+
+Framer also contains an Education page that was outside the public audit scope because it was draft-only. Do not introduce it into the public rebuild simply because it exists in the editor.
+
+## 3. Standing decisions and operating rules
+
+1. **Publish after verified edits unless the user explicitly says “draft only.”** The user later reinforced this as: “Always publish the website whenever disparities are fixed.”
+2. **Treat published Framer as the design reference for parity work.** Preserve later deliberate differences and explicit corrections. In particular, the final full-color Vercel Read Next title instruction must not be reverted just to reproduce an older muted Framer state.
+3. **Audit on a 12-hour cadence.** The user changed the initial daily idea to twice-daily blocks and pre-authorized each scheduled trigger to begin, make clear in-scope fixes, verify, and publish.
+4. **Ask only for a genuine missing decision or separate permission.** Routine reversible implementation choices within the authorized work should proceed.
+5. **Verify production after publishing.** A local build, pushed commit, preview, or deployment status alone is not the same as checking the public result.
+6. **Do not count untested states as passing.** Record inaccessible routes, missing browser capabilities, uncertain animation timings, and incomplete reduced-motion/keyboard coverage.
+7. **Preserve manual Framer/CMS edits.** Re-read current values before changes. Do not overwrite newer text with older snapshots.
+8. **Make narrow fixes.** Prefer shared component, preset, or token corrections over page-by-page duplication.
+9. **Keep rollback paths.** Use Git history for Vercel and retained Framer/CMS versions or snapshots for editor changes.
+10. **Avoid unnecessary notifications from scheduled audits.** Report verified findings/fixes and actionable blockers. If neither exists, do not send a routine “all clear.”
+11. **Do not treat an unavailable editing or browser environment as missing user authorization.** Explain the specific capability problem; do not repeatedly ask for approval already given.
+12. **For 3D work, local refinement first and zero additional Fal spend without explicit approval.** The 3D project has its own goals and evidence requirements; it is not a website parity task.
+
+### Automation record
+
+The recorded recurring task is “Portfolio parity check,” ID Automation_f94cb9995f78819181894674e2a5140d. Historical run failures and partial audits were discussed. This documentation task did not inspect or change the active scheduler, independently verify unattended execution, or establish the current next-run time. A schedule being configured is not proof that all of its requested work completes unattended.
+
+## 4. Initial Framer work and Vercel migration
+
+### 13 November: connection and early editor changes
+
+**Evidence: conversation history and retrieved project context.**
+
+The initial Framer connection was recorded on 13 November 2026. Early work included:
+
+- Investigating an archive/project-image hover glitch across Home, Work, and Read Next.
+- Refining mobile navigation spacing, including a recorded 8px gap adjustment.
+- Building and refining a phone menu with centered navigation and contact links, a monochrome active marker, and a softened close icon.
+- Reducing the theme switcher by 25% in the relevant mobile contexts.
+- Refining project descriptions for phone and tablet: the final phone rule became 15 words or three lines, whichever limit is reached first; tablet uses the full description.
+- Publishing editor changes in several iterations. One early retrieved production version is 70fcbbd30; it is a historical reference, not the current production version.
+
+### 13 November onward: Astro rebuild
+
+**Evidence: repository history.**
+
+The initial Astro migration began with commit 2468d84e3875c8ff1b329a6d9d23ac1770fc25be. The rebuild retained public route slugs, five case studies, four articles, exported CMS data, local media, and snapshots of Framer definitions.
+
+The migration then expanded to:
+
+- Home and archive layouts.
+- Framer color tokens, typography presets, link presets, and responsive styles.
+- About, History, Contact, and 404 structures.
+- Case-study and article detail templates.
+- Rich text, media visibility, and related-project/article navigation.
+- Navigation, theme switching, footer motion, and project hover behavior.
+- System-theme defaults and subsequent parity fixes.
+
+The Vercel Contact form initially opened an email draft (`mailto:` fallback) and was upgraded on 25 November 2026 (`32269184`, `fda4c756`) to direct email delivery via Web3Forms (`Send message 🚀`) while keeping the `mailto:` draft fallback if no delivery key is present.
+
+## 5. Navigation and theme history
+
+**Evidence: conversation history and repository history.**
+
+The navigation went through several design iterations. These were refinements, not independent final features that should all be restored.
+
+### Desktop and tablet
+
+- Moved toward traditional horizontal navigation: logo left, navigation centered, theme control on the right.
+- Made navigation labels lowercase.
+- Moved “resume” into the menu as a regular navigation link and removed its separate button/arrow treatment.
+- Removed the redundant “home” navigation item.
+- Removed unwanted logo padding to align with the content edge.
+- Refined navigation typography using DM Sans and the existing navigation-link preset. The recorded final desktop link size is 16px.
+- Several letter-spacing values were tried. Preserve the current source rather than reapplying an earlier experimental value.
+- Tablet behavior was revised more than once. The later direction uses the desktop/tablet navigation variant, and the Vercel tablet header was aligned to the 730px content column.
+
+### Phone
+
+- Replaced the three-line menu icon with a slimmer two-line icon that animates to an X.
+- Reduced icon height/width and matched open/closed stroke lengths.
+- Refined X colors for both themes.
+- Centered the logo and corrected header/menu shifts while opening.
+- Centered menu items and refined vertical spacing and contact-link hit areas.
+- Included “resume”; removed “home.”
+- Reduced theme-control size, corrected spacing/cropping, and propagated manual component updates.
+- Removed the unwanted menu-close focus border.
+- Restored theme and navigation component references where the rebuild had drifted.
+
+### Theme behavior
+
+- Changed the default to follow the visitor’s system preference.
+- Preserved explicit visitor selection behavior where implemented.
+- Audited light and dark appearances across shared surfaces.
+- On 22 November local time, removed legacy fixed --switch values that overrode the existing translucent Framer surface token. The affected areas included theme-switch tracks, About testimonial surfaces/capability borders, and Contact fields.
+- The shared token correction was checked on all 16 routes at desktop, tablet, and phone CSS widths in both themes: 96 switch states, plus 12 selected About/Contact surface states. This was targeted coverage, not a complete interaction audit.
+
+## 6. Hero typography, kerning, spacing, and motion
+
+**Evidence: conversation history and repository history.**
+
+### The A–Y spacing issue
+
+The user noticed that the A–Y pair in AYODEJI was too widely spaced in the animated Framer hero. The per-letter entrance mechanism separated the letters, preventing the pair from retaining the intact word’s kerning.
+
+Work included:
+
+- Comparing the animated result to intact text.
+- Trying GSAP and a Framer Motion approach.
+- Rejecting animation alternatives that did not preserve the original feel.
+- Searching for alternative implementation methods.
+- Returning to the original letter-by-letter rise/fade, bounce, and stagger.
+- Measuring the intact Big Shoulders word and applying spacing corrections to the separated letters.
+- Extending the approved approach to the Vercel rebuild.
+
+The implementation recorded explicit corrections for A–Y and Y–O. These are implementation details to preserve through refactors; a plain flex gap between letters can reintroduce the original problem.
+
+### Font readiness and reload
+
+The Vercel hero initially showed a fallback font during reload and lost the intended entrance effect. The rebuild was updated to load/preload the local hero font and coordinate the reveal with font readiness.
+
+A later reload check confirmed the settled state used Hero Big Shoulders and reported fonts loaded/hero ready. Very early DOM samples before stylesheet readiness were not treated as proof of a visible fallback flash. A complete frame-by-frame cold-load comparison remains a separate verification task.
+
+### Hero spacing
+
+The gap between AYODEJI BALOGUN and the summary paragraph was investigated and adjusted along with responsive hero spacing. Measurements must compare visible glyphs and baselines, not only bounding boxes: padding can produce different boxes without moving the text itself.
+
+## 7. Project cards, Read Next, and Recent Posts
+
+### Card dimensions and cropping
+
+**Evidence: repository history and conversation history.**
+
+Repeated fixes addressed:
+
+- Home/Work/Read Next image proportions.
+- Overly tall Read Next images on phone and tablet.
+- Image crop consistency.
+- Caption placement below the title.
+- Shared gaps and caption typography.
+- Project-card corner radius, including mismatch between archive cards and Read Next.
+- Phone description truncation and full tablet descriptions.
+
+Relevant recorded values include:
+
+| Element | Recorded implementation |
+| --- | --- |
+| Home/Work image proportion | Approximately 1.60256:1 |
+| Phone Read Next image proportion | Approximately 1.60256:1 |
+| Desktop Read Next | Recorded target 928 × 580 CSS px |
+| Tablet Read Next | Recorded target 730 × 456.25 CSS px |
+| Project image/card corners | 8px in the later parity fixes |
+| Phone archive description | At most 15 words or three lines |
+| Tablet archive description | Full description |
+
+These are reference values from the relevant fixes. Responsive container width and the current published Framer layout still determine the actual rendered size.
+
+### Image overlays and keyboard navigation
+
+- Slowed/refined Vercel’s overlay entry and exit to match the subtler Framer treatment.
+- Preserved the settled dark overlay appearance while adjusting the fade.
+- Removed a hover glitch.
+- Reduced duplicate keyboard tab stops so a project card has one primary navigation stop.
+- Restored missing “View All” and navigation-link hover behavior where required.
+
+### Scroll-triggered card entrance — 22 November
+
+Vercel Home/Work cards were missing Framer’s entrance animation. They now fade from opacity 0 to 1 and rise 40px over one second on viewport entry, using cubic-bezier(0.4, 0, 0, 1), without replay. The change respects reduced motion and keyboard focus, and keeps content visible without JavaScript. Read Next, Recent Posts and hover overlays were preserved.
+
+Published commit: [e919d097](https://github.com/manuelbalogun/portfolio-rebuild/commit/e919d097be12fa59cef08357244db836dca4eaca). Local browser checks passed at all three widths; production script/CSS delivery was verified over HTTP. Live visual playback was initially blocked by the Windows browser environment; the fade was subsequently observed live on desktop and phone in the 23 November Linux check. See section 21 for evidence and rollback details.
+
+### Order and related destinations
+
+The project order and Read Next destinations were synchronized after the user rearranged the case studies. Current order and relationships should come from the CMS/source, not from an older hard-coded sequence in a historical note.
+
+### Recent Posts
+
+Later article-related card fixes included:
+
+- Correcting image heights: recorded targets are 300px desktop, 240px tablet, and 200px phone.
+- Applying 8px corners.
+- Matching title widths and alternating desktop/tablet alignment.
+- Stacking category/date metadata with an 8px gap.
+- Matching category/date contrast.
+- Restoring full-width, left-aligned phone titles.
+
+## 8. Footer social ticker
+
+**Evidence: conversation history and repository history.**
+
+The footer social component was refined across breakpoints:
+
+- Added/addressed a tablet variant rather than relying on the primary layout everywhere.
+- Switched the relevant tablet instances across pages to the tablet version.
+- Reduced oversized type using smaller styles in the existing design system.
+- Kept the intentional bottom crop/cut-off effect.
+- Normalized the crop proportion across responsive text sizes.
+- Reduced the D separator with the text, then increased the separator from 24px to 32px.
+- Tested 14%, 15%, and 16% crop/offset values.
+- On 25 November (`daaaca18`, `e08f9336`, `f27a8a6f`), added `X` (`https://x.com/ayodejibalogun`) to the social ticker, aligned Writing and Contact scrolling footer placement with Framer, and waited for `Big Shoulders` font readiness before revealing the scrolling social ticker.
+
+**Final approved crop/offset: 16%.** The earlier 14% and 15% values are superseded. The current visual effect must be checked against visible letterforms; different anchor boxes alone do not establish a disparity.
+
+Footer motion, page-specific heights, and links were also part of the rebuild and subsequent parity work.
+
+## 9. About page and testimonials
+
+### About layout
+
+**Evidence: repository history and conversation history.**
+
+- Rebuilt portrait/biography structure, sections, skills/capability grid, and supporting content.
+- Matched typography, spacing, responsive alignment, and selected text contrast.
+- Corrected unwanted visible elements that were hidden in Framer.
+- Matched testimonial arrow icons and section-heading spacing.
+- Used the existing naijafitfam.com inline link as the reference for later in-body link styling.
+
+### Testimonial carousel
+
+The user explicitly distinguished the desktop/tablet carousel from the phone version, which uses simple cards.
+
+Completed refinements:
+
+1. Spread previous/next controls across the component width.
+2. Added a subtle desktop filled-circle hover fade/lightening, approximately 15–20%; the recorded Vercel treatment is around 18%.
+3. Changed desktop navigation to advance by a complete card so the next card replaces the first visible card.
+4. Clamped the final position so the last card rests against the right edge.
+5. Rounded the visible card-strip container to match the cards, excluding the arrow row.
+6. Kept the phone simple-card layout.
+
+### Tobi Adesina testimonial
+
+Added Tobi Adesina, company FannDrop, with the supplied portrait and testimonial. At the user’s request, removed the first recommendation sentence. The retained text begins:
+
+> Collaborating with Ayo as a founder has been an enriching experience.
+
+Do not restore the removed opening from the original supplied quote.
+
+## 10. Case-study editorial work and CMS rollback
+
+**Evidence: conversation history, repository history, and saved rollback artifact.**
+
+The portfolio was reviewed for senior product design roles. The user rearranged the case studies based on the review, then requested improvements limited mainly to openings and closings rather than a wholesale rewrite.
+
+The approved work:
+
+- Refined the openings and outcomes/closing sections of all five case studies.
+- Preserved coherence with the existing body content.
+- Allowed limited surrounding edits where necessary for coherence.
+- Updated Framer CMS content and synchronized the rebuild.
+- Retained a pre-edit rollback snapshot.
+
+The saved rollback file is:
+
+[Case-Study-CMS-Rollback-2026-11-16.json](https://chatgpt.com/library?file_id=libfile_b266d6722e688191802e8102b7bdd1b6&account_id=personal)
+
+Its recorded capture time is 16 November 2026 at 15:15:18 UTC (16:15:18 Lagos). It identifies the Framer project, per-case-study item IDs, and the fields Content 1, Content 4, and Content 5. It is a targeted content snapshot, not a full-site backup.
+
+**Rollback rule:** Restore only the intended fields, after comparing them with current CMS values and preserving later manual edits. Do not blindly replace the whole collection or all current copy.
+
+## 11. History, Writing, Contact, and 404 refinements
+
+### History
+
+- Rebuilt the chronology/tools layout from Framer.
+- Matched job spacing, tool headings, and secondary/date contrast.
+- Distinguished settled layout from entrance-animation positions during comparison.
+- On 22 November, removed literal duplicate spaces between words from the FannDrop and MINWO descriptions in Framer. These were source-text spaces, not double line-height or paragraph gaps. Vercel appeared correct because normal HTML whitespace collapses duplicate spaces. Updated only the two primary instance Description values; verified all 12 job instances across desktop/tablet/phone inherited the correction. Preserved wording, punctuation, type styles, and layout. Published Framer production version **9217ee474** and checked the live affected descriptions.
+
+### Writing and articles
+
+- Restored readable pull quotes and rich-text structure.
+- Matched article title/date/category spacing and typography.
+- Corrected light-theme quote color.
+- Refined responsive headings, body labels, and related article cards.
+- Preserved existing article routes and links.
+
+### Contact
+
+- Rebuilt the form and social links.
+- Matched the introduction’s body-typography preset.
+- Matched field surfaces to the shared theme tokens.
+- Initially kept an honest “Open email draft 🚀” action while direct delivery was unconfigured (restoring the rocket emoji on 22 November).
+- On 25 November (`32269184`, `fda4c756`, `daaaca18`, `e2ddd2a6`, `8c7a1591`, `d7ec7161`, `f8fcd4a6`), configured direct email delivery via Web3Forms (`https://api.web3forms.com/submit`) with button text **Send message 🚀** (retaining the `mailto:` draft fallback if no key is configured), appended `X` (`https://x.com/ayodejibalogun`) to the contact links, matched input/textarea/button heights and tablet `730px` width, matched `-0.03em` button letter-spacing, added a subtle button hover transition, and reduced the form status message gap to `12px`.
+
+### 404
+
+- Rebuilt the original layout and viewport spacing.
+- Matched foreground/inline-link contrast.
+- Checked that an unknown route returns HTTP 404.
+
+## 12. Removal of large non-home intros
+
+**Evidence: conversation history and repository history.**
+
+The user explored how the five live non-home pages would look without their oversized introductory headings. A comparison preview supported original/without-title views, viewport changes, and themes.
+
+The user approved removing the large intros. This was implemented for the non-home pages; the Home hero remained part of the design. Do not restore the oversized intros during a generic parity cleanup.
+
+## 13. Image-quality investigation and fix — 22 November
+
+**Evidence: verified this session.**
+
+The user noticed Vercel images appeared grainier or lower quality than Framer.
+
+### Findings
+
+- The sampled Vercel PNGs had not lost their original resolution.
+- A sampled 3000 × 1872 source image and its Vercel copy had identical bytes.
+- The important implementation difference was delivery: Framer exposed responsive CDN variants; the rebuild served full palette-based PNGs and let the browser scale them.
+- Framer’s variants used resized, negotiated formats such as AVIF/WebP. The difference in resizing/encoding could change the appearance of fine detail and gradients.
+
+### Change
+
+Added a shared responsive image helper and applied it to cards, project/article detail imagery, and portraits.
+
+**Superseded delivery origin, 24 November:** The same responsive image variants are now copied into the repository and served locally. Preserve this independence; do not restore Framer CDN URLs during a parity audit. The quality and responsive-delivery intent remain unchanged.
+
+- Uses original Framer image assets.
+- Supplies width candidates such as 512, 1024, 2048, and the original width where applicable.
+- Supplies appropriate display-size hints.
+- Lets the browser select for viewport and pixel density.
+- Preserves image crops, layout, alt text, loading behavior, and media dimensions.
+- Leaves the existing asset helper available for videos, masks, and metadata.
+
+### Verification
+
+- Astro built all 16 routes.
+- Checked 64 responsive image placements.
+- Verified all five Work card source sets exactly matched Framer’s.
+- Verified matching live generated image attributes across 12 affected routes.
+- Confirmed sample resized responses at 512, 1024, and 2048 pixels.
+- A live browser comparison was blocked in that workspace, so file/HTML checks were not described as a complete visual proof.
+- The user subsequently confirmed: “looks so much better now.”
+
+Commit: f5f1b6e1f08bf1ea22b479076601b7cf7f9adf93.
+
+## 14. Text-link and work-title hover history — 22 November
+
+**Evidence: verified this session.**
+
+### In-body case-study links
+
+The user requested the same default/hover color treatment as the About page’s naijafitfam.com link.
+
+Vercel case-study rich-text links were assigned the existing main-link preset:
+
+- Muted default color.
+- Full foreground color on hover/focus.
+- No default underline; underline on hover/focus.
+- A 0.4-second color transition.
+
+The implementation propagates an optional link preset through the rich-text renderer while preserving link destinations and formatting.
+
+### Read Next text links
+
+The initial Vercel change also applied this main-link preset to Read Next titles and “View All.” The user pointed out the Framer side had not been updated.
+
+The Framer correction:
+
+- Applied the main-link style to the case-study “View All” link across desktop/tablet/phone.
+- Added underlined title hover states to Project Navigation Card.
+- Preserved the card-level link wrapper to avoid nested links.
+- Reused a specialized underlined title text preset while retaining responsive typography.
+- Added hover variants for the tablet and mobile component versions.
+
+Recorded Framer publication: b7afa6e2b.
+
+### All work-card titles
+
+The user then asked for all work titles to have the same hover underline.
+
+- Extended Framer Content/Project Item hover states for Home and Work.
+- Added the equivalent Vercel card-title underline on card hover and keyboard focus.
+- Preserved existing Home/Work title colors.
+- Built and tested the Vercel behavior in both themes at desktop/tablet/phone widths: 12 combinations.
+- Published both sites.
+
+Recorded Framer publication: b1a6959c9.  
+Vercel commit: 1004bf9de026ddba8dd983f48abe886736d99f30.
+
+### Final Vercel Read Next color correction
+
+The user then explicitly corrected the muted Read Next title: it should behave like other work titles.
+
+Vercel Read Next titles were switched back to the same full-color preset as Home/Work, retaining the hover underline.
+
+- Verified default and hovered foreground colors and keyboard-focus underlines in 18 offline browser fixture combinations covering Home, Work, and a shared Read Next example.
+- Verified the generated title preset on all five live case-study routes.
+- Published successfully.
+
+Commit: 03788d22ab5738b6d001d7adb455e520f30248d1.
+
+**Final requested Vercel distinction:** In-body text links may be muted normally. Work/project card titles, including Read Next, must remain full-color normally and underline on hover.
+
+### Cross-site default-color discrepancy — resolved
+
+A Framer source read during preparation of this document confirmed that Read Next titles were still muted by default on desktop/tablet/phone. Their hover color was full foreground and the hover title preset was underlined.
+
+The first full-color correction was made to Vercel only, because that request explicitly targeted Vercel. The user subsequently authorized the matching Framer correction.
+
+**Resolved on 22 November 2026:** Updated the desktop, tablet, and phone default Project Navigation Card titles to the full foreground token. Retained the existing underlined hover title presets and full foreground hover color. Checked all six default/hover title definitions, reviewed the default component screenshot, and verified the live generated default-title color values and retained underline preset. Published Framer production version **95d6f094b**.
+
+**Current rule on both sites:** Work titles, including Read Next, are full-color by default and underline on hover. Do not restore the superseded muted default during an automated audit.
+
+Also, the recent Vercel in-body case-study link change is verified in Vercel source and live output. This record does not claim a corresponding Framer CMS/body-link edit occurred unless separately established.
+
+## 15. Responsive and visual audit method
+
+The user’s approved audit scope is broader than a screenshot check.
+
+Required coverage includes:
+
+- Every public route and a real 404.
+- Desktop, tablet, and phone widths.
+- Light and dark themes.
+- Both sides of a responsive boundary when a discrepancy suggests a breakpoint issue.
+- Settled fonts/assets before layout comparisons.
+- Coordinates, dimensions, gaps, crop positions, visible elements, computed typography, and meaningful component differences.
+- Equivalent hover, focus, click, scroll, and carousel states.
+- Cold-load hero/font behavior.
+- Motion samples during entry and exit, not only final states.
+- Reduced-motion behavior.
+- Repetition of small differences to distinguish rendering noise.
+- Build, targeted regression checks, publication, and live confirmation.
+
+### Practical limitations encountered
+
+- Some runs lacked a usable checkout, authentication, editing environment, or browser capability.
+- The desktop and mobile chat clients sometimes appeared out of sync; the user deferred investigating that issue.
+- Cloud/native browser viewport control was not always available; one audit used browser zoom to compare shared CSS widths rather than true device emulation.
+- Live browser navigation later returned ERR_NETWORK_ACCESS_DENIED in the Windows workspace. HTTP/asset checks remained usable.
+- Offline browser fixtures were used to verify CSS color/hover/focus behavior when live navigation was blocked. These are useful targeted tests, not full live visual comparisons.
+- Some motion and reduced-motion coverage remains incomplete.
+- An early parity checklist contains unchecked items and stale notes. Treat it as historical evidence, not a current all-pass report.
+
+No whole-site numerical parity score or complete animation audit is established by this record.
+
+## 16. Associated 3D portrait project
+
+This is separate from the Framer/Vercel website implementation. It is included because it developed alongside the portfolio work and may later supply a website asset.
+
+### Goal and references
+
+- Create a realistic portrait bust as GLB, retaining headphones.
+- Main portrait governs front likeness, expression, haircut, beard, clothing, and overall appearance.
+- Side photos guide skull/profile depth, jaw/chin/neck structure.
+- Headphone photos guide cup/headband fit.
+- Clothing in supporting side photos must not override the T-shirt in the main portrait.
+- fayemi.design was investigated as an interaction/visual reference; a finished live 3D portfolio integration is not established.
+
+### Iteration history
+
+The work progressed through first-pass Fal generation and local mesh refinements, including:
+
+- Improving the initially flattened back of the head.
+- Correcting nose/lip projection and avoiding flattened, sharp, pouty, or downward-bent lips.
+- Refining chin width, jaw angle, beard volume, and the jaw-to-neck transition.
+- Filling hollow beard/chin regions, including a user-annotated 30–40% fill request.
+- Refining the hair silhouette and left/right balance.
+- Correcting the headphone band to one even semicircle and filling missing upper portions.
+- Rejecting an unsuccessful face-widening attempt rather than treating it as the desired final result.
+
+### Agent workflow and cost constraints
+
+The user authorized three read-only reviewers:
+
+1. Front likeness.
+2. Profile likeness.
+3. Three-quarter likeness and headphones.
+
+The lead owns edits, compares fixed-angle renders, measures before and after, and rolls back visually unnatural changes even if an aggregate score rises.
+
+The original target was 95%; the user later raised the target to 98%. Paid Fal runs require explicit approval. The user mentioned approximately \$0.40 for some earlier generated passes, but this record does not establish a complete Fal billing total.
+
+### Saved evidence and present limits
+
+The historical scorecard reports a rise from 50/100 to 91/100 with \$0 Fal spend for that local refinement pass. It explains landmark weights, normalization to pupil spacing, tolerances, and unmeasured areas.
+
+This is an approximate project-specific landmark score, not an independently validated “91% identical” claim. Later GLB edits occurred after the scorecard, so 91/100 must not be represented as the measured score of every later model. Neither 95% nor 98% has been established as achieved.
+
+Recorded artifacts:
+
+- [Likeness scorecard](https://chatgpt.com/library?file_id=libfile_2deffe0058948191a22aba5147dac0fd&account_id=personal)
+- [Refined GLB](https://chatgpt.com/library?file_id=libfile_302102f003d0819198fefb94e1bb8c02&account_id=personal)
+- [Refined offline viewer](https://chatgpt.com/library?file_id=libfile_1cc7dba033f48191b0cdb5da98e55c49&account_id=personal)
+- [Before/after comparison](https://chatgpt.com/library?file_id=libfile_46d0867fc6c48191844a1f659160ee6f&account_id=personal)
+- [Chrome portrait preview](https://chatgpt.com/library?file_id=libfile_3cdf6894b3188191ad705f0932515973&account_id=personal)
+
+The historical scorecard records an offline viewer with embedded GLB bytes and working rotation/view controls. Later model/viewer pairs must be checked again for exact-version consistency. Editing-workspace availability later blocked further refinement; an outstanding target is not proof of an ongoing autonomous sculpting process.
+
+## 17. Implementation reference
+
+### Vercel source map
+
+| File | Main responsibility |
+| --- | --- |
+| src/components/Layout.astro | Shared layout, navigation, theme behavior, global styles, hero font setup and shared tokens |
+| src/components/Cards.astro | Project/archive cards, Home/Work viewport reveals, Read Next and Recent Posts rendering, title hover behavior |
+| src/components/AboutPage.astro | About content and testimonial presentation/controls |
+| src/components/ContactPage.astro | Contact presentation, direct Web3Forms email delivery (`Send message 🚀`), and `mailto:` fallback |
+| src/components/HistoryPage.astro | History/chronology layout |
+| src/components/ProgramGrid.astro | Capability cards |
+| src/components/SocialTicker.astro | Footer social ticker (including `Big Shoulders` font-readiness gating and `X` link) |
+| src/pages/[...route].astro | Main routing and page/detail templates |
+| src/lib/content.ts | CMS loading, asset resolution, responsive image attributes, rich-text rendering |
+| src/framer.generated.css | Exported theme tokens and text/link presets |
+| src/data/cms/ | Case-study and article data |
+| scripts/generate-framer-styles.mjs | Regenerates styles from the captured design-system snapshot |
+| framer-source/ | Captured Framer definitions; historical snapshots may lag current editor state |
+| public/media/ and public/fonts/ | Local media/font assets |
+
+Do not assume the oldest local checkout is current. An older working copy was at commit 2dba22dc with uncommitted files, while later work used an isolated source copy based on the then-current GitHub production head. Use the repository’s current main branch as the implementation source and preserve unrelated local edits.
+
+### Relevant Framer identifiers
+
+| Asset or scope | ID |
+| --- | --- |
+| Home page | augiA20Il |
+| About page | vqF2xYCzY |
+| Contact page | TMTEjEGbP |
+| Work index | fnP380xxf |
+| Work CMS detail page/template | rLsyVppAa |
+| Home/Work project card | ooBB9h_pf |
+| Read Next Project Navigation Card | Qk2zcj4xH |
+| About/main inline link preset | Gs1F4qtm8 |
+| Work title/navigation link preset in rebuild | n8cnDcXiJ |
+| Menu/View All link preset | LrU_WZXZ4 |
+| Standard responsive title preset | ynp2uU0R9 |
+| Underlined hover-title preset | kv1Fgqf6W |
+
+IDs identify assets, not immutable versions. Re-read current definitions before editing them.
+
+## 18. Recovery and rollback
+
+### Vercel
+
+1. Identify the exact regression and the commit that introduced it.
+2. Inspect the current main branch and preserve newer unrelated changes.
+3. Prefer a targeted revert or follow-up commit.
+4. Build the 16 routes and verify the affected behavior.
+5. Publish and check production.
+6. Record the new commit; do not force-reset production history casually.
+
+A historical commit link is a recovery reference, not permission to erase everything after it.
+
+### Framer
+
+- Retain relevant publication/version IDs.
+- Inspect current editor values before restoring anything.
+- Use available Framer version/history mechanisms or a targeted source-level correction.
+- Reverting a publication and reverting editor/CMS state are not assumed to be the same operation.
+- Current saved API rollback data from a session is not a durable substitute for a retained export or publication history.
+
+### Case-study CMS
+
+Use the dedicated 16 November rollback JSON for its captured content fields. Verify item IDs, fields, and later edits before applying.
+
+### 3D artifacts
+
+Retain the GLB, matching viewer, comparison, scorecard, and hashes together. A viewer containing embedded model bytes must be regenerated or updated whenever the underlying model changes.
+
+## 19. Outstanding work and cautions
+
+| Item | Status / next action |
+| --- | --- |
+| Framer Read Next default title color | Resolved: full-color defaults and retained hover underlines; production version 95d6f094b |
+| Contact direct delivery | Resolved on 25 November 2026: configured Web3Forms direct submission (`32269184`, `fda4c756`) with `mailto:` fallback |
+| Domain cutover | Resolved on 25 November 2026: `ayodejibalogun.com` is connected to Vercel Production (`www` 308 → apex) and disconnected from Framer; Framer reference remains at `https://wondrous-perspective-211470.framer.app` |
+| Full timed-motion matrix | Incomplete; compare intermediate entry/exit frames and input timing |
+| Reduced-motion coverage | Whole-site coverage incomplete; targeted Home/Work reveal checks passed locally at 1440, 1024 and 390px, including preference changes |
+| Full keyboard/touch state matrix | Some targeted checks passed; complete coverage is not established |
+| Unattended scheduled execution | User authorized it; this document does not independently verify the scheduler/runtime end to end |
+| 3D 98% target | Not verified as reached; resume only with an available editing environment and measurable evidence |
+| 3D live-site integration | Not established as completed |
+| CMS and repository drift | Re-read live/editor/source state; preserve user edits |
+
+## 20. Updating this document
+
+After a material change, append:
+
+~~~markdown
+### YYYY-MM-DD — Short change title
+
+- Platform: Framer / Vercel / both / 3D
+- Request:
+- Previous behavior:
+- Implemented behavior:
+- Affected routes/components:
+- Verification performed:
+- Coverage not tested:
+- Publication/version/commit:
+- Rollback reference:
+- Supersedes:
+- Remaining work:
+~~~
+
+Maintain the current decisions above as well as the chronology. Mark reverted experiments and superseded values explicitly. Keep confirmed publication separate from local-only work, and never turn an old report into a claim about a newer asset.
+
+---
+
+## 21. Updates after the initial record
+
+### 2026-11-22 — Case-study bullet indentation and responsive audit
+
+- **Platform:** Vercel.
+- **Previous behavior:** Project bullet lists used a fixed browser-default 40px indentation, wider than Framer.
+- **Implemented behavior:** Matched Framer’s 2ch text inset and copy-edge bullet markers, scoped to unordered lists in the five project detail routes.
+- **Affected routes:** /work/better, /work/fanndrop-wallet, /work/blish-pay, /work/fanndrop-create and /work/upace.
+- **Verification performed:** All 16 routes built. Live Better list insets matched Framer at desktop 24.6238px, tablet 21.888px and phone 19.152px; selected screenshots were inspected, including dark theme. Rendered DOM typography/geometry was collected on both sites for 16 routes at CSS widths 1363, 1090 and 454 in both themes. An early phone sample with loading fonts was repeated. Desktop testimonial next-card and final right-edge alignment were checked.
+- **Coverage not tested:** Narrower CSS viewports used browser zoom, not real touch devices. Not every route/state received a full settled screenshot review. Complete cold-load, hover/focus, breakpoint-boundary and motion matrices remain incomplete. Surrounding list margins still differed at this point; the 23 November follow-up below resolves those gaps. This earlier change fixes indentation only.
+- **Publication/commits:** [24fa9cef](https://github.com/manuelbalogun/portfolio-rebuild/commit/24fa9cef8f363f742dee534640f925ab574ebb13), deployed successfully; audit evidence recorded by [94fcf2ab](https://github.com/manuelbalogun/portfolio-rebuild/commit/94fcf2abe7b7b3c1c0fd34662cf9af3afad17bc2).
+- **Rollback:** Revert only the project-list CSS introduced by 24fa9cef, preserving later unrelated edits.
+- **Framer:** Preserved; no editor change was made.
+
+### 2026-11-22 — Restore work-card fade-and-rise entrance
+
+- **Platform:** Vercel.
+- **Request:** Investigate the small work-card fade present on Framer but missing from Vercel.
+- **Previous behavior:** Home/Work cards appeared immediately.
+- **Implemented behavior:** Individual cards reveal once on viewport entry: opacity 0 → 1 and translateY 40px → 0 over 1000ms, cubic-bezier(0.4, 0, 0, 1), no added delay or scroll-back replay. Uses IntersectionObserver and the browser animation API without adding a library.
+- **Affected routes/component:** / and /work; src/components/Cards.astro. Five reveal markers are delivered on each page. Read Next, article cards, title underlines, image dimensions/crops and hover overlays remain unchanged.
+- **Accessibility/fallback:** Reduced motion skips the reveal; preference changes clear pending/active reveals; keyboard focus reveals immediately. Cards remain visible without JavaScript or IntersectionObserver.
+- **Reference evidence:** Read current Framer Project Item instance settings across desktop, tablet and phone. Published Framer Work HTML also contains the opacity-zero/40px-translation entrance state. Framer was not edited.
+- **Verification performed:** All 16 pages built. Actual compiled JS/CSS passed six local Chromium scenarios: 1440, 1024 and 390px × normal/reduced motion. Checked intermediate opacity, 1000ms duration/easing, settled opacity 1/transform none and no replay after scrolling away/back. Additional checks covered keyboard focus, progressive visibility and reduced-motion preference changes.
+- **Production verification:** Vercel reported successful deployment. HTTP checks confirmed the exact tested compiled reveal script on Home, Work and Better, five reveal markers on Home/Work, no markers on Better’s Read Next and the deployed pending-state CSS.
+- **Coverage not tested:** Live visual playback/side-by-side animation comparison was blocked by ERR_NETWORK_ACCESS_DENIED in the Windows browser environment. Offline built-page tests and HTTP checks do not establish complete live visual parity.
+- **Publication/commit:** [e919d097](https://github.com/manuelbalogun/portfolio-rebuild/commit/e919d097be12fa59cef08357244db836dca4eaca); Vercel deployment 6LznZboR5t1LH31SjWaEDhcm5rUC.
+- **Rollback:** Parent source 94fcf2abe7b7b3c1c0fd34662cf9af3afad17bc2. Prefer reverting only the reveal additions from e919d097 after reviewing newer edits.
+- **Remaining work:** Recheck live playback against Framer when browser access returns. Full-site motion coverage remains open.
+
+---
+
+### 2026-11-23 — Match case-study list gaps and verify live card fade
+
+- **Platform:** Vercel; published Framer preserved.
+- **Finding:** Role lists started 24px after preceding text on desktop/tablet and 35px on phone instead of Framer’s 12px. Upace’s four separate role bullet groups had browser-default spacing. BlishPay’s research bullet groups also used inconsistent default margins, while decision lists began at 24/35px instead of 22px.
+- **Implemented behavior:** The shared detail template now supplies section-specific list gaps: 12px for role lists, 16px for research groups and 22px for decision lists. Removed competing bottom margins only on paragraphs/headings directly before lists. Preserved 24px desktop/tablet and 35px phone separation for a paragraph after a list, and the existing 40px gap before a following heading. Article lists and the earlier 2ch project indentation are unchanged.
+- **Affected routes:** /work/better, /work/fanndrop-wallet, /work/blish-pay, /work/fanndrop-create and /work/upace.
+- **Verification performed:** Built all 16 routes from current main plus the narrow template change. Revisited all five live case studies at CSS widths 1363, 1090 and 454. Compared both preceding/following relative gaps for all 18 lists at each width: **54 list checks, zero failures**, within 0.1 CSS px. Selected desktop and phone screenshots were inspected. Live targeted checks used desktop dark, tablet light and phone dark states; the spacing CSS is shared across themes.
+- **Card entrance follow-up:** The recent Home/Work entrance code remains deployed. On live Work, a below-viewport card initially had opacity 0, showed partial opacity and positive Y translation during entry, then settled at opacity 1/transform none. This was directly observed in desktop and phone browser states, closing the earlier inability to check live playback. It does not establish a complete motion matrix.
+- **Broader coverage:** Rediscovered the same 16 public routes and sampled rendered typography/geometry in desktop/tablet/phone × light/dark combinations (96 paired route states), waiting for font readiness. The only raw typography candidates in this comparison were non-equivalent text wrappers/duplicate labels, not confirmed typography regressions. Forty-eight paired states still reported pending image assets; those are not certified as settled full-page visual passes.
+- **Coverage not tested:** Full cold-cache hero timing, all hover/focus entry/exit samples, real touch-device behavior, all breakpoint boundaries and the complete reduced-motion matrix remain open. Browser zoom supplied narrower CSS viewports and consequently a short phone-height viewport; the phone menu was opened/closed but its full-height layout was not certified from that view. No menu change was made on that evidence.
+- **Publication/commit:** [b93b0a4b](https://github.com/manuelbalogun/portfolio-rebuild/commit/b93b0a4b1783f7edb2da575960722c2a7858a3af), Vercel deployment 68WxFB6ZKgiQZpudogZPjoBPBoTE, reported successful and checked on the live domain.
+- **Rollback reference:** Parent e919d097be12fa59cef08357244db836dca4eaca. Revert only the list-spacing changes in src/pages/[...route].astro, preserving the card entrance and later unrelated edits.
+- **Supersedes:** The “surrounding list margins still differ” note in the 22 November audit. Full-site parity remains an ongoing task.
+
+---
+
+### 23 November 2026 — Midday desktop interaction spot checks
+
+**Scope and source:** Compared the live Work, Better/Read Next, and About states in the same Chrome browser at a measured CSS viewport of 1363 × 936. GitHub main remained `b93b0a4b1783f7edb2da575960722c2a7858a3af`. This was targeted follow-up coverage, not another complete all-route audit.
+
+- **Work card:** The Better image bounds matched at 928 × 579.0625px. Both overlays used rgba(0, 0, 0, 0.4), with a settled opacity of 1. Read-only samples observed intermediate opacity on hover entry and exit on each site. Those samples establish that the transitions run; they are not synchronized frame-by-frame timing certification.
+- **Better / Read Next:** The actual FannDrop Wallet image region matched at 928 × 580px with an 8px corner radius. The Framer link wrapper includes caption height, so comparing its full bounds with Vercel's image anchor would give a false height discrepancy. Both overlays had the same fill and intermediate entry opacity.
+- **About / Vercel testimonial carousel:** Advancing to the end placed the final Tobi card's right edge at 1138px, exactly matching the container's right edge. Next was disabled at the end. Clicking Previous restored Next to enabled. This reconfirms the Vercel end clamp and reverse control, not a fresh complete Framer-versus-Vercel carousel motion comparison.
+- **Phone coverage limitation:** Browser zoom still produces a 454 × 312 CSS viewport. Normal window resize shortcuts did not yield a reliable full-height phone viewport. Do not use this geometry to certify mobile menu placement or make speculative layout changes.
+
+**Outcome:** No repeatable new disparity was confirmed in these specific checks. No website code was changed and no deployment was necessary. Full responsive breakpoint boundaries, reduced-motion behavior, cold-cache hero timing, and the remaining interactive state matrix stay open; untested states are not passing.
+
+### 24 November 2026 — About capability and History tool card parity
+
+**Confirmed mismatch:** Both routes share `src/components/ProgramGrid.astro`. Framer's icon backgrounds have an 8px radius; Vercel used 14px. On desktop hover, Framer kept the card stationary without a visible shadow. Vercel added a translateY(-8px) lift and a 12px/20px shadow; intermediate and settled hover values were observed directly. The number labels declared DM Mono without loading it, so fallback-font metrics and a forced 1.4 line height also changed card height.
+
+**Changes made:**
+- Matched icon backgrounds to the measured 8px radius.
+- Removed the extra hover lift, shadow, border change, and their transitions from these static information cards.
+- Loaded the exact regular DM Mono Latin font URL observed in the Framer stylesheet, with font-display: swap; matched the reference's normal label line height.
+
+**Publication:** First correction `83d70a653ca13e7442c4a409b1b7ebcd4de68664`, followed by the font correction `a71b1bb618ee889601c1fad01908734cff914d22`. Final Vercel deployment `CsKjy2eeekPBUpFsTuoYfmpiD72s` reported successful. Both edits built all 16 pages successfully. The live production domain delivered the final correction.
+
+**Live verification:** Compared all six cards on each of /about and /history at CSS widths 1363px, 1090px, and 545px, in light and dark themes: 12 paired component states, 72 individual card comparisons. Fonts were awaited before the final measurements. Icon radii, heading foreground colours, and card border colours matched in every sampled state. Heights matched exactly at tablet/phone widths and within 0.03125px at desktop. Number-label heights matched after the actual DM Mono font loaded. A real desktop pointer hover and exit on the deployed History card both retained transform:none and box-shadow:none, matching Framer's static treatment. Representative live screenshots were inspected internally.
+
+**Other coverage this run:** Rediscovered the 15 linked routes from the live homepage and visited those plus /404 on both sites. The initial desktop DOM heading samples showed matching project/article title and section typography. Some initial samples were taken while fonts, lazy images, or entrance animations were pending; those are discovery observations, not settled visual passes. No claim is made that every route received complete visual or interaction verification.
+
+**Coverage still open:** Full-height phone menu behavior, real touch devices, both sides of every breakpoint, reduced-motion matrix, complete cold-cache hero timings, all route/theme screenshots, and the full hover/focus/entry/exit matrix remain incomplete. Narrower widths used Chrome zoom (1090 × 749 and 545 × 374 CSS viewport), suitable for the measured component styles but not certification of phone-height layouts.
+
+**Rollback:** Review later changes, then restore only ProgramGrid.astro to its state at `b93b0a4b1783f7edb2da575960722c2a7858a3af` to undo this run. Framer was preserved. The recurring audit remains active.
+
+### 24 November 2026 — Midday numbered research-list correction
+
+**Confirmed mismatch:** On /work/blish-pay, the User research “Key findings” ordered list retained browser-default 40px padding and native outside markers. Framer places markers at the copy edge and text 2ch inside. The gap above the list was 24px on desktop/tablet and 35px on phone in Vercel, versus 12px in Framer at every measured width. This ordered list had not been covered by the earlier unordered-list fixes.
+
+**Change:** In `src/pages/[...route].astro`, added project-only ordered-list styling: zero list padding, a 12px top margin, 2ch item padding, and absolute `counter(list-item) "."` markers. Removed the competing bottom margin from paragraphs/headings immediately preceding a project ordered list. Existing unordered-list rules and article-list styling remain preserved.
+
+**Publication and build:** Commit [e87145c1](https://github.com/manuelbalogun/portfolio-rebuild/commit/e87145c1811db8a566d3dd71576b4dc876262a7e). All 16 pages built successfully. Vercel deployment `36E84jqcEQ8u5sWo8kFdueQaRXsg` reported successful; the live domain was reloaded and verified.
+
+**Live evidence and regressions:** Compared all 19 lists across the five project pages (18 unordered and the BlishPay ordered list) at CSS widths 1363px, 1090px, and 545px, in both themes: 30 paired route states and 114 individual list comparisons. Fonts were awaited before measurements. Every matched list retained its marker definition, text inset, and preceding gap within 0.1px of Framer. The ordered-list inset measured approximately 24.61px desktop, 21.89px tablet, and 19.15px phone; its preceding gap matched 12px throughout. Actual phone and desktop screenshots were inspected; markers displayed 1. and 2. correctly. Curly/straight apostrophes were normalized only for matching repeated list text in the audit, without editing content.
+
+**Broader discovery:** Visited all 15 linked routes plus /404 on both sites, and compared matched rendered paragraph/heading typography after font readiness. A blockquote-wrapper difference was not treated as a typography error: Framer puts the visible quote typography on nested paragraphs. Wrapper widths for headings/captions also were not treated as visible errors. Initial Home introduction height and offscreen/lazy-content measurements were not certified as settled differences.
+
+**Limits:** This is targeted list verification, not a full-site pass. Full cold-cache hero timing, all hover/focus/entry/exit states, reduced-motion behavior, and responsive boundary coverage remain open. Narrower widths used browser zoom (1090 × 749 and 545 × 374 CSS viewports); full-height phone menu placement and real-device touch behavior remain unverified.
+
+**Rollback:** Restore only the ordered-list additions and preceding-ordered-list selector changes from this commit after reviewing later edits. Parent source is `a71b1bb618ee889601c1fad01908734cff914d22`. Framer was preserved; recurring parity work remains active.
+
+### 24 November 2026 — Independent repository media, fonts and CMS snapshot
+
+**User-authorized goal:** Duplicate the active site's media and CMS content into the repository so the rebuild can operate independently of Framer before a domain migration.
+
+**What already existed:** All nine case-study/article CMS entries were already stored in `src/data/cms/`, with About, History and page content also in JSON. Most original media and all five videos already had repository copies. The remaining dependency was primarily the runtime image helper requesting responsive Framer CDN versions rather than using those local files.
+
+**Implemented in [cb9f1849](https://github.com/manuelbalogun/portfolio-rebuild/commit/cb9f18492356eeb6f6e64e4bcc3404c89a4a171d):**
+- Copied 108 responsive image variants without recompression and added the missing social-preview original.
+- Verified all 62 pre-existing media files against their production Git blob hashes and preserved them unchanged.
+- Changed `asset()` and `imageSources()` to serve local repository files. Missing required local media/variants now fail the build rather than falling back to Framer.
+- Copied DM Sans and DM Mono font files, retained the existing local Big Shoulders file, and included OFL licences. Active font delivery no longer uses Google font servers.
+- Localized project social-preview images; their absolute URLs use the stable Vercel hostname so they remain valid before and after the custom-domain cutover. Canonical page URLs retain ayodejibalogun.com.
+- Added `src/data/media-manifest.json` with 168 media entries (60 original references and 108 variants), local paths, provenance URLs, dimensions where available, sizes and SHA-256 hashes. Provenance URLs are documentation, not runtime requests.
+- Added `MEDIA-INDEPENDENCE.md` with content locations, maintenance notes and rollback instructions.
+- Added `scripts/check-local-assets.mjs` to the build command, checking built HTML/CSS for missing local media/fonts and external core-resource delivery dependencies.
+
+**Verification before publication:** All 16 pages built successfully. The final release artifact passed 420 local resource-reference checks. Local browser checks exercised all 16 built pages at 1440px, 1024px and 390px widths in light/dark modes (96 states), with external requests blocked. Every image loaded; no Framer or Google font requests were attempted. These are asset-independence checks, not a claim of complete visual or interaction parity with Framer.
+
+**Publication and live verification:** Main advanced from `e87145c1811db8a566d3dd71576b4dc876262a7e` to `cb9f18492356eeb6f6e64e4bcc3404c89a4a171d`. Vercel deployment `EjopKbTX1wvYapNXJzQeT8LYDW72` reported successful. All 16 live pages responded as expected (including the custom 404), and all 174 checked live images/font/support files matched their local SHA-256 checksums. No live page or resource verification failed. The five unchanged videos were preserved and Git-hash verified locally; they were excluded from the full-file live download check.
+
+**Scope and remaining external services:** Framer was preserved. This work did not change domain DNS or cancel a subscription. Spotify/Notion embeds, resume/email/social links remain intentional external services. Historical Framer exports and media provenance can still contain Framer URLs; active media and font delivery does not depend on them. Editing Framer's CMS does not automatically update the checked-in content snapshot.
+
+**Rollback:** The previous production source is `e87145c1811db8a566d3dd71576b4dc876262a7e`. The migration commit preserves all copied assets in version history. Revert the migration or restore only delivery-related source files after reviewing later edits. Existing local uncommitted edits in the older checkout were preserved by using a separate current-source working directory.
+
+### 24 November 2026 — Restored image color on Vercel
+
+The About portrait and eight FannDrop Wallet graphics now use full-color AVIF with responsive WebP fallbacks. Commit [f9731c36](https://github.com/manuelbalogun/portfolio-rebuild/commit/f9731c36187f36e644f26c90b46326740f92bc47) adds 34 responsive image sizes in both formats. The media manifest records 34 direct Framer responses and their alternate-format transcodes. The images remain independent of Framer at runtime.
+
+All 16 pages built and 480 local asset references passed verification. Vercel deployment `BQtQWrDConLPRgU8SoVDzXhgK376` succeeded. All nine images decoded in Chrome at desktop and phone widths. Twenty-six live AVIF and WebP variants matched local SHA-256 hashes and expected content types.
+
+### 24 November 2026 — Restored Vercel image layout
+
+The image color fix allowed the AVIF source element to occupy an empty grid slot. This displaced the About portrait and biography and added 420px of desktop spacing to FannDrop Wallet. The shared image component now hides the source from layout while retaining AVIF selection and the WebP fallback. Vercel deployment 9gq3NfusNBk5EkxU9QQc35jbRMZ2 succeeded. Production browser checks scanned all 16 routes at desktop width and verified the About, Home, Work, Wallet and Better routes at tablet and phone widths.
+
+### 25 November 2026 — Portfolio-wide image color restored
+
+Published 84 local WebP variants for 29 additional images. The broader fix uses the existing image elements and keeps the responsive AVIF and WebP delivery already in place for the portrait and Wallet. Vercel deployment 3PouoScnek7MMW8TDkWC3YnSZ8fk succeeded. Checked 12 affected routes at desktop and phone widths. Across those routes, 35 upgraded images decoded in the browser. Eight live variants for the three remaining lazy-loaded images matched the expected content type and repository hashes.
+
+### 25 November 2026 — Canonical SEO files published
+
+Vercel now serves sitemap.xml and robots.txt. The sitemap is generated from the same routes as the site and lists 15 public URLs on ayodejibalogun.com. The 404 page is excluded from the sitemap. Verified both endpoints, all 15 live Vercel routes and their canonical tags, and an HTTP 404 for a nonexistent URL. Vercel deployment 23pNgqTrGHW8TztB3FZgSt8mNqdV succeeded. Ayodeji will handle the DNS switch separately.
+
+### 25 November 2026 — Pre-cutover parity audit
+
+Live audit attempted all 16 public and error routes at 1440px, 1024px, and 390px in dark mode. Sampled headings and body text generally matched in computed type metrics. Corrected after a settled render at 390px. Both sites stack the About capability cards and History tool cards in a single column. Early Framer measurements captured a transient layout and overstated the height differences. The settled recheck measured About at 5546px on Framer and 5578px on Vercel, and History at 3026px on Framer and 3020px on Vercel. Corrected after the Homepage exploration video loaded on both sites at 1024px. Both render the video at 343 by 684px and place the caption 16px below it. The earlier 494px figure compared absolute page positions while Framer still used a 150px video placeholder. After the media loaded, the Vercel video and caption both started 40px higher in the page. The early total-height reading was invalid. Both phone menus opened, with link positions about 10px lower on Vercel. Vercel theme persistence and testimonial advance were observed. Full animation timing, hover, real touch, light-theme and reduced-motion parity were not certified. Read-only audit. DNS and production site files were not changed.
+
+## 25 November 2026. Responsive spacing corrections
+
+Vercel production was updated from GitHub main while the public domain remained on Framer. The 10 px vertical offset in phone-menu navigation was corrected and checked at 390 × 740, 390 × 900 and 430 × 900. The footer links retained their matching positions.
+
+About’s portrait-to-bio gap and section spacing were corrected. The tablet content width was set to the Framer reference, including at 810 px where the previous 90% limit added a line to the bio. The measured section positions matched at 430, 810, 1024 and 1440 px after fonts and the capability grid loaded. At 390 px the listening section remained up to 6 px higher on Vercel. Both production sites display a single column of capability cards at 390 px after the Framer grid initializes. Tablet History’s second job now starts at the same measured position at 1024 px.
+
+The shared case-study layout now applies the 20 px hero margins on tablet and removes them on phone. The FannDrop Create caption “Homepage exploration” is 16 px below its video once the media loads, so no caption spacing change was made. This pass covered the reported layout differences. A complete interaction and animation parity check remains open.
+
+## 25 November 2026. Hero reload and interaction review
+
+Compared the live hero at 390, 1024 and 1440 px. Both sites retained matching sampled letter widths for the initial A. Vercel reached its hero font-ready state across the three widths. Sampled desktop frames showed the stagger and bounce with Big Shoulders and no visible fallback swap. Browser cache was not disabled and frame capture was sampled. This does not certify slow or uncached playback.
+
+Reviewed the deployed source for work-card reveal, reduced-motion handling and carousel controls. The browser stopped responding during the live carousel pass. Full carousel, hover, reduced-motion and physical phone checks remain open. This review made no production changes.
+
+## 25 November 2026 — Scheduled audit: portrait walkthrough backgrounds restored
+
+**Confirmed disparity:** The portrait video wrappers on `/work/better` and `/work/fanndrop-create` were constrained to the phone width and had transparent backgrounds. The published Framer reference uses a full-column dark panel behind each centered phone video. This audit confirms the current mismatch; it does not establish when the historical regression was introduced.
+
+**Fix:** Changed only the portrait-video CSS in `src/pages/[...route].astro`. The wrapper now spans the content column with background `#131718`, an 8px radius, and centered children. The existing video widths are retained: Better 360px on desktop/tablet and 260px on phone; FannDrop Create 343px and 240px. Vertical padding remains 80px on desktop/tablet and 60px on phone. The caption remains 16px below the video. Desktop walkthrough videos, media bytes, CMS content, playback scripts, and Framer were unchanged.
+
+**Release:** Commit [7000e649](https://github.com/manuelbalogun/portfolio-rebuild/commit/7000e649e4dd6810ae8b621f94515f275aab17ba), parent `159df69f90c93ecb846d464dd14791a9d78b325c`. A preview-branch deployment succeeded (`6Uux2qKvFb3RnEaiPiLapfMgJ8oK`); its dashboard required sign-in, so preview visual verification was unavailable. Main was then advanced with an expected-head guard. Production deployment `ChLhfeSKrja8uZtaei11FA9VZ4G3` succeeded, and the live production CSS and rendered result were verified. Reverting this commit restores the prior CSS.
+
+**Verification:** Built all 16 pages and passed the 449-reference local asset check. All 16 production routes returned the expected HTTP status (15 successful pages plus the custom 404). In the same Chrome browser, compared the affected panel styles and video widths on both live sites at CSS viewports 1363×936, 1090×749, and 545×374, in light and dark themes (12 paired component states). Panel widths matched: 928px, 730px, and approximately 485.275px. Color, radius, padding and centering matched; centering differences were below 0.001px. Inspected actual screenshots of the restored production panels at desktop, tablet and phone sizes. Both Vercel videos loaded (readyState 4). FannDrop Create retained its 684px desktop/tablet and approximately 478.6px phone video heights; Better retained 746px and approximately 538.775px. These are unchanged local-video proportions, not newly measured Framer loaded-height parity.
+
+**Coverage and limits:** Rediscovered 15 linked public routes and visited those plus the custom 404 on both sites. Initial route heading/font samples were discovery checks; immediate Vercel samples often still reported fonts loading, and the two sites were not consistently in the same theme during that broad navigation pass. Those samples are not settled visual passes. The focused panel comparisons above did use matching themes, with font readiness rechecked. Framer video metadata remained unavailable (readyState 0 / 150px placeholders) in this browser, so full loaded panel-height and playback-timing parity were not certified. Browser zoom supplied narrower CSS widths; real touch and full-height phone behavior remain untested. The local build preview could not be reached from this browser; no local browser pass is claimed. Full cold-cache hero timing, all entry/exit hover/focus states, reduced-motion coverage, all breakpoint boundaries, testimonials, article quote interactions and full-page screenshot coverage remain open. Untested states remain unchecked. The recurring audit remains active.
+
+## 25 November 2026. Testimonial dividers, article lists and parity audit
+
+**Testimonial dividers.** Published matching 1 px dividers at 27% foreground opacity on both sites. The chosen contrast falls between the previous stronger Vercel line and the faint Framer line. Live About pages were checked in light and dark mode. Framer production version `73f2ce076` and Vercel commit [86d881b9](https://github.com/manuelbalogun/portfolio-rebuild/commit/86d881b9f71e78d42b60e4d26f02c4cc576a26ed).
+
+**Stakeholder article.** Restored the Vercel list counters for the 1–4 causes and 1–8 strategies, including the eight a/b pairs. Then indented Take Notes and Design Records under item 8, Document Everything, on both sites. Vercel nests the pair in the article markup and Framer uses an article-scoped styling rule. Verified live alignment with items 1–7 at 390, 1024 and 1440 px. Framer production version `9b5291d23` and Vercel commits [c80d343d](https://github.com/manuelbalogun/portfolio-rebuild/commit/c80d343ddfd6b09bec53480049cb80da78cba71d) and [4512de31](https://github.com/manuelbalogun/portfolio-rebuild/commit/4512de31789e651cc1d36c83989ae72ad8467dc0).
+
+**Shared article list indentation.** Checked all four writing articles. The Stakeholders, Onboarding and Marketing articles contain 31 lists in total. Replaced the fixed 24 px Vercel inset with a font-relative 2ch inset and verified all 31 list text insets on both live sites at 390, 1024 and 1440 px. Measured the same 19.14, 21.88 and 24.61 px inset per level at those widths. The fourth article, As AI makes creation easier, taste becomes everything, has no body lists. Vercel commit [5d17b15b](https://github.com/manuelbalogun/portfolio-rebuild/commit/5d17b15bc7e619c25356701b3366040925090d5c), production deployment [GQyud5cktcBgRLPGc1AbL8GaYLQR](https://vercel.com/ayodeji-baloguns-projects/portfolio-rebuild/GQyud5cktcBgRLPGc1AbL8GaYLQR).
+
+**Recurring parity audit.** Kept the existing 12-hour interval. The revised audit starts with route-by-route comparisons of rendered content, including list markers, ordering, nesting, indentation and case-study media containers. It records which routes, viewports, themes and states were compared or remain untested. The prior run verified the walkthrough panels in detail and checked route availability. Full coverage under the revised instructions has yet to be demonstrated. After any DNS cutover, the audit uses a confirmed Framer-hosted URL or a verified saved Framer reference.
+
+**Deferred editorial direction.** Keep the current design in use. If revisited, explore a more compact opening that retains the Big Shoulders wordmark and portrait, brings selected work into view sooner, and gives project previews clearer roles and outcomes. Start with the homepage and the Better case-study opening on a preview branch. References were [Oyindamola Ajibike](https://ajibikeo.com/), [Oleksandr Plyuto](https://plyuto.design/), [Seun Badejo](https://seun.design/) and [Eric Sin](https://ericsin.com/). This was a design discussion.
+
+### 2026-11-25 — Direct contact form email delivery, X social links, and scrolling footer alignment
+
+- **Platform:** Vercel (`src/components/ContactPage.astro`, `src/components/Layout.astro`, `src/components/SocialTicker.astro`).
+- **Request:** Enable direct email delivery on the Contact form, append `X` to contact links and the footer ticker, and match Contact/Writing footer ticker placement and font readiness to Framer.
+- **Previous behavior:** Contact form opened an email draft (`Open email draft 🚀`); `X` link was absent from contact/footer social lists; scrolling social ticker did not gate reveal on `Big Shoulders` font readiness.
+- **Implemented behavior:** Connected the Contact form to Web3Forms (`https://api.web3forms.com/submit`) with button text `Send message 🚀` (retaining `mailto:` fallback if unconfigured), matched form field/button heights (`40px` inputs, `150px` min-height textarea, `55px` submit button), tablet `730px` container width, `-0.03em` button letter-spacing, a subtle hover state (`85%` foreground mix), and a `12px` status message gap. Appended `X` (`https://x.com/ayodejibalogun`) to Contact page links, mobile menu contact links, and the footer social ticker. Aligned Writing and Contact scrolling footer placement with Framer and waited for `Big Shoulders` font readiness before revealing the scrolling social ticker.
+- **Affected routes/components:** `/contact`, `/writing`, and all routes rendering `Layout.astro` / `SocialTicker.astro`.
+- **Publication/commits:** [32269184](https://github.com/manuelbalogun/portfolio-rebuild/commit/322691845418879c6e6f42bc07cd81f239300577), [fda4c756](https://github.com/manuelbalogun/portfolio-rebuild/commit/fda4c7567105837f668ed48e4f8b5bf371d8f18d), [daaaca18](https://github.com/manuelbalogun/portfolio-rebuild/commit/daaaca18212d211ab9a366d7a6b771a36764931a), [e2ddd2a6](https://github.com/manuelbalogun/portfolio-rebuild/commit/e2ddd2a667e284596e6cccfcd5679ec6a6084190), [8c7a1591](https://github.com/manuelbalogun/portfolio-rebuild/commit/8c7a159121b46bf9b655b0f29bf39b7b3a44c780), [d7ec7161](https://github.com/manuelbalogun/portfolio-rebuild/commit/d7ec7161b569d0597a064e7a1d41d8d773421adb), [f8fcd4a6](https://github.com/manuelbalogun/portfolio-rebuild/commit/f8fcd4a6c36b2b27cc43e10f91a77447331e247d), [e08f9336](https://github.com/manuelbalogun/portfolio-rebuild/commit/e08f93363d3d6e02d7ac11e3cf619f3465e5beb9), and [f27a8a6f](https://github.com/manuelbalogun/portfolio-rebuild/commit/f27a8a6fe40ef04ee2ad8d94164d031b4499ae18).
+- **Rollback reference:** Parent `5d17b15bc7e619c25356701b3366040925090d5c`.
+
+### 2026-11-25 — Custom domain cutover to Vercel and Framer domain disconnect
+
+- **Platform:** Vercel, Namecheap DNS, and Framer.
+- **Request:** Switch `ayodejibalogun.com` to the Vercel Astro build and disconnect it from Framer.
+- **Previous behavior:** `ayodejibalogun.com` pointed to Framer (`31.43.160.6` / `31.43.161.6` and `www` → `sites.framer.app.`), while Vercel served on `portfolio-rebuild-pi.vercel.app`.
+- **Implemented behavior:** Connected `ayodejibalogun.com` as the primary Production domain on Vercel and configured `www.ayodejibalogun.com` as a `308 Permanent Redirect` to `ayodejibalogun.com`. Updated Namecheap DNS to Vercel (`A` `@` → `216.198.79.1`, `CNAME` `www` → `1751bf5d3a2aeff6.vercel-dns-017.com.`). Disconnected `ayodejibalogun.com` from Framer while retaining the published Framer reference at `https://wondrous-perspective-211470.framer.app`.
+- **Affected routes/components:** All 16 public/error routes on `https://ayodejibalogun.com`, `sitemap.xml`, and `robots.txt`.
+- **Verification performed:** Confirmed blue `Valid Configuration` and SSL certificate issuance on Vercel for both `ayodejibalogun.com` (`Production`) and `www.ayodejibalogun.com` (`308` → `ayodejibalogun.com`), and confirmed removal of `ayodejibalogun.com` in Framer Domains settings with `wondrous-perspective-211470.framer.app` remaining at Latest version.
+- **Coverage not tested:** Post-cutover full 16-route live HTTP/browser crawl across viewports.
+- **Publication/version/commit:** Vercel production head `f27a8a6fe40ef04ee2ad8d94164d031b4499ae18`; no source code changes required for the DNS switch itself.
+- **Rollback reference:** Restore Framer DNS records in Namecheap (`A` `@` → `31.43.160.6` and `31.43.161.6`; `CNAME` `www` → `sites.framer.app.`) and reconnect `ayodejibalogun.com` in Framer Domains settings.
+- **Supersedes:** Earlier Section 2 and Section 19 notes stating that `ayodejibalogun.com` pointed to Framer and that domain cutover was open. Future parity audits must use `https://wondrous-perspective-211470.framer.app` as the published Framer reference and `https://ayodejibalogun.com` as the live Vercel rebuild.
+- **Remaining work:** Optionally update social-preview OpenGraph image hostnames from `portfolio-rebuild-pi.vercel.app` to `ayodejibalogun.com` if desired, and use `wondrous-perspective-211470.framer.app` as the Framer reference URL in future parity audits.
+
+## Appendix A. Available Vercel commit history
+
+This appendix is generated from the repository’s returned commit list. Dates below are converted to Africa/Lagos. Commit subjects are retained verbatim. These are implementation records; they do not independently certify full visual or interaction parity.
+
+| Lagos date/time | Commit | Recorded change |
+| --- | --- | --- |
+| 25/11/2026, 19:52 | [f27a8a6f](https://github.com/manuelbalogun/portfolio-rebuild/commit/f27a8a6fe40ef04ee2ad8d94164d031b4499ae18) | Wait for Big Shoulders before revealing scrolling socials |
+| 25/11/2026, 19:45 | [e08f9336](https://github.com/manuelbalogun/portfolio-rebuild/commit/e08f93363d3d6e02d7ac11e3cf619f3465e5beb9) | Align Writing and Contact scrolling footer placement with Framer |
+| 25/11/2026, 19:28 | [f8fcd4a6](https://github.com/manuelbalogun/portfolio-rebuild/commit/f8fcd4a6c36b2b27cc43e10f91a77447331e247d) | Reduce the Contact form status gap to 12px |
+| 25/11/2026, 19:15 | [d7ec7161](https://github.com/manuelbalogun/portfolio-rebuild/commit/d7ec7161b569d0597a064e7a1d41d8d773421adb) | Add a hover state to the Contact submit button |
+| 25/11/2026, 19:10 | [8c7a1591](https://github.com/manuelbalogun/portfolio-rebuild/commit/8c7a159121b46bf9b655b0f29bf39b7b3a44c780) | Match Framer contact button letter spacing |
+| 25/11/2026, 19:02 | [e2ddd2a6](https://github.com/manuelbalogun/portfolio-rebuild/commit/e2ddd2a667e284596e6cccfcd5679ec6a6084190) | Match contact form dimensions and tablet layout |
+| 25/11/2026, 18:50 | [daaaca18](https://github.com/manuelbalogun/portfolio-rebuild/commit/daaaca18212d211ab9a366d7a6b771a36764931a) | Append X to portfolio contact links and footer ticker |
+| 25/11/2026, 18:42 | [fda4c756](https://github.com/manuelbalogun/portfolio-rebuild/commit/fda4c7567105837f668ed48e4f8b5bf371d8f18d) | Connect contact form to portfolio email delivery |
+| 25/11/2026, 18:37 | [32269184](https://github.com/manuelbalogun/portfolio-rebuild/commit/322691845418879c6e6f42bc07cd81f239300577) | Add direct email delivery for the portfolio contact form |
+| 25/11/2026, 18:07 | [5d17b15b](https://github.com/manuelbalogun/portfolio-rebuild/commit/5d17b15bc7e619c25356701b3366040925090d5c) | Match responsive article list indentation to Framer |
+| 25/11/2026, 17:59 | [4512de31](https://github.com/manuelbalogun/portfolio-rebuild/commit/4512de31789e651cc1d36c83989ae72ad8467dc0) | Nest Document Everything subpoints in stakeholder article |
+| 25/11/2026, 17:54 | [c80d343d](https://github.com/manuelbalogun/portfolio-rebuild/commit/c80d343ddfd6b09bec53480049cb80da78cba71d) | Restore stakeholder article list numbering |
+| 25/11/2026, 14:13 | [86d881b9](https://github.com/manuelbalogun/portfolio-rebuild/commit/86d881b9f71e78d42b60e4d26f02c4cc576a26ed) | Balance testimonial divider contrast across themes |
+| 25/11/2026, 12:50 | [7000e649](https://github.com/manuelbalogun/portfolio-rebuild/commit/7000e649e4dd6810ae8b621f94515f275aab17ba) | Restore full-width dark frames around portrait walkthrough videos |
+| 13/11/2026, 20:19 | [2468d84e](https://github.com/manuelbalogun/portfolio-rebuild/commit/2468d84e3875c8ff1b329a6d9d23ac1770fc25be) | Start Astro migration of Framer portfolio |
+| 13/11/2026, 20:57 | [134959a0](https://github.com/manuelbalogun/portfolio-rebuild/commit/134959a049d72783b5fe664acf53d5ffb2bc7b8a) | Match Framer homepage and archive layouts |
+| 13/11/2026, 21:10 | [06e06729](https://github.com/manuelbalogun/portfolio-rebuild/commit/06e06729ec4a100064c17a0c8ae8b42ecdc440f9) | Port Framer design tokens and shared presets |
+| 13/11/2026, 21:25 | [cb4ad1bf](https://github.com/manuelbalogun/portfolio-rebuild/commit/cb4ad1bf73d488abf1962f687a5cd0d4cd52acfa) | Restore Framer footer motion and case-study visibility |
+| 13/11/2026, 21:42 | [eedcb1a9](https://github.com/manuelbalogun/portfolio-rebuild/commit/eedcb1a9db0453d562a8de6e58a2080d6110b70d) | Rebuild About page from Framer layout and components |
+| 13/11/2026, 21:48 | [11b5cda6](https://github.com/manuelbalogun/portfolio-rebuild/commit/11b5cda671e019a6b5de0523527ffbe1aee3d9b4) | Track portfolio parity and restore Framer 404 layout |
+| 13/11/2026, 21:53 | [ec529e59](https://github.com/manuelbalogun/portfolio-rebuild/commit/ec529e59bef48fe4d27240a58ce5aaf807794929) | Rebuild Framer History and Contact pages |
+| 13/11/2026, 22:06 | [1a7c66e6](https://github.com/manuelbalogun/portfolio-rebuild/commit/1a7c66e6e4477eecf0dc26ab765ad2e1929d8a5e) | Align Framer detail pages and remove hidden star |
+| 13/11/2026, 22:08 | [bdd653f2](https://github.com/manuelbalogun/portfolio-rebuild/commit/bdd653f24b48f9a73df7eda4512f1872eccac40e) | Restore Framer rich text and About spacing |
+| 14/11/2026, 02:05 | [0b9db557](https://github.com/manuelbalogun/portfolio-rebuild/commit/0b9db5577328ee3918f95b629e0a84b888dd5a6a) | Follow system theme and align Framer project and writing layouts |
+| 14/11/2026, 02:07 | [c8d51ea2](https://github.com/manuelbalogun/portfolio-rebuild/commit/c8d51ea2263c1e91a4a71e939716f37fe838dadc) | Match BlishPay Read Next to published Framer |
+| 14/11/2026, 02:11 | [4eb3bd00](https://github.com/manuelbalogun/portfolio-rebuild/commit/4eb3bd0051bc88b39e77e17757976910d04d33d7) | Match mobile archive spacing to Framer |
+| 14/11/2026, 02:13 | [f53c3178](https://github.com/manuelbalogun/portfolio-rebuild/commit/f53c3178966a0360f68033c4e9654b69e3939baa) | Apply measured Framer card gaps and caption sizing |
+| 14/11/2026, 02:26 | [cd84cbce](https://github.com/manuelbalogun/portfolio-rebuild/commit/cd84cbceb153b9b3c0902ddae8903d0654e371b9) | Match updated Framer navigation sizing and article typography |
+| 14/11/2026, 02:29 | [cedab39e](https://github.com/manuelbalogun/portfolio-rebuild/commit/cedab39efbc3d30c46f5aea341ad85177a59fb68) | Apply the new switch dimensions and mobile article styles |
+| 14/11/2026, 02:43 | [a70d9b94](https://github.com/manuelbalogun/portfolio-rebuild/commit/a70d9b94ec3016ee3aee5872fec65ecfd06b59f3) | Refine Framer parity for About, 404, footer and project media |
+| 14/11/2026, 02:44 | [7cb0716d](https://github.com/manuelbalogun/portfolio-rebuild/commit/7cb0716d45dba7997a6d1f38540b45d92965facf) | Match Framer mobile menu spacing and contact hit areas |
+| 14/11/2026, 02:47 | [283c536f](https://github.com/manuelbalogun/portfolio-rebuild/commit/283c536f3721494ab434150ac579ada353e099ea) | Match the home scroll cue and mobile link alignment |
+| 14/11/2026, 02:58 | [122dce3c](https://github.com/manuelbalogun/portfolio-rebuild/commit/122dce3c06ae5dc87d48b97b6136b7ad171ec00d) | Match the two-line mobile menu icon to Framer |
+| 14/11/2026, 03:07 | [263c576d](https://github.com/manuelbalogun/portfolio-rebuild/commit/263c576dfd2c30c07026390b6bcfc5b658e53a5b) | Refine mobile menu proportions and switcher spacing |
+| 14/11/2026, 03:10 | [5821fdf6](https://github.com/manuelbalogun/portfolio-rebuild/commit/5821fdf68e64d4497ae1c931687d177bc77034c9) | Match open and closed mobile menu stroke lengths |
+| 14/11/2026, 03:20 | [44190f15](https://github.com/manuelbalogun/portfolio-rebuild/commit/44190f15e8d186c32100e0c83cbb915b5565eac9) | Sync Framer navigation and theme component references |
+| 14/11/2026, 17:30 | [ecdf1a5c](https://github.com/manuelbalogun/portfolio-rebuild/commit/ecdf1a5ce9d2ca97b8991ec6224a862abddcfc1d) | Match Framer mobile menu alignment and shorter icon strokes |
+| 14/11/2026, 17:52 | [c4a46c15](https://github.com/manuelbalogun/portfolio-rebuild/commit/c4a46c15ca0e50233fdbc0b7747b8588375d5638) | Remove resume link arrow |
+| 14/11/2026, 19:26 | [4a792536](https://github.com/manuelbalogun/portfolio-rebuild/commit/4a792536f86fb2591db0429f96d100bc1db6411b) | Remove mobile menu close focus border |
+| 14/11/2026, 19:33 | [981123b9](https://github.com/manuelbalogun/portfolio-rebuild/commit/981123b9c7f2e79ae97bb7decf5575ffb590ba38) | Stack project descriptions below titles |
+| 14/11/2026, 19:49 | [524899c2](https://github.com/manuelbalogun/portfolio-rebuild/commit/524899c2cdd714935eb0c76e992af8ab9b6398fc) | Close Framer parity gaps across portfolio templates |
+| 14/11/2026, 20:20 | [a1db01d0](https://github.com/manuelbalogun/portfolio-rebuild/commit/a1db01d077ab2ee8b2c9eba2ed86b94fd27e7002) | Restore readable article pull quotes |
+| 14/11/2026, 20:27 | [087f1118](https://github.com/manuelbalogun/portfolio-rebuild/commit/087f11186a71760b00bbf3b94630c3dbe8039505) | Match Framer testimonial arrow icons |
+| 14/11/2026, 20:44 | [a3f51262](https://github.com/manuelbalogun/portfolio-rebuild/commit/a3f5126289ad8becdcc8f6c38b36d2f8627230ec) | Match Framer About page spacing across breakpoints |
+| 14/11/2026, 22:30 | [c8ba8cdd](https://github.com/manuelbalogun/portfolio-rebuild/commit/c8ba8cdd92b8378a6284b7695c65b39cd3f41e06) | Match Framer spacing across portfolio templates |
+| 14/11/2026, 23:10 | [42d31c7c](https://github.com/manuelbalogun/portfolio-rebuild/commit/42d31c7c3f332505b3544be64c99b6c8a6e1f517) | Match Framer hero motion and responsive spacing |
+| 14/11/2026, 23:31 | [3890479e](https://github.com/manuelbalogun/portfolio-rebuild/commit/3890479e524e71aca18f28d5a58cad4e7bce30d5) | Load the hero font before playing the name reveal |
+| 15/11/2026, 00:20 | [e408c13c](https://github.com/manuelbalogun/portfolio-rebuild/commit/e408c13c47ae2229a2b450ed1755ec27d34d2255) | Match Framer project overlay hover fade |
+| 15/11/2026, 00:36 | [2cf722cd](https://github.com/manuelbalogun/portfolio-rebuild/commit/2cf722cded310d707ed49f55941a27e6d4c7b13f) | Align mobile writing titles and dates with Framer |
+| 15/11/2026, 02:11 | [2dba22dc](https://github.com/manuelbalogun/portfolio-rebuild/commit/2dba22dc60221cf9c76bd4767ec441bbef07764b) | Remove the large intros from portfolio pages |
+| 15/11/2026, 15:16 | [8977380c](https://github.com/manuelbalogun/portfolio-rebuild/commit/8977380ca13be47cc00dd7d8670dc036915c040f) | Match mobile Read Next images to project cards |
+| 15/11/2026, 23:32 | [895e6aec](https://github.com/manuelbalogun/portfolio-rebuild/commit/895e6aecb7478a5f58342f4aa8b9a11888cbdc57) | Match responsive footer ticker typography and crop to Framer |
+| 15/11/2026, 23:37 | [b0c66ed7](https://github.com/manuelbalogun/portfolio-rebuild/commit/b0c66ed7d0636019ced3127e3b4573655c4db7fb) | Set the footer ticker crop to 14 percent |
+| 15/11/2026, 23:43 | [413d421a](https://github.com/manuelbalogun/portfolio-rebuild/commit/413d421ad8c89aa69762476ca586a9e686ab6db2) | Set footer crop to 15 percent and enlarge separator |
+| 15/11/2026, 23:48 | [a9c41a14](https://github.com/manuelbalogun/portfolio-rebuild/commit/a9c41a14534d1e70dcccebd9d1152762d83705a1) | Increase footer ticker crop to 16 percent |
+| 16/11/2026, 00:28 | [d4abb261](https://github.com/manuelbalogun/portfolio-rebuild/commit/d4abb2616d4c1f1e591d3fe5bca4e004b129c4a2) | Match Framer History job spacing and tool headings |
+| 16/11/2026, 00:30 | [a4c8ad38](https://github.com/manuelbalogun/portfolio-rebuild/commit/a4c8ad38edc1a502bbc5de7325a90e5cb9888abe) | Match Framer article date, title, and category spacing |
+| 16/11/2026, 00:31 | [b11de608](https://github.com/manuelbalogun/portfolio-rebuild/commit/b11de60885f391d60273182f4a404d06686673e1) | Use one keyboard tab stop per project card |
+| 16/11/2026, 03:15 | [7b5041c3](https://github.com/manuelbalogun/portfolio-rebuild/commit/7b5041c344e6dd2f87a55a581450022ef4f75d90) | Match tablet Read Next image proportions to project cards |
+| 16/11/2026, 12:01 | [69c77529](https://github.com/manuelbalogun/portfolio-rebuild/commit/69c77529a8804dbab2cf1b4944bf65111b3d89bd) | Spread testimonial arrows across the desktop and tablet row |
+| 16/11/2026, 12:10 | [3d7aae04](https://github.com/manuelbalogun/portfolio-rebuild/commit/3d7aae0426eb4ce0b0ab99d083c70be532a91f53) | Add desktop testimonial arrow fill hover |
+| 16/11/2026, 12:14 | [8c7cc2b8](https://github.com/manuelbalogun/portfolio-rebuild/commit/8c7cc2b83540b14613fa648861c8295766fe5513) | Align desktop testimonials to full-card steps |
+| 16/11/2026, 12:20 | [e35bc0c7](https://github.com/manuelbalogun/portfolio-rebuild/commit/e35bc0c7b545affe880a0b74427d3cf8234edcec) | Keep the final desktop testimonial flush with the right edge |
+| 16/11/2026, 12:28 | [8378af22](https://github.com/manuelbalogun/portfolio-rebuild/commit/8378af22863e1efe8453691f210f93ce32c3b9b9) | Round the visible testimonial card strip corners |
+| 16/11/2026, 12:39 | [53e7dc10](https://github.com/manuelbalogun/portfolio-rebuild/commit/53e7dc10b6d41e88fda4e507ae0277650b5fecf2) | Match Read Next image corners to project cards |
+| 16/11/2026, 12:56 | [9bffceac](https://github.com/manuelbalogun/portfolio-rebuild/commit/9bffceac62a97654706d093055f9b37d2804e19c) | Sync project order and Read Next links with Framer |
+| 17/11/2026, 00:50 | [70090723](https://github.com/manuelbalogun/portfolio-rebuild/commit/700907238d53baf71eb95259ac747238feb1f1d7) | Sync five case study openings and outcomes with Framer |
+| 17/11/2026, 12:15 | [590797ec](https://github.com/manuelbalogun/portfolio-rebuild/commit/590797ec4942c71f8fe2cf3dd97ff8879d5c5c87) | Match Framer project metadata contrast |
+| 17/11/2026, 12:18 | [0a0dc6f6](https://github.com/manuelbalogun/portfolio-rebuild/commit/0a0dc6f6a2328ed22341b5f5b39ba1341c26bb55) | Match Framer project card corner radius |
+| 17/11/2026, 12:23 | [30d3e1ea](https://github.com/manuelbalogun/portfolio-rebuild/commit/30d3e1ea67ae68ad7ef1c412c384f2fc68cb1e97) | Match Framer desktop testimonial heading spacing |
+| 17/11/2026, 19:26 | [1edc3fd1](https://github.com/manuelbalogun/portfolio-rebuild/commit/1edc3fd171bb3e0697a1e722c565e64a6e1d1ed8) | Add Tobi Adesina testimonial to About |
+| 17/11/2026, 19:30 | [f8fdd577](https://github.com/manuelbalogun/portfolio-rebuild/commit/f8fdd577b83d0756ac073796debe8a58ca23409f) | Trim the opening sentence of Tobi's testimonial |
+| 18/11/2026, 01:05 | [4834c091](https://github.com/manuelbalogun/portfolio-rebuild/commit/4834c09101575d716ae2b5fe8f977953f7f160b4) | Match Framer foreground contrast on the 404 page |
+| 18/11/2026, 12:26 | [f229cc5b](https://github.com/manuelbalogun/portfolio-rebuild/commit/f229cc5b664884e17e64a2f45498855d5c33f8c6) | Keep tablet navigation aligned with the 730px content column |
+| 19/11/2026, 00:38 | [614d652f](https://github.com/manuelbalogun/portfolio-rebuild/commit/614d652fe4ba2addaf04406353a7568e42b5fc0d) | Match Framer Home and Work card image aspect ratios |
+| 19/11/2026, 12:09 | [07b14c51](https://github.com/manuelbalogun/portfolio-rebuild/commit/07b14c5184b501b1cb3a2fc95ac85e846a93a221) | Match Framer article quote color in light mode |
+| 20/11/2026, 00:44 | [708451d4](https://github.com/manuelbalogun/portfolio-rebuild/commit/708451d4d70aea8ab6e643be03c7b3b2a952f12b) | Match Contact introduction to Framer body typography |
+| 20/11/2026, 12:36 | [a77a52a6](https://github.com/manuelbalogun/portfolio-rebuild/commit/a77a52a6b4e0d166e5544b019ee9b596b18a691a) | Match secondary text to Framer theme color tokens |
+| 21/11/2026, 00:26 | [2ddc442e](https://github.com/manuelbalogun/portfolio-rebuild/commit/2ddc442ecd2e1fb3ff4832f28176e8d59c437905) | Match responsive headings and small-label typography to Framer |
+| 21/11/2026, 00:31 | [8f9e96fd](https://github.com/manuelbalogun/portfolio-rebuild/commit/8f9e96fd566e4b2715c546921603899712dac9e4) | Match mobile Read Next image ratio to Framer |
+| 21/11/2026, 00:36 | [79ce80e5](https://github.com/manuelbalogun/portfolio-rebuild/commit/79ce80e512927c9d71e613af78e4b925118585af) | Match Recent Posts tablet image height and corner radius |
+| 21/11/2026, 12:55 | [79417970](https://github.com/manuelbalogun/portfolio-rebuild/commit/794179706df6c18a73b62c2d75ea6c33a9ae11b9) | Match Recent Posts title alignment and stacked metadata to Framer |
+| 22/11/2026, 00:27 | [a6c63a05](https://github.com/manuelbalogun/portfolio-rebuild/commit/a6c63a05cbd4419820b40b1bc2afff86dc3406ec) | Restore Framer translucent surface token across themes |
+| 22/11/2026, 01:49 | [f5f1b6e1](https://github.com/manuelbalogun/portfolio-rebuild/commit/f5f1b6e1f08bf1ea22b479076601b7cf7f9adf93) | Match Framer responsive image delivery across portfolio |
+| 22/11/2026, 02:21 | [a263ca2c](https://github.com/manuelbalogun/portfolio-rebuild/commit/a263ca2c61c7fd993fd3f8f54194b2ef325c8189) | Use About page link preset in portfolio case-study text |
+| 22/11/2026, 02:24 | [d807449a](https://github.com/manuelbalogun/portfolio-rebuild/commit/d807449ad2647f6d69aa8a64c1e4c8ffae3fcca9) | Match Read Next text link colors and hover underlines to About |
+| 22/11/2026, 02:38 | [1004bf9d](https://github.com/manuelbalogun/portfolio-rebuild/commit/1004bf9de026ddba8dd983f48abe886736d99f30) | Underline all work card titles on hover and keyboard focus |
+| 22/11/2026, 02:40 | [89c4f9b0](https://github.com/manuelbalogun/portfolio-rebuild/commit/89c4f9b0c060ae43f1955ce2cf566cd9bf000c29) | Restore rocket emoji on Contact email draft button |
+| 22/11/2026, 02:42 | [03788d22](https://github.com/manuelbalogun/portfolio-rebuild/commit/03788d22ab5738b6d001d7adb455e520f30248d1) | Keep Read Next project titles full color like all work titles |
+| 22/11/2026, 12:42 | [24fa9cef](https://github.com/manuelbalogun/portfolio-rebuild/commit/24fa9cef8f363f742dee534640f925ab574ebb13) | Match case-study bullet indentation to Framer across breakpoints |
+| 22/11/2026, 12:48 | [94fcf2ab](https://github.com/manuelbalogun/portfolio-rebuild/commit/94fcf2abe7b7b3c1c0fd34662cf9af3afad17bc2) | Record responsive audit evidence and remaining coverage |
+| 22/11/2026, 23:10 | [e919d097](https://github.com/manuelbalogun/portfolio-rebuild/commit/e919d097be12fa59cef08357244db836dca4eaca) | Restore Framer viewport fade-and-rise on Home and Work cards |
+| 23/11/2026 | [b93b0a4b](https://github.com/manuelbalogun/portfolio-rebuild/commit/b93b0a4b1783f7edb2da575960722c2a7858a3af) | Match case-study list spacing to Framer on every breakpoint |
+| 24/11/2026 | [83d70a65](https://github.com/manuelbalogun/portfolio-rebuild/commit/83d70a653ca13e7442c4a409b1b7ebcd4de68664) | Match Framer skill/tool card corners, label line height, and static hover |
+| 24/11/2026 | [a71b1bb6](https://github.com/manuelbalogun/portfolio-rebuild/commit/a71b1bb618ee889601c1fad01908734cff914d22) | Load reference DM Mono font for skill/tool numbers |
+| 24/11/2026 | [e87145c1](https://github.com/manuelbalogun/portfolio-rebuild/commit/e87145c1811db8a566d3dd71576b4dc876262a7e) | Match Framer numbered research-list indentation and spacing |
+| 25/11/2026 | [159df69f](https://github.com/manuelbalogun/portfolio-rebuild/commit/159df69f90c93ecb846d464dd14791a9d78b325c) | Align About content width at the tablet breakpoint |
+| 25/11/2026 | [22010532](https://github.com/manuelbalogun/portfolio-rebuild/commit/22010532a38e6f471c983b2ef1c23d0c1369d9ee) | Match verified responsive spacing with Framer |
+| 25/11/2026 | [85499c54](https://github.com/manuelbalogun/portfolio-rebuild/commit/85499c546031ecc067765e9ca1eb7535e2203ec2) | Publish canonical sitemap and robots.txt for domain cutover |
+| 25/11/2026 | [790127d8](https://github.com/manuelbalogun/portfolio-rebuild/commit/790127d8683558d4fe12a19dadf1dd4c9af7ba91) | Restore full-color images across the portfolio |
+| 24/11/2026 | [551a51bc](https://github.com/manuelbalogun/portfolio-rebuild/commit/551a51bcb66f73b94e3274d50987aefbc13c9b17) | Keep responsive image sources out of the page grid |
+| 24/11/2026 | [f9731c36](https://github.com/manuelbalogun/portfolio-rebuild/commit/f9731c36187f36e644f26c90b46326740f92bc47) | Restore Framer image color on About and FannDrop Wallet |
+| 24/11/2026 | [cb9f1849](https://github.com/manuelbalogun/portfolio-rebuild/commit/cb9f18492356eeb6f6e64e4bcc3404c89a4a171d) | Serve portfolio originals, responsive images and fonts independently of Framer |
+
+**End of record.** This file documents history through 25 November 2026; future work requires an appended entry and updated current-state notes.
