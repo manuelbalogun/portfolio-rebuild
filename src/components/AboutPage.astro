@@ -108,7 +108,8 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   .reviews { grid-template-columns:minmax(0,1fr); }
   .review-track { position:relative; display:grid; grid-auto-flow:column; grid-auto-columns:353px; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
   @media (width >= 1200px) {
-    .reviews h2 { margin-bottom:12px; }
+    .reviews h2,.capabilities h2 { margin-bottom:12px; }
+    .listening { gap:40px; }
     .review:last-child { scroll-snap-align:end; }
   }
   .review-track::-webkit-scrollbar { display:none; }
@@ -159,10 +160,12 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
     .capabilities :global(.capability-grid h3) { --framer-size:22px; }
   }
   @media (810px <= width < 1200px) {
-    .about-sections { gap:40px; }
+    .about-sections { gap:0; }
     .about-intro { gap:28px; }
     .about-portrait { height:450px; }
-    .reviews,.capabilities { gap:64px; }
+    .about-philosophy,.reviews,.listening { margin-block-start:60px; }
+    .capabilities { margin-block-start:28px; }
+    .capabilities,.listening { gap:32px; }
     .reviews { row-gap:0; }
     .reviews h2 { margin-bottom:64px; }
     .review-actions { margin-top:32px; }
@@ -170,12 +173,14 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   @media (width < 810px) {
     .about-page { padding-block:50px 100px; }
     .about-sections { gap:36px; }
-    .about-intro { grid-template-columns:1fr; gap:28px; }
+    .about-intro { grid-template-columns:1fr; gap:40px; }
     .about-portrait { height:443px; }
-    .reviews,.capabilities { padding-block:40px; }
+    .about-philosophy { margin-block-start:24px; }
+    .reviews { padding-block-start:24px; }
+    .capabilities { padding-block:28px 24px; gap:32px; }
     .review-track { grid-auto-flow:row; grid-auto-columns:auto; gap:20px; overflow:visible; }
     .review-number,.review-actions { display:none; }
     .review figure { min-height:380px; gap:22px; }
-    .listening { gap:20px; }
+    .listening { gap:32px; }
   }
 </style>

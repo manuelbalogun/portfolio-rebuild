@@ -215,13 +215,12 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .related-heading h2 { margin:0; color:var(--token-b6662621-a415-40fc-9ad6-7fe115a62827); }
   @media (810px <= width < 1200px) {
     .detail-copy :global(h5) { font-size:20px; }
-    .project-detail.detail .detail-content .detail-hero { height:auto; }
+    .project-detail.detail .detail-content .detail-hero { height:auto; margin-block:20px; }
   }
   @media (width < 810px) {
     article.detail { padding-block:30px 80px; }
     .detail-intro { margin-bottom:25px; }
     .project-detail .detail-intro { margin-bottom:25px; }
-    .project-detail .detail-hero { margin-block:20px; }
     .case-image-spaced { margin-block:20px 40px; }
     .case-image-bottom-space { margin-bottom:20px; }
     .detail-content { gap:40px; }
