@@ -35,11 +35,10 @@ const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.7
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={absoluteSocialImage} />
-{pathname === '' && <>
   <link rel="preload" href="/fonts/big-shoulders-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
   <style is:inline>
     @font-face {
-      font-family: "Hero Big Shoulders";
+      font-family: "Portfolio Big Shoulders";
       src: url("/fonts/big-shoulders-latin.woff2") format("woff2");
       font-style: normal;
       font-weight: 100 900;
@@ -49,22 +48,21 @@ const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.7
   <script is:inline>
     if (document.fonts) {
       const root = document.documentElement
-      root.dataset.heroFont = 'loading'
+      root.dataset.bigShoulders = 'loading'
 
       const timeout = window.setTimeout(() => {
-        root.dataset.heroFont = 'fallback'
+        root.dataset.bigShoulders = 'fallback'
       }, 3000)
 
       const finish = state => {
         window.clearTimeout(timeout)
-        if (root.dataset.heroFont === 'loading') root.dataset.heroFont = state
+        if (root.dataset.bigShoulders === 'loading') root.dataset.bigShoulders = state
       }
 
-      document.fonts.load('900 1em "Hero Big Shoulders"', 'AYODEJI BALOGUN')
+      document.fonts.load('900 1em "Portfolio Big Shoulders"', 'AYODEJI BALOGUN EMAIL LINKEDIN INSTAGRAM X')
         .then(faces => finish(faces.length ? 'ready' : 'fallback'), () => finish('fallback'))
     }
   </script>
-</>}
 <script is:inline>
   let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
   try {
@@ -217,7 +215,7 @@ sync()
 .writing-row time[data-framer-text]{color:var(--token-b6662621-a415-40fc-9ad6-7fe115a62827)}
 .home-hero .hero-summary[data-framer-text]{font-size:var(--framer-size);text-align:center}
 .hero-name h1[data-framer-text]{font-size:min(var(--framer-size),28cqw)}
-.hero-name h1[data-framer-text]{font-family:"Hero Big Shoulders",sans-serif}
+.hero-name h1[data-framer-text]{font-family:"Portfolio Big Shoulders",sans-serif}
 .home-section h2[data-framer-text]{font-size:var(--framer-size);color:var(--fg)}
 .card-caption{margin-top:20px;padding-top:4px}
 .card-caption p{margin:0;line-height:1.2;text-wrap:balance}
@@ -250,8 +248,8 @@ sync()
 .hero-eyebrow{margin:0 0 10px}
 .hero-name{position:relative;container-type:inline-size;height:535px;overflow:hidden}
 .hero-name h1{position:absolute;inset:0;z-index:0;line-height:1.1;letter-spacing:-.03em;margin:0}
-[data-hero-font="loading"] .hero-name h1{opacity:0}
-[data-hero-font="fallback"] .hero-name h1[data-framer-text]{font-family:sans-serif}
+[data-big-shoulders="loading"] .hero-name h1{opacity:0}
+[data-big-shoulders="fallback"] .hero-name h1[data-framer-text]{font-family:sans-serif}
 .hero-first-name,.hero-last-name{position:absolute;left:50%;white-space:nowrap}
 .hero-first-name{top:0;translate:-50% 0}
 .hero-last-name{top:73%;translate:-50% -50%}
@@ -260,11 +258,11 @@ sync()
 .hero-name-letter:nth-child(2){margin-inline-start:-.0595em}
 .hero-name-letter:nth-child(3){margin-inline-start:-.016em}
 @media (prefers-reduced-motion:no-preference) {
-  [data-hero-font="ready"] .hero-name-letter{
+  [data-big-shoulders="ready"] .hero-name-letter{
     animation:hero-letter-rise .45s ease-out calc(var(--letter-index) * .1s) both;
     animation-timing-function:linear(0,.12,.37,.64,.86,1.01,1.074,1.077,1.057,1.03,1.01,1);
   }
-  [data-hero-font="ready"] .hero-last-name{animation:hero-last-name-rise 1s cubic-bezier(.4,0,0,1) both}
+  [data-big-shoulders="ready"] .hero-last-name{animation:hero-last-name-rise 1s cubic-bezier(.4,0,0,1) both}
 }
 @keyframes hero-letter-rise{
   from{opacity:0;transform:translateY(50px)}

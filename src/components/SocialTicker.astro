@@ -29,7 +29,9 @@ const { links, tallOnTablet, contact } = Astro.props
       else animation.play()
     }
   }
+  const root = document.documentElement
   function measure() {
+    if (root.dataset.bigShoulders === 'loading') return
     const previous = animation?.effect?.getComputedTiming().progress ?? 0
     animation?.cancel()
     animation = undefined
@@ -41,6 +43,14 @@ const { links, tallOnTablet, contact } = Astro.props
     sync()
   }
   new ResizeObserver(measure).observe(group)
+  if (root.dataset.bigShoulders === 'loading') {
+    const fontObserver = new MutationObserver(() => {
+      if (root.dataset.bigShoulders === 'loading') return
+      fontObserver.disconnect()
+      measure()
+    })
+    fontObserver.observe(root, { attributes: true, attributeFilter: ['data-big-shoulders'] })
+  }
   reducedMotion.addEventListener('change', measure)
   ticker.addEventListener('mouseenter', () => { pointerInside = true; sync() })
   ticker.addEventListener('mouseleave', () => { pointerInside = false; sync() })
@@ -49,18 +59,14 @@ const { links, tallOnTablet, contact } = Astro.props
 </script>
 
 <style>
-  @font-face {
-    font-family: "Footer Big Shoulders";
-    src: url("/fonts/big-shoulders-latin.woff2") format("woff2");
-    font-weight: 900;
-    font-display: swap;
-  }
   /* These offsets leave 16% of the capital-letter height below the mask. */
   .social-ticker { --drop: 53.04px; height: 300px; width: 100%; overflow: hidden; display: grid; align-items: end; }
   .social-track, .social-group { width: max-content; display: flex; align-items: center; }
   .social-track { translate: 0 var(--drop); }
   .social-group { gap: 60px; padding-inline: 30px; }
-  .social-group a[data-framer-text] { white-space: nowrap; font-family: "Footer Big Shoulders", "Big Shoulders", sans-serif; }
+  .social-group a[data-framer-text] { white-space: nowrap; font-family: "Portfolio Big Shoulders", sans-serif; }
+  :global([data-big-shoulders="loading"]) .social-track { visibility: hidden; }
+  :global([data-big-shoulders="fallback"]) .social-group a[data-framer-text] { font-family: sans-serif; }
   .social-group svg { color: var(--switch); flex: none; }
   .keyboard-active { overflow-x: auto; }
   .keyboard-active .social-track { transform: none !important; }
