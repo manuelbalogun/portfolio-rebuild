@@ -454,7 +454,8 @@
             "type": "TextListItem"
           }
         ],
-        "type": "TextNumberedList"
+        "type": "TextNumberedList",
+        "start": 2
       },
       {
         "__class": "TextNumberedList",
@@ -559,7 +560,8 @@
             "type": "TextListItem"
           }
         ],
-        "type": "TextNumberedList"
+        "type": "TextNumberedList",
+        "start": 3
       },
       {
         "__class": "TextNumberedList",
@@ -664,7 +666,8 @@
             "type": "TextListItem"
           }
         ],
-        "type": "TextNumberedList"
+        "type": "TextNumberedList",
+        "start": 4
       },
       {
         "__class": "TextNumberedList",
@@ -769,7 +772,8 @@
             "type": "TextListItem"
           }
         ],
-        "type": "TextNumberedList"
+        "type": "TextNumberedList",
+        "start": 5
       },
       {
         "__class": "TextNumberedList",
@@ -874,7 +878,8 @@
             "type": "TextListItem"
           }
         ],
-        "type": "TextNumberedList"
+        "type": "TextNumberedList",
+        "start": 6
       },
       {
         "__class": "TextNumberedList",
@@ -1026,7 +1031,8 @@
             "type": "TextListItem"
           }
         ],
-        "type": "TextNumberedList"
+        "type": "TextNumberedList",
+        "start": 7
       },
       {
         "__class": "TextNumberedList",
@@ -1094,7 +1100,8 @@
             "type": "TextListItem"
           }
         ],
-        "type": "TextNumberedList"
+        "type": "TextNumberedList",
+        "listType": "a"
       },
       {
         "__class": "TextBlock",

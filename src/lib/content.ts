@@ -97,6 +97,12 @@ export function rich(value: any, linkPreset?: string): string {
         return inner
     }
     const tag = value.tag ?? ({ TextBlockquote: 'blockquote', TextListItem: 'li', TextBulletList: 'ul', TextNumberedList: 'ol' } as Record<string,string>)[value.type]
-    return blockTags.has(tag) ? '<' + tag + '>' + inner + '</' + tag + '>' : inner
+    if (!blockTags.has(tag)) return inner
+    let attributes = ''
+    if (tag === 'ol') {
+        if (Number.isSafeInteger(value.start)) attributes += ' start="' + value.start + '"'
+        if (value.listType === 'a') attributes += ' type="a"'
+    }
+    return '<' + tag + attributes + '>' + inner + '</' + tag + '>'
 }
 
