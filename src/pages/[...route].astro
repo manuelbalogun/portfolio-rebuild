@@ -194,8 +194,9 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .detail-copy :global(:last-child) { margin-bottom:0; }
   .article-quote :global(p + p) { margin-top:32px; }
   .detail-copy :global(h1),.detail-copy :global(h2),.detail-copy :global(h3),.detail-copy :global(h4) { font:600 1.2em/1.4 "DM Sans",sans-serif; margin:1.5em 0 .5em; }
-  .portrait-video { width:min(100%,343px); justify-self:center; padding-block:80px; }
-  .android-video { width:min(100%,360px); }
+  .portrait-video { width:100%; display:flex; flex-direction:column; align-items:center; padding-block:80px; background:#131718; border-radius:8px; }
+  .portrait-video video { width:min(100%,343px); }
+  .android-video video { width:min(100%,360px); }
   .video-caption { margin-top:16px; text-align:center; }
   .video-caption :global(p) { margin:0; }
   .video-caption[data-framer-text] { --framer-size:14px; font-size:14px; font-weight:400; letter-spacing:-.03em; color:#ababab; }
@@ -234,12 +235,14 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     .project-detail .detail-copy :global(ul + p) { margin-top:35px; }
     .project-detail .detail-copy :global(h5) { margin-bottom:35px; }
     .project-detail .detail-copy :global(:last-child) { margin-bottom:0; }
-    .portrait-video { width:min(100%,240px); padding-block:60px; }
-    .android-video { width:min(100%,260px); }
+    .portrait-video { padding-block:60px; }
+    .portrait-video video { width:min(100%,240px); }
+    .android-video video { width:min(100%,260px); }
     .project-detail .related { padding-top:57px; }
     .project-detail .related :global(.related-cards) { gap:32px; }
     .article-detail .related { padding-top:73px; }
     .case-intro { grid-template-columns:1fr; gap:32px; }
   }
 </style>
+
 
