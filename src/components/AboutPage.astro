@@ -160,6 +160,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
     .capabilities :global(.capability-grid h3) { --framer-size:22px; }
   }
   @media (810px <= width < 1200px) {
+    :global(.page-content:has(> .about-page)) { width:min(100%,730px); }
     .about-sections { gap:0; }
     .about-intro { gap:28px; }
     .about-portrait { height:450px; }
