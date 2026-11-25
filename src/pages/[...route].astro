@@ -7,13 +7,13 @@ import ContactPage from '../components/ContactPage.astro'
 import { asset, assetDimensions, rich, work, writing } from '../lib/content'
 import ResponsiveImage from '../components/ResponsiveImage.astro'
 import pages from '../data/pages.json'
+import { portfolioRoutes } from '../lib/routes'
 
 export function getStaticPaths() {
-  return [
-    ...pages.filter(p => !p.draft && !p.path.includes(':')).map(p => ({params:{route:p.path.slice(1) || undefined},props:{page:p}})),
-    ...work.map(item => ({params:{route:'work/' + item.fields.Slug},props:{item}})),
-    ...writing.map(item => ({params:{route:'writing/' + item.fields.Slug},props:{item}})),
-  ]
+  return portfolioRoutes().map(({ path, props }) => ({
+    params: { route: path.slice(1) || undefined },
+    props,
+  }))
 }
 const {page, item} = Astro.props
 const route = page?.path
