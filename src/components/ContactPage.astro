@@ -88,12 +88,18 @@ const deliveryEndpoint = 'https://api.web3forms.com/submit'
   textarea { min-height:150px; resize:vertical; line-height:1.7; }
   input::placeholder,textarea::placeholder { color:var(--muted); }
   input:focus,textarea:focus { outline:1px solid var(--muted); }
-  button { min-height:50px; border:0; border-radius:8px; background:var(--fg); color:var(--bg); }
+  button { min-height:55px; border:0; border-radius:8px; background:var(--fg); color:var(--bg); font-weight:500; }
   #contact-delivery { color:var(--muted); }
-  #contact-delivery:empty { margin-block-start:-20px; }
+  #contact-delivery:empty { position:absolute; }
+  @media (width < 1200px) {
+    .contact-grid { grid-template-columns:minmax(0,1fr); }
+    .contact-intro { align-content:start; }
+    button { font-size:14px; }
+  }
+  @media (810px <= width < 1200px) {
+    :global(.page-content:has(> .contact-page)) { width:min(100%,730px); }
+  }
   @media (width < 810px) {
     .contact-page { padding-block:50px; }
-    .contact-grid { grid-template-columns:1fr; }
-    .contact-intro { align-content:start; }
   }
 </style>
