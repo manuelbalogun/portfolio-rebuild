@@ -76,7 +76,7 @@ const deliveryEndpoint = 'https://api.web3forms.com/submit'
   }
 </script>
 <style>
-  .contact-page { padding-block:80px 280px; }
+  .contact-page { min-height:75vh; padding-block-start:80px; }
   .contact-grid,.contact-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; }
   .contact-intro,form { display:grid; align-content:start; gap:40px; }
   .contact-intro { align-content:space-between; }
@@ -108,6 +108,6 @@ const deliveryEndpoint = 'https://api.web3forms.com/submit'
     :global(.page-content:has(> .contact-page)) { width:min(100%,730px); }
   }
   @media (width < 810px) {
-    .contact-page { padding-block:50px; }
+    .contact-page { min-height:80vh; padding-block-start:50px; }
   }
 </style>

@@ -72,7 +72,7 @@ const { links, tallOnTablet, contact } = Astro.props
   }
   @media (width < 810px) {
     .social-ticker { --drop: 23.24px; height: 140px; }
-    .contact-ticker { height: 180px; }
+    .contact-ticker { height: 180px; position: sticky; bottom: 0; }
   }
   @media (prefers-reduced-motion: reduce) {
     .social-ticker { overflow-x: auto; }
