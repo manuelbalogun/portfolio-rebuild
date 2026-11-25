@@ -178,6 +178,11 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .article-copy :global(ol),.article-copy :global(ul) { padding-inline-start:2ch; margin-block:20px 24px; }
   .article-copy :global(li > ol),.article-copy :global(li > ul) { margin-block:0; }
   .article-copy :global(ol ol) { list-style-type:lower-alpha; }
+  /* Framer anchors markers to the copy edge rather than the browser marker gap. */
+  .article-copy :global(li) { position:relative; list-style:""; }
+  .article-copy :global(li)::before { position:absolute; inset-inline-start:-2ch; content:"•"; }
+  .article-copy :global(ol > li)::before { content:counter(list-item) "."; }
+  .article-copy :global(ol ol > li)::before,.article-copy :global(ol[type="a"] > li)::before { content:counter(list-item,lower-alpha) "."; }
   /* Match Framer rich-text lists: markers sit on the copy edge, text is inset 2ch. */
   .project-detail .detail-copy :global(ul) { padding-inline-start:0; position:relative; margin-block:var(--project-list-gap,16px) 0; }
   .project-detail .detail-copy :global(ul:first-child),.project-detail .detail-copy :global(ol:first-child) { margin-top:0; }
@@ -244,5 +249,6 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     .case-intro { grid-template-columns:1fr; gap:32px; }
   }
 </style>
+
 
 
