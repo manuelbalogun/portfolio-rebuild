@@ -97,6 +97,7 @@ const deliveryEndpoint = 'https://api.web3forms.com/submit'
     button { transition:background-color 160ms ease; }
   }
   #contact-delivery { color:var(--muted); }
+  #contact-delivery:not(:empty) { margin-block-start:-8px; }
   #contact-delivery:empty { position:absolute; }
   @media (width < 1200px) {
     .contact-grid { grid-template-columns:minmax(0,1fr); }
