@@ -93,7 +93,7 @@ const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.7
 <div class="phone-contact">{socials.map(([label,href]) => <a href={href}>{label}</a>)}</div>
 </dialog>
 <main class="page-surface"><div class="page-content"><slot/></div></main>
-<SocialTicker links={socials} tallOnTablet={tallFooterOnTablet} contact={isContact} />
+<SocialTicker links={[...socials, ['x', 'https://x.com/ayodejibalogun']]} tallOnTablet={tallFooterOnTablet} contact={isContact} />
 <script>
 const menu = document.querySelector<HTMLDialogElement>('#phone-menu')!
 const button = document.querySelector<HTMLButtonElement>('.site-header .menu-button')!
