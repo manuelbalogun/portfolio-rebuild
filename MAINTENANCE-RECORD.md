@@ -1,7 +1,7 @@
 # Ayodeji Balogun Portfolio — Project History and Maintenance Record
 
 **Record created:** 22 November 2026  
-**Last updated:** 25 November 2026 — Contact form direct delivery, X social links, footer ticker font readiness, and custom domain cutover to Vercel  
+**Last updated:** 25 November 2026 — Google Analytics G-66PM5J9TKV migration and custom domain cutover to Vercel  
 **Timezone for dates and times:** Africa/Lagos (UTC+1)  
 **Coverage:** Initial Framer connection on 13 November 2026 through the latest confirmed change on 25 November 2026  
 **Owner:** Ayodeji Balogun  
@@ -31,7 +31,7 @@ This is a reconstructed project history, not a complete transcript or a claim th
 | GitHub repository | https://github.com/manuelbalogun/portfolio-rebuild | Versioned Vercel source and implementation history |
 | Framer editor project | https://framer.com/projects/Yzu7sEGGwQLVNvYOkk5v | Ayodeji Balogun &#124; Senior Product Designer |
 | Framer branch used | main | Production edits |
-| Latest Vercel source at this record | f27a8a6fe40ef04ee2ad8d94164d031b4499ae18 | Waits for Big Shoulders before revealing scrolling socials |
+| Latest Vercel source at this record | 275828250d114df11875685b8fb7844904bc4363 | Adds Google Analytics G-66PM5J9TKV tag to shared layout |
 | Latest observed Framer production publication | 9b5291d23 | Indents Document Everything subpoints in stakeholder article (following 73f2ce076 and 9217ee474) |
 | Framer publishing state checked for this record | Ready; custom domain disconnected, `.framer.app` reference active at Latest version | Checked 25 November 2026 during domain cutover |
 
@@ -846,12 +846,29 @@ Reviewed the deployed source for work-card reveal, reduced-motion handling and c
 - **Supersedes:** Earlier Section 2 and Section 19 notes stating that `ayodejibalogun.com` pointed to Framer and that domain cutover was open. Future parity audits must use `https://wondrous-perspective-211470.framer.app` as the published Framer reference and `https://ayodejibalogun.com` as the live Vercel rebuild.
 - **Remaining work:** Optionally update social-preview OpenGraph image hostnames from `portfolio-rebuild-pi.vercel.app` to `ayodejibalogun.com` if desired, and use `wondrous-perspective-211470.framer.app` as the Framer reference URL in future parity audits.
 
+### 2026-11-25 — Migrate Google Analytics G-66PM5J9TKV and block search indexing on Framer reference
+
+- **Platform:** Framer and Vercel (`src/components/Layout.astro`).
+- **Request:** Block search engine indexing on the Framer `.framer.app` reference site and migrate Google Analytics Measurement ID `G-66PM5J9TKV` from Framer to the Vercel Astro build now serving `ayodejibalogun.com`.
+- **Previous behavior:** `G-66PM5J9TKV` was configured in Framer settings while the Vercel Astro build had no GA4 tag.
+- **Implemented behavior:** Added a `Start of <head>` custom code snippet (`<meta name="robots" content="noindex, nofollow">`, Run once, All pages) in Framer and cleared `G-66PM5J9TKV` from Framer settings so reference visits to `wondrous-perspective-211470.framer.app` are not tracked. Added the GA4 `gtag.js` script (`G-66PM5J9TKV`) to the shared `<head>` in `src/components/Layout.astro`.
+- **Affected routes/components:** All 16 generated routes in `src/components/Layout.astro`.
+- **Verification performed:** Built all 16 routes locally (`astro build && node scripts/check-local-assets.mjs`), passing 478 local asset reference checks with no Framer or Google Fonts dependency.
+- **Coverage not tested:** Live browser network beacon check for `google-analytics.com/g/collect`.
+- **Publication/version/commit:** [27582825](https://github.com/manuelbalogun/portfolio-rebuild/commit/275828250d114df11875685b8fb7844904bc4363).
+- **Rollback reference:** Parent `e6688a51d25e8ad869050481422132a7d32191c3`. Revert the 7-line `gtag.js` snippet in `src/components/Layout.astro`.
+- **Supersedes:** Framer-hosted GA4 tracking on `ayodejibalogun.com`.
+- **Remaining work:** None for GA4 setup.
+
 ## Appendix A. Available Vercel commit history
 
 This appendix is generated from the repository’s returned commit list. Dates below are converted to Africa/Lagos. Commit subjects are retained verbatim. These are implementation records; they do not independently certify full visual or interaction parity.
 
 | Lagos date/time | Commit | Recorded change |
 | --- | --- | --- |
+| 25/11/2026, 22:00 | [27582825](https://github.com/manuelbalogun/portfolio-rebuild/commit/275828250d114df11875685b8fb7844904bc4363) | Add Google Analytics G-66PM5J9TKV tag to shared layout |
+| 25/11/2026, 21:43 | [e6688a51](https://github.com/manuelbalogun/portfolio-rebuild/commit/e6688a51d25e8ad869050481422132a7d32191c3) | Keep scrolling socials clipped when clicked |
+| 25/11/2026, 21:22 | [4b5771a7](https://github.com/manuelbalogun/portfolio-rebuild/commit/4b5771a75aaf538ab2c92d42e60c85736c9e06e3) | Add project history and maintenance record through custom domain cutover |
 | 25/11/2026, 19:52 | [f27a8a6f](https://github.com/manuelbalogun/portfolio-rebuild/commit/f27a8a6fe40ef04ee2ad8d94164d031b4499ae18) | Wait for Big Shoulders before revealing scrolling socials |
 | 25/11/2026, 19:45 | [e08f9336](https://github.com/manuelbalogun/portfolio-rebuild/commit/e08f93363d3d6e02d7ac11e3cf619f3465e5beb9) | Align Writing and Contact scrolling footer placement with Framer |
 | 25/11/2026, 19:28 | [f8fcd4a6](https://github.com/manuelbalogun/portfolio-rebuild/commit/f8fcd4a6c36b2b27cc43e10f91a77447331e247d) | Reduce the Contact form status gap to 12px |
