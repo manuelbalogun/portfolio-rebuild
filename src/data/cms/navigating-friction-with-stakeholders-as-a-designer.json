@@ -1026,6 +1026,75 @@
                 ],
                 "type": "TextBlock",
                 "tag": "p"
+              },
+              {
+                "__class": "TextNumberedList",
+                "children": [
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Take Notes",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Write down key meeting points and share them with everyone involved if necessary. There are so many tools available today that make this a breeze.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  },
+                  {
+                    "__class": "TextListItem",
+                    "children": [
+                      {
+                        "__class": "TextBlock",
+                        "children": [
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": "Design Records",
+                            "bold": true,
+                            "italic": false,
+                            "inlineCode": false
+                          },
+                          {
+                            "__class": "TextRun",
+                            "children": [],
+                            "type": "TextRun",
+                            "text": ": Keep thorough documentation of your design process, decisions, and revisions.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false
+                          }
+                        ],
+                        "type": "TextBlock",
+                        "tag": "p"
+                      }
+                    ],
+                    "type": "TextListItem"
+                  }
+                ],
+                "type": "TextNumberedList",
+                "listType": "a"
               }
             ],
             "type": "TextListItem"
@@ -1033,75 +1102,6 @@
         ],
         "type": "TextNumberedList",
         "start": 7
-      },
-      {
-        "__class": "TextNumberedList",
-        "children": [
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Take Notes",
-                    "bold": true,
-                    "italic": false,
-                    "inlineCode": false
-                  },
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": ": Write down key meeting points and share them with everyone involved if necessary. There are so many tools available today that make this a breeze.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Design Records",
-                    "bold": true,
-                    "italic": false,
-                    "inlineCode": false
-                  },
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": ": Keep thorough documentation of your design process, decisions, and revisions.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          }
-        ],
-        "type": "TextNumberedList",
-        "listType": "a"
       },
       {
         "__class": "TextBlock",
