@@ -1,9 +1,9 @@
 # Ayodeji Balogun Portfolio — Project History and Maintenance Record
 
 **Record created:** 22 November 2026  
-**Last updated:** 25 November 2026 — Google Analytics G-66PM5J9TKV migration and custom domain cutover to Vercel  
+**Last updated:** 26 November 2026 — Stakeholder article item 7–8 spacing parity  
 **Timezone for dates and times:** Africa/Lagos (UTC+1)  
-**Coverage:** Initial Framer connection on 13 November 2026 through the latest confirmed change on 25 November 2026  
+**Coverage:** Initial Framer connection on 13 November 2026 through the latest confirmed change on 26 November 2026  
 **Owner:** Ayodeji Balogun  
 **Purpose:** A durable reference for the work, decisions, implementation history, verification, rollback options, and unfinished items.
 
@@ -31,7 +31,7 @@ This is a reconstructed project history, not a complete transcript or a claim th
 | GitHub repository | https://github.com/manuelbalogun/portfolio-rebuild | Versioned Vercel source and implementation history |
 | Framer editor project | https://framer.com/projects/Yzu7sEGGwQLVNvYOkk5v | Ayodeji Balogun &#124; Senior Product Designer |
 | Framer branch used | main | Production edits |
-| Latest Vercel source at this record | 275828250d114df11875685b8fb7844904bc4363 | Adds Google Analytics G-66PM5J9TKV tag to shared layout |
+| Latest Vercel source at this record | 290770dd1047dbe235d72f868295e818e9f77b81 | Matches spacing between items 7 and 8 in stakeholder article |
 | Latest observed Framer production publication | 9b5291d23 | Indents Document Everything subpoints in stakeholder article (following 73f2ce076 and 9217ee474) |
 | Framer publishing state checked for this record | Ready; custom domain disconnected, `.framer.app` reference active at Latest version | Checked 25 November 2026 during domain cutover |
 
@@ -853,12 +853,26 @@ Reviewed the deployed source for work-card reveal, reduced-motion handling and c
 - **Previous behavior:** `G-66PM5J9TKV` was configured in Framer settings while the Vercel Astro build had no GA4 tag.
 - **Implemented behavior:** Added a `Start of <head>` custom code snippet (`<meta name="robots" content="noindex, nofollow">`, Run once, All pages) in Framer and cleared `G-66PM5J9TKV` from Framer settings so reference visits to `wondrous-perspective-211470.framer.app` are not tracked. Added the GA4 `gtag.js` script (`G-66PM5J9TKV`) to the shared `<head>` in `src/components/Layout.astro`.
 - **Affected routes/components:** All 16 generated routes in `src/components/Layout.astro`.
-- **Verification performed:** Built all 16 routes locally (`astro build && node scripts/check-local-assets.mjs`), passing 478 local asset reference checks with no Framer or Google Fonts dependency.
+- **Verification performed:** Built all 16 routes locally (`astro build && node scripts/check-local-assets.mjs`), passing 478 local asset reference checks with no Framer or Google Fonts dependency. Verified live production HTML delivery of `<script async src="https://www.googletagmanager.com/gtag/js?id=G-66PM5J9TKV"></script>` and `gtag('config', 'G-66PM5J9TKV')` on `https://ayodejibalogun.com/`.
 - **Coverage not tested:** Live browser network beacon check for `google-analytics.com/g/collect`.
 - **Publication/version/commit:** [27582825](https://github.com/manuelbalogun/portfolio-rebuild/commit/275828250d114df11875685b8fb7844904bc4363).
 - **Rollback reference:** Parent `e6688a51d25e8ad869050481422132a7d32191c3`. Revert the 7-line `gtag.js` snippet in `src/components/Layout.astro`.
 - **Supersedes:** Framer-hosted GA4 tracking on `ayodejibalogun.com`.
 - **Remaining work:** None for GA4 setup.
+
+### 2026-11-26 — Match spacing between items 7 and 8 in Stakeholder article
+
+- **Platform:** Vercel (`src/data/cms/navigating-friction-with-stakeholders-as-a-designer.json`).
+- **Request:** Fix the missing vertical gap between item 7 (*Handle Conflicts Calmly*) and item 8 (*Document Everything*) in `/writing/navigating-friction-with-stakeholders-as-a-designer` so it matches the spacing between items 1 through 7.
+- **Previous behavior:** Items 1 through 6 were each separate `TextNumberedList` (`<ol start="N">`) blocks with `24px` bottom margin (`margin-block: 20px 24px`), while item 8 was a second `TextListItem` (`<li>`) inside item 7's `<ol start="7">`, leaving `0px` vertical separation after item 7's closing paragraph.
+- **Implemented behavior:** Split item 8 (*Document Everything* and its nested `a. Take Notes` / `b. Design Records` list) into its own `TextNumberedList` block with `"start": 8`, matching the `<ol start="N">` structure and `24px` vertical separation of items 1 through 7.
+- **Affected routes/components:** `/writing/navigating-friction-with-stakeholders-as-a-designer`.
+- **Verification performed:** Built all 16 routes locally (`astro build && node scripts/check-local-assets.mjs`), passing 478 local asset reference checks.
+- **Coverage not tested:** Framer editor copy (if the Framer reference copy is also updated separately).
+- **Publication/version/commit:** [290770dd](https://github.com/manuelbalogun/portfolio-rebuild/commit/290770dd1047dbe235d72f868295e818e9f77b81).
+- **Rollback reference:** Parent `c917b0d85407e154b83ff7cf245f9848aaa5df16`.
+- **Supersedes:** None.
+- **Remaining work:** None.
 
 ## Appendix A. Available Vercel commit history
 
@@ -866,6 +880,11 @@ This appendix is generated from the repository’s returned commit list. Dates b
 
 | Lagos date/time | Commit | Recorded change |
 | --- | --- | --- |
+| 26/11/2026, 03:35 | [290770dd](https://github.com/manuelbalogun/portfolio-rebuild/commit/290770dd1047dbe235d72f868295e818e9f77b81) | Match spacing between items 7 and 8 in stakeholder article |
+| 26/11/2026, 01:13 | [c917b0d8](https://github.com/manuelbalogun/portfolio-rebuild/commit/c917b0d85407e154b83ff7cf245f9848aaa5df16) | Match tablet testimonial heading gap to Framer |
+| 26/11/2026, 01:05 | [8b084ea1](https://github.com/manuelbalogun/portfolio-rebuild/commit/8b084ea101d19766738222a2a3c7befbea415b61) | Remove extra paragraph gap before nested article lists |
+| 26/11/2026, 00:59 | [6a34e858](https://github.com/manuelbalogun/portfolio-rebuild/commit/6a34e858a8f96c4423e4f606ed65531b25baca32) | Align article list markers with Framer copy-edge spacing |
+| 25/11/2026, 22:02 | [053b2ef3](https://github.com/manuelbalogun/portfolio-rebuild/commit/053b2ef339a3ca8bf4357e164e3694f39321b8a4) | Document Google Analytics G-66PM5J9TKV migration in maintenance record |
 | 25/11/2026, 22:00 | [27582825](https://github.com/manuelbalogun/portfolio-rebuild/commit/275828250d114df11875685b8fb7844904bc4363) | Add Google Analytics G-66PM5J9TKV tag to shared layout |
 | 25/11/2026, 21:43 | [e6688a51](https://github.com/manuelbalogun/portfolio-rebuild/commit/e6688a51d25e8ad869050481422132a7d32191c3) | Keep scrolling socials clipped when clicked |
 | 25/11/2026, 21:22 | [4b5771a7](https://github.com/manuelbalogun/portfolio-rebuild/commit/4b5771a75aaf538ab2c92d42e60c85736c9e06e3) | Add project history and maintenance record through custom domain cutover |
