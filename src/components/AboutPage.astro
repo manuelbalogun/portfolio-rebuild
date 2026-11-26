@@ -15,7 +15,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
       <ResponsiveImage class="about-portrait" image={portrait} sizes="(min-width: 1200px) 444px, (min-width: 810px) 345px, 90vw" alt="Ayodeji Balogun" width="561" height="561" fetchpriority="high" />
       <div class="about-bio">
         {bio.map(paragraph => <p data-framer-text="LEAww0nCS">
-          {paragraph.includes(wellnessLink) ? <>{paragraph.split(wellnessLink)[0]}<a data-framer-link="Gs1F4qtm8" href="https://naijafitfam.com">{wellnessLink}</a>{paragraph.split(wellnessLink)[1]}</> : paragraph}
+          {paragraph.includes(wellnessLink) ? <>{paragraph.split(wellnessLink)[0]}<a data-framer-link="Gs1F4qtm8" href="https://naijafitfam.com" target="_blank" rel="noopener noreferrer">{wellnessLink}</a>{paragraph.split(wellnessLink)[1]}</> : paragraph}
         </p>)}
       </div>
     </section>
