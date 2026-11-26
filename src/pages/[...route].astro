@@ -177,6 +177,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .detail-copy :global(h5) { margin:40px 0 24px; font:600 22px/1.4 "DM Sans",sans-serif; letter-spacing:-.03em; }
   .article-copy :global(ol),.article-copy :global(ul) { padding-inline-start:2ch; margin-block:20px 24px; }
   .article-copy :global(li > ol),.article-copy :global(li > ul) { margin-block:0; }
+  .article-copy :global(li > p:has(+ ol)),.article-copy :global(li > p:has(+ ul)) { margin-bottom:0; }
   .article-copy :global(ol ol) { list-style-type:lower-alpha; }
   /* Framer anchors markers to the copy edge rather than the browser marker gap. */
   .article-copy :global(li) { position:relative; list-style:""; }
