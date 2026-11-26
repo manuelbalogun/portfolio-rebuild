@@ -32,7 +32,7 @@ This is a reconstructed project history, not a complete transcript or a claim th
 | Framer editor project | https://framer.com/projects/Yzu7sEGGwQLVNvYOkk5v | Ayodeji Balogun &#124; Senior Product Designer |
 | Framer branch used | main | Production edits |
 | Latest Vercel source at this record | 290770dd1047dbe235d72f868295e818e9f77b81 | Matches spacing between items 7 and 8 in stakeholder article |
-| Latest observed Framer production publication | 9b5291d23 | Indents Document Everything subpoints in stakeholder article (following 73f2ce076 and 9217ee474) |
+| Latest observed Framer production publication | 2bef92f72 | Adds 24px vertical gap between items 7 and 8 in stakeholder article (following 9b5291d23, 73f2ce076, and 9217ee474) |
 | Framer publishing state checked for this record | Ready; custom domain disconnected, `.framer.app` reference active at Latest version | Checked 25 November 2026 during domain cutover |
 
 ### Public route inventory
@@ -862,15 +862,15 @@ Reviewed the deployed source for work-card reveal, reduced-motion handling and c
 
 ### 2026-11-26 — Match spacing between items 7 and 8 in Stakeholder article
 
-- **Platform:** Vercel (`src/data/cms/navigating-friction-with-stakeholders-as-a-designer.json`).
-- **Request:** Fix the missing vertical gap between item 7 (*Handle Conflicts Calmly*) and item 8 (*Document Everything*) in `/writing/navigating-friction-with-stakeholders-as-a-designer` so it matches the spacing between items 1 through 7.
-- **Previous behavior:** Items 1 through 6 were each separate `TextNumberedList` (`<ol start="N">`) blocks with `24px` bottom margin (`margin-block: 20px 24px`), while item 8 was a second `TextListItem` (`<li>`) inside item 7's `<ol start="7">`, leaving `0px` vertical separation after item 7's closing paragraph.
-- **Implemented behavior:** Split item 8 (*Document Everything* and its nested `a. Take Notes` / `b. Design Records` list) into its own `TextNumberedList` block with `"start": 8`, matching the `<ol start="N">` structure and `24px` vertical separation of items 1 through 7.
-- **Affected routes/components:** `/writing/navigating-friction-with-stakeholders-as-a-designer`.
-- **Verification performed:** Built all 16 routes locally (`astro build && node scripts/check-local-assets.mjs`), passing 478 local asset reference checks.
-- **Coverage not tested:** Framer editor copy (if the Framer reference copy is also updated separately).
-- **Publication/version/commit:** [290770dd](https://github.com/manuelbalogun/portfolio-rebuild/commit/290770dd1047dbe235d72f868295e818e9f77b81).
-- **Rollback reference:** Parent `c917b0d85407e154b83ff7cf245f9848aaa5df16`.
+- **Platform:** Both Vercel (`src/data/cms/navigating-friction-with-stakeholders-as-a-designer.json`) and Framer (`CustomCodeNode` `uMuKA1DQA`, `Stakeholder article · item 8 indentation`).
+- **Request:** Fix the missing vertical gap between item 7 (*Handle Conflicts Calmly*) and item 8 (*Document Everything*) in `/writing/navigating-friction-with-stakeholders-as-a-designer` on both Vercel and Framer so it matches the spacing between items 1 through 7.
+- **Previous behavior:** Items 1 through 6 were each separate `TextNumberedList` (`<ol start="N">`) blocks with `24px` vertical separation, while item 8 was a second `TextListItem` (`<li>`) inside item 7's `<ol start="7">`, leaving `0px` vertical separation after item 7's closing paragraph.
+- **Implemented behavior:** On Vercel, split item 8 (*Document Everything* and its nested `a. Take Notes` / `b. Design Records` list) into its own `TextNumberedList` block with `"start": 8`. On Framer, updated `CustomCodeNode` `uMuKA1DQA` (`Stakeholder article · item 8 indentation`) to add `html:has(link[rel="canonical"][href$="/writing/navigating-friction-with-stakeholders-as-a-designer"]) main ol[start="7"] > li + li { margin-block-start: 24px; }`.
+- **Affected routes/components:** `/writing/navigating-friction-with-stakeholders-as-a-designer` on both `https://ayodejibalogun.com` and `https://wondrous-perspective-211470.framer.app` / `https://madebydeji.framer.website`.
+- **Verification performed:** Built all 16 routes locally (`astro build && node scripts/check-local-assets.mjs`), passing 478 local asset reference checks, and verified live production HTML delivery of `<ol start="8">` on `https://ayodejibalogun.com/writing/navigating-friction-with-stakeholders-as-a-designer`. Verified live Framer delivery and full-page screenshot on `https://wondrous-perspective-211470.framer.app/writing/navigating-friction-with-stakeholders-as-a-designer`.
+- **Coverage not tested:** None for the targeted desktop/mobile list gap rule.
+- **Publication/version/commit:** Vercel commit [290770dd](https://github.com/manuelbalogun/portfolio-rebuild/commit/290770dd1047dbe235d72f868295e818e9f77b81); Framer production publication **2bef92f72**.
+- **Rollback reference:** Vercel parent `c917b0d85407e154b83ff7cf245f9848aaa5df16`; Framer prior publication `321c697d8`.
 - **Supersedes:** None.
 - **Remaining work:** None.
 
