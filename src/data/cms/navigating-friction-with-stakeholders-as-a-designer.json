@@ -998,7 +998,14 @@
               }
             ],
             "type": "TextListItem"
-          },
+          }
+        ],
+        "type": "TextNumberedList",
+        "start": 7
+      },
+      {
+        "__class": "TextNumberedList",
+        "children": [
           {
             "__class": "TextListItem",
             "children": [
@@ -1101,7 +1108,7 @@
           }
         ],
         "type": "TextNumberedList",
-        "start": 7
+        "start": 8
       },
       {
         "__class": "TextBlock",
