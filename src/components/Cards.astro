@@ -112,6 +112,7 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
   .recent-meta time { color:var(--token-cf7f1a36-59eb-4338-bfcc-22f5e0ac8819); }
   @media (810px <= width < 1200px) {
     .recent-cards img { height:240px; }
+    .recent-cards article:first-child { gap:20px; }
   }
   @media (width < 810px) {
     .related-project-card .card-image img,.related-project-card .card-image::after { aspect-ratio:1.60256; }
