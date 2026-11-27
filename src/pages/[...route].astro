@@ -178,6 +178,11 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .article-copy :global(ol),.article-copy :global(ul) { padding-inline-start:2ch; margin-block:20px 24px; }
   .article-copy :global(li > ol),.article-copy :global(li > ul) { margin-block:0; }
   .article-copy :global(li > p:has(+ ol)),.article-copy :global(li > p:has(+ ul)) { margin-bottom:0; }
+  /* Match Framer's 20px entry to each list without changing nested sublists. */
+  .article-copy :global(:is(p,h5,ol,ul):has(+ :is(ol,ul))) { margin-bottom:20px; }
+  .article-copy :global(li > ol + p),.article-copy :global(li > ul + p) { margin-top:24px; }
+  /* Keep the approved 24px separation of stakeholder items 7 and 8. */
+  .article-copy :global(ol[start="7"] + ol[start="8"]) { margin-top:24px; }
   .article-copy :global(ol ol) { list-style-type:lower-alpha; }
   /* Framer anchors markers to the copy edge rather than the browser marker gap. */
   .article-copy :global(li) { position:relative; list-style:""; }
@@ -236,6 +241,8 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     .article-detail .detail-content { gap:48px; }
     .article-quote { font-size:20px; }
     .article-quote :global(p + p) { margin-top:35px; }
+    .article-copy :global(p),.article-copy :global(h5),.article-copy :global(ol),.article-copy :global(ul) { margin-bottom:35px; }
+    .article-copy :global(li > ol + p),.article-copy :global(li > ul + p) { margin-top:35px; }
     .detail-copy :global(h5) { font-size:16px; }
     .project-detail .detail-copy :global(p) { margin-bottom:35px; }
     .project-detail .detail-copy :global(ul + p) { margin-top:35px; }
