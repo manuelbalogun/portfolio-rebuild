@@ -188,11 +188,11 @@ sync()
     transition-timing-function:linear(0,.262,.542,.721,.831,.897,.938,.962,.977,.986,.992,1);
   }
 }
-#phone-menu .header-row{flex:none;margin-block:0}
+#phone-menu .header-row{flex:none;height:50px;margin-block:20px 0}
 #phone-menu .logo{width:44px;height:44px}
 #phone-menu .phone-links,#phone-menu .phone-contact{width:auto;margin-inline:24px}
-#phone-menu .phone-links{margin-block:auto;text-align:center;position:relative;inset-block-start:-10px}
-#phone-menu .phone-links a{justify-content:center;padding-block:5px}
+#phone-menu .phone-links{margin-block:auto;text-align:center}
+#phone-menu .phone-links a{justify-content:center;padding-block:5px;min-height:clamp(58px,9dvh,82px)}
 #phone-menu .phone-links a > span{position:relative}
 #phone-menu .phone-links [aria-current=page]::before{content:none}
 #phone-menu .phone-links [aria-current=page] > span::before{content:'';position:absolute;inset-inline-end:calc(100% + 11px);top:50%;transform:translateY(-50%);width:9px;height:9px;background:currentColor}
