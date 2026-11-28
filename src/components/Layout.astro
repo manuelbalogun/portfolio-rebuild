@@ -295,15 +295,34 @@ sync()
 .home-heading-lines::before,.home-heading-lines::after,.home-heading-lines span::before,.home-heading-lines span::after{position:absolute;content:"";height:4px;border-radius:2px}
 .home-heading-lines::before{inset:0;background:var(--switch)}
 .home-heading-lines::after{right:0;width:40px;background:var(--fg)}
-.home-heading-lines span::before,.home-heading-lines span::after{right:0;width:20px;background:var(--fg)}
+.home-heading-lines span::before,.home-heading-lines span::after{right:0;top:0;width:20px;background:var(--fg)}
 @media (hover:hover){
   .home-section a:is(:hover,:focus-visible) .home-heading-lines::before{right:180px}
   .home-section a:is(:hover,:focus-visible) .home-heading-lines::after{right:40px;width:100px}
-  .home-section a:is(:hover,:focus-visible) .home-heading-lines span::before{transform:rotate(40deg);transform-origin:right center}
-  .home-section a:is(:hover,:focus-visible) .home-heading-lines span::after{transform:rotate(-40deg);transform-origin:right center}
+  .home-section a:is(:hover,:focus-visible) .home-heading-lines span::before,
+  .home-section a:is(:hover,:focus-visible) .home-heading-lines span::after{width:22px}
+  .home-section a:is(:hover,:focus-visible) .home-heading-lines span::before{transform:translateY(-6px) rotate(41deg)}
+  .home-section a:is(:hover,:focus-visible) .home-heading-lines span::after{transform:translateY(8px) rotate(-50deg)}
 }
 @media (prefers-reduced-motion:no-preference){
-  .home-heading-lines::before,.home-heading-lines::after,.home-heading-lines span::before,.home-heading-lines span::after{transition:right .25s,width .25s,transform .25s}
+  .home-heading-lines{
+    /* Framer's 400 ms spring with 0.2 bounce, sampled for CSS transitions. */
+    --separator-easing:linear(
+      0 0%, 0.0794 5%, 0.2485 10%, 0.4374 15%, 0.6092 20%, 0.7482 25%,
+      0.8516 30%, 0.923 35%, 0.9687 40%, 0.9954 45%, 1.0091 50%, 1.0144 55%,
+      1.015 60%, 1.0104 70%, 1.0051 80%, 1.0018 90%, 1 100%
+    );
+  }
+  .home-heading-lines::before,.home-heading-lines::after,.home-heading-lines span::before,.home-heading-lines span::after{
+    transition-property:right,width,transform;
+    transition-duration:400ms;
+    transition-timing-function:ease;
+  }
+  @supports (transition-timing-function:linear(0, 1)){
+    .home-heading-lines::before,.home-heading-lines::after,.home-heading-lines span::before,.home-heading-lines span::after{
+      transition-timing-function:var(--separator-easing);
+    }
+  }
 }
 .archive{padding-top:80px}
 .cards:has(.card-caption){gap:80px}
