@@ -82,7 +82,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     {item.work ? <>
       {sections.filter(k => f[k]).map(k => {
         const url=asset(f[k]);
-        if (k === 'Notion Embed') return <section><iframe title="BlishPay case study notes" src="https://jolly-nannyberry-4bd.notion.site/ebd//669d487f8c594779acf948289e21de44" height="600" loading="lazy"></iframe></section>
+        if (k === 'Notion Embed') return <section class="case-notes"><iframe title="BlishPay case study notes" src="https://jolly-nannyberry-4bd.notion.site/ebd//669d487f8c594779acf948289e21de44" height="600" loading="lazy"></iframe></section>
         if (k.startsWith('Content')) return <div class="detail-copy" data-framer-text="LEAww0nCS" style={{ "--project-list-gap": k === "Content 2" ? "12px" : k === "Content 5" ? "22px" : "16px" }} set:html={rich(f[k], 'Gs1F4qtm8')} />
         return url && (k.includes('Video') ? <div class:list={["detail-video", {"portrait-video":!k.startsWith('Desktop'), "android-video":k.includes('Android') }]}>
           <video src={url} muted loop playsinline preload="metadata" data-project-video></video>
@@ -150,6 +150,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   .article-detail .detail-intro > :is(time,p)[data-framer-text] { letter-spacing:-.03em; }
   .article-detail .detail-intro > p[data-framer-text] { color:var(--fg); }
   .detail-content { display:grid; gap:60px; }
+  .detail .case-notes { margin:0; }
   .detail-content img,.detail-content video { display:block; border-radius:8px; }
   .detail .detail-content .detail-hero { height:624px; object-fit:cover; }
   .article-detail.detail .detail-content .detail-hero { height:418px; }
@@ -228,13 +229,13 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   @media (810px <= width < 1200px) {
     .detail-copy :global(h5) { font-size:20px; }
     .project-detail.detail .detail-content .detail-hero { height:auto; margin-block:20px; }
+    .case-image-spaced { margin-block:20px 40px; }
+    .case-image-bottom-space { margin-bottom:20px; }
   }
   @media (width < 810px) {
     article.detail { padding-block:30px 80px; }
     .detail-intro { margin-bottom:25px; }
     .project-detail .detail-intro { margin-bottom:25px; }
-    .case-image-spaced { margin-block:20px 40px; }
-    .case-image-bottom-space { margin-bottom:20px; }
     .detail-content { gap:40px; }
     .detail .detail-content .detail-hero { height:auto; }
     .article-detail.detail .detail-content .detail-hero { height:200px; }
