@@ -110,14 +110,17 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   const videoObserver = new IntersectionObserver(entries => {
     for (const entry of entries) {
       const video = entry.target as HTMLVideoElement
-      if (entry.isIntersecting && videoMotion.matches) void video.play().catch(() => { video.controls = true })
-      else video.pause()
+      if (entry.isIntersecting && videoMotion.matches) {
+        // Playback can be blocked or interrupted by a pause as the video leaves view.
+        void video.play().catch(() => {})
+      } else {
+        video.pause()
+      }
     }
   }, {threshold:0.25})
   const syncVideoMotion = () => {
     videoObserver.disconnect()
     for (const video of videos) {
-      video.controls = !videoMotion.matches
       if (videoMotion.matches) videoObserver.observe(video)
       else video.pause()
     }
