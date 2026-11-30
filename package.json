@@ -2,7 +2,7 @@
   "name": "ayodeji-balogun-portfolio",
   "private": true,
   "type": "module",
-  "scripts": {"dev":"astro dev","build":"astro build && node scripts/check-local-assets.mjs","preview":"astro preview","check:assets":"node scripts/check-local-assets.mjs"},
+  "scripts": {"dev":"astro dev","build":"node scripts/build.mjs && node scripts/check-local-assets.mjs","preview":"astro preview","check:assets":"node scripts/check-local-assets.mjs"},
   "dependencies": {"astro":"5.18.0"}
 }
 
