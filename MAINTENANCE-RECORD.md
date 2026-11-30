@@ -1,9 +1,9 @@
 # Ayodeji Balogun Portfolio — Project History and Maintenance Record
 
 **Record created:** 22 November 2026  
-**Last updated:** 26 November 2026 — Stakeholder article item 7–8 spacing parity  
+**Last updated:** 30 November 2026 — Mobile project card descriptions set to 100% width with 3-line clamp and 12-hour parity check automation configured  
 **Timezone for dates and times:** Africa/Lagos (UTC+1)  
-**Coverage:** Initial Framer connection on 13 November 2026 through the latest confirmed change on 26 November 2026  
+**Coverage:** Initial Framer connection on 13 November 2026 through the latest confirmed change on 30 November 2026  
 **Owner:** Ayodeji Balogun  
 **Purpose:** A durable reference for the work, decisions, implementation history, verification, rollback options, and unfinished items.
 
@@ -31,7 +31,7 @@ This is a reconstructed project history, not a complete transcript or a claim th
 | GitHub repository | https://github.com/manuelbalogun/portfolio-rebuild | Versioned Vercel source and implementation history |
 | Framer editor project | https://framer.com/projects/Yzu7sEGGwQLVNvYOkk5v | Ayodeji Balogun &#124; Senior Product Designer |
 | Framer branch used | main | Production edits |
-| Latest Vercel source at this record | 290770dd1047dbe235d72f868295e818e9f77b81 | Matches spacing between items 7 and 8 in stakeholder article |
+| Latest Vercel source at this record | efa2a9c8b2afd442d617fbe637f13431fe03880e | Fills mobile project card descriptions to 100% width with 3-line clamp |
 | Latest observed Framer production publication | 2bef92f72 | Adds 24px vertical gap between items 7 and 8 in stakeholder article (following 9b5291d23, 73f2ce076, and 9217ee474) |
 | Framer publishing state checked for this record | Ready; custom domain disconnected, `.framer.app` reference active at Latest version | Checked 25 November 2026 during domain cutover |
 
@@ -195,7 +195,7 @@ Relevant recorded values include:
 | Desktop Read Next | Recorded target 928 × 580 CSS px |
 | Tablet Read Next | Recorded target 730 × 456.25 CSS px |
 | Project image/card corners | 8px in the later parity fixes |
-| Phone archive description | At most 15 words or three lines |
+| Phone archive description | 100% container width (`text-wrap: wrap`) using full description, clamped at 3 lines (`-webkit-line-clamp: 3`) — supersedes earlier 15-word pre-truncated string |
 | Tablet archive description | Full description |
 
 These are reference values from the relevant fixes. Responsive container width and the current published Framer layout still determine the actual rendered size.
@@ -874,12 +874,49 @@ Reviewed the deployed source for work-card reveal, reduced-motion handling and c
 - **Supersedes:** None.
 - **Remaining work:** None.
 
+### 2026-11-26 to 2026-11-29 — Responsive spacing, article rhythm, sticky header, and case-study video refinements
+
+- **Platform:** Vercel (`src/components/AboutPage.astro`, `src/components/Cards.astro`, `src/components/Layout.astro`, `src/pages/[...route].astro`).
+- **Implemented behavior:**
+  - **About & Tablet Spacing (`76936547`, `2e9b4383`, `41df37ed`):** Matched tablet About section gap after testimonials, matched About tablet footer height to Framer, and configured the About `naijafitfam.com` wellness link to open in a new tab (`target="_blank" rel="noopener noreferrer"`).
+  - **Writing & Recent Posts (`e570e99d`, `f0ed34d5`, `b2d4ceac`, `7c6f51b0`):** Applied the Read Next link style (`Gs1F4qtm8`) to `VIEW ALL POSTS`, matched tablet article list widths and date alignment to Framer, matched article paragraph and list rhythm across breakpoints (including `35px` phone paragraph/list rhythm), and matched the first Recent Posts card spacing on tablet.
+  - **Navigation, Home Separator & Case-Study Media (`aa9d4687`, `d84b5a39`, `d9e761c1`, `45d98f58`, `78999d31`):** Matched case-study media spacing at tablet and phone breakpoints, matched phone menu header flow and minimum link row height, matched Home `WORK` / `WRITING` separator arrow motion to Framer, removed the `30px` body top inset and set sticky navigation height to `80px`, and kept case-study walkthrough videos free of native browser controls (`controls` attribute removed even when autoplay is paused or reduced motion is active).
+- **Publication/commits:** [76936547](https://github.com/manuelbalogun/portfolio-rebuild/commit/769365479a4e74b86ed2aa32df04cd2677ca0f9e) through [78999d31](https://github.com/manuelbalogun/portfolio-rebuild/commit/78999d31a3dddffc43a5bbfe4a9039bcb91d2593).
+
+### 2026-11-30 — Mobile project card descriptions set to 100% width and 3-line clamp
+
+- **Platform:** Vercel (`src/components/Cards.astro`, `src/components/Layout.astro`).
+- **Request:** Change mobile project descriptions under the title on archive pages/sections (Home, Work, Read Next) to fill 100% of the container width and stop after 3 lines, replacing the earlier 15-word pre-truncated format.
+- **Previous behavior:** `Cards.astro` rendered two `<p>` elements—`<p class="long">` (`Archive Description Full`, shown on desktop/tablet) and `<p class="short">` (`Archive Description`, pre-truncated at 15 words in the CMS and shown on mobile `< 810px`). Additionally, `.card-caption p { text-wrap: balance }` in `Layout.astro` was declared after the mobile `@media (width < 810px) { .card-caption p { text-wrap: pretty } }` rule, causing mobile lines to balance narrower than 100% container width and stop after 15 words (~2 lines).
+- **Implemented behavior:** Updated `Cards.astro` to render `f['Archive Description Full']` across all viewports and updated `@media (max-width: 809px)` in `Layout.astro` so `.card-caption p` uses `width: 100%; max-width: 100%; text-wrap: wrap; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden`.
+- **Affected routes/components:** `/`, `/work`, and Read Next cards on `/work/better`, `/work/fanndrop-wallet`, `/work/blish-pay`, `/work/fanndrop-create`, and `/work/upace`.
+- **Verification performed:** Built all 16 routes locally (`astro build && node scripts/check-local-assets.mjs`), passing 478 local asset reference checks.
+- **Coverage not tested:** Framer editor copy (if the Framer CMS `Archive Description` field is also updated separately).
+- **Publication/version/commit:** [efa2a9c8](https://github.com/manuelbalogun/portfolio-rebuild/commit/efa2a9c8b2afd442d617fbe637f13431fe03880e).
+- **Rollback reference:** Parent `78999d31a3dddffc43a5bbfe4a9039bcb91d2593`.
+- **Supersedes:** The earlier 15-word phone truncation rule (`Archive Description` `.short` paragraph and mobile `text-wrap: balance`/`pretty`).
+- **Remaining work:** If desired, reconnect Framer MCP and copy `Archive Description Full` into `Archive Description` (or bind Mobile project card descriptions to `Archive Description Full` with `textWrap: "wrap"` and `textTruncation: 3`) in Framer so the Framer reference matches this deliberate override.
+
 ## Appendix A. Available Vercel commit history
 
 This appendix is generated from the repository’s returned commit list. Dates below are converted to Africa/Lagos. Commit subjects are retained verbatim. These are implementation records; they do not independently certify full visual or interaction parity.
 
 | Lagos date/time | Commit | Recorded change |
 | --- | --- | --- |
+| 30/11/2026, 15:37 | [efa2a9c8](https://github.com/manuelbalogun/portfolio-rebuild/commit/efa2a9c8b2afd442d617fbe637f13431fe03880e) | Fill mobile project card descriptions to 100% width with 3-line clamp |
+| 29/11/2026, 04:30 | [78999d31](https://github.com/manuelbalogun/portfolio-rebuild/commit/78999d31a3dddffc43a5bbfe4a9039bcb91d2593) | Keep case study videos free of native controls |
+| 29/11/2026, 04:14 | [45d98f58](https://github.com/manuelbalogun/portfolio-rebuild/commit/45d98f580fb51ac979d709154ea9e3faa35bb327) | Remove top inset and set sticky navigation to 80px |
+| 28/11/2026, 15:20 | [d9e761c1](https://github.com/manuelbalogun/portfolio-rebuild/commit/d9e761c15c77e9874b1d1c1c195e4f327fa0723e) | Match home separator motion to Framer |
+| 28/11/2026, 12:40 | [d84b5a39](https://github.com/manuelbalogun/portfolio-rebuild/commit/d84b5a39c4d931f7e990b2c7473c034a37c06ca8) | Match phone menu header flow and minimum link row height |
+| 28/11/2026, 01:00 | [aa9d4687](https://github.com/manuelbalogun/portfolio-rebuild/commit/aa9d4687aeab401409b5fdb2be397f966636205f) | Match case-study media spacing at tablet and phone breakpoints |
+| 27/11/2026, 12:30 | [7c6f51b0](https://github.com/manuelbalogun/portfolio-rebuild/commit/7c6f51b06d1fa5b1b1791105c0363cdaef0f69a6) | Match first Recent Posts card spacing on tablet |
+| 27/11/2026, 12:23 | [b2d4ceac](https://github.com/manuelbalogun/portfolio-rebuild/commit/b2d4ceac6cd0382f92ac6e16ef6671171e9e359c) | Match article paragraph and list rhythm across breakpoints |
+| 27/11/2026, 00:26 | [f0ed34d5](https://github.com/manuelbalogun/portfolio-rebuild/commit/f0ed34d5087d3401dcb7dee5f254a7ef7c800fa5) | Match tablet article list widths and date alignment to Framer |
+| 26/11/2026, 23:22 | [41df37ed](https://github.com/manuelbalogun/portfolio-rebuild/commit/41df37ed8c69d266c31a353867f9ec8bc464f41b) | Open the About wellness link in a new tab |
+| 26/11/2026, 23:07 | [e570e99d](https://github.com/manuelbalogun/portfolio-rebuild/commit/e570e99df6d760d1868d4e3ea67608ea9301fab9) | Use the Read Next link style for View all posts |
+| 26/11/2026, 12:28 | [2e9b4383](https://github.com/manuelbalogun/portfolio-rebuild/commit/2e9b4383b09c9dbeaf41827d23331c6110a19bcf) | Match About tablet footer height to Framer |
+| 26/11/2026, 12:22 | [76936547](https://github.com/manuelbalogun/portfolio-rebuild/commit/769365479a4e74b86ed2aa32df04cd2677ca0f9e) | Match tablet About section gap after testimonials |
+| 26/11/2026, 04:01 | [b5ca5a4a](https://github.com/manuelbalogun/portfolio-rebuild/commit/b5ca5a4a3f5ce5c1e1650b608804dc36db9db64f) | Record Framer publication 2bef92f72 for stakeholder article item 7-8 spacing |
 | 26/11/2026, 03:35 | [290770dd](https://github.com/manuelbalogun/portfolio-rebuild/commit/290770dd1047dbe235d72f868295e818e9f77b81) | Match spacing between items 7 and 8 in stakeholder article |
 | 26/11/2026, 01:13 | [c917b0d8](https://github.com/manuelbalogun/portfolio-rebuild/commit/c917b0d85407e154b83ff7cf245f9848aaa5df16) | Match tablet testimonial heading gap to Framer |
 | 26/11/2026, 01:05 | [8b084ea1](https://github.com/manuelbalogun/portfolio-rebuild/commit/8b084ea101d19766738222a2a3c7befbea415b61) | Remove extra paragraph gap before nested article lists |
