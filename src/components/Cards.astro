@@ -27,7 +27,7 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
   </a>
   <div class="card-caption">
     <a data-framer-text="ynp2uU0R9" data-framer-link="n8cnDcXiJ" href={`/${kind}/${f.Slug}`} tabindex="-1">{f['Project Title'] ?? f.Title}</a>
-    {f['Archive Description Full'] && <><p class="long" data-framer-text="fdHdD5Rmf">{f['Archive Description Full']}</p><p class="short" data-framer-text="fdHdD5Rmf">{f['Archive Description']}</p></>}
+    {f['Archive Description Full'] && <p data-framer-text="fdHdD5Rmf">{f['Archive Description Full']}</p>}
   </div>
 </article>)}
 </div>}
