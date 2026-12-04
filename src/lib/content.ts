@@ -1,6 +1,6 @@
 type Item = { id: string; work: boolean; fields: Record<string, any> }
 const entries = Object.values(import.meta.glob<Item>('../data/cms/*.json', { eager: true, import: 'default' }))
-const ordered = ['better','fanndrop-wallet','blish-pay','fanndrop-create','upace']
+const ordered = ['blish-pay','fanndrop-wallet','fanndrop-create','better','upace']
 const localAssets = new Set(Object.keys(import.meta.glob('../../public/media/*')).map(path => path.split('/').pop()))
 const responsiveAssets = new Set(Object.keys(import.meta.glob('../../public/media/responsive/*')).map(path => path.split('/').pop()))
 export const work = entries.filter(x => x.work).sort((a,b) => ordered.indexOf(a.fields.Slug) - ordered.indexOf(b.fields.Slug))
