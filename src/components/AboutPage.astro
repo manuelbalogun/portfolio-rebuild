@@ -126,12 +126,19 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
     transition:transform 320ms cubic-bezier(.22,1,.36,1), box-shadow 320ms ease;
   }
   :global([data-theme="dark"]) .about-polaroid {
+    background-color:#1f1e1c;
+    background-image:
+      linear-gradient(155deg, rgba(255,255,255,.06), rgba(0,0,0,.18)),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
     box-shadow:
-      0 2px 4px rgba(0,0,0,.4),
-      0 14px 32px rgba(0,0,0,.52),
-      0 28px 54px -12px rgba(0,0,0,.68),
-      inset 0 0 0 1px rgba(255,255,255,.14);
+      0 2px 4px rgba(0,0,0,.45),
+      0 14px 32px rgba(0,0,0,.55),
+      0 28px 54px -12px rgba(0,0,0,.7),
+      inset 0 0 0 1px rgba(255,255,255,.09);
   }
+  :global([data-theme="dark"]) .polaroid-photo { background:#2a2927; }
+  :global([data-theme="dark"]) .polaroid-photo :global(img) { filter:brightness(.9) contrast(1.03); }
+  :global([data-theme="dark"]) .polaroid-caption { color:rgba(240,240,240,.72); }
   @media (hover: hover) and (pointer: fine) {
     .about-polaroid:hover { transform:rotate(0deg) translateY(-3px); }
   }
