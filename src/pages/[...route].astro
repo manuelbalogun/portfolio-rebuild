@@ -61,8 +61,8 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
         <a class="hero-btn hero-btn-secondary" href="/about">More about me</a>
       </div>
     </section>
-    <section class="home-section" id="selected-work"><h2 data-framer-text="ZEoQfvVE0"><a href="/work">Work<span class="home-heading-lines" aria-hidden="true"><span></span></span></a></h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} /></section>
-    <section class="home-section"><h2 data-framer-text="ZEoQfvVE0"><a href="/writing">Writing<span class="home-heading-lines" aria-hidden="true"><span></span></span></a></h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
+    <section class="home-section" id="selected-work"><h2 data-framer-text="ZEoQfvVE0"><a href="/work">Selected work</a></h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} /></section>
+    <section class="home-section"><h2 data-framer-text="ZEoQfvVE0"><a href="/writing">Writing</a></h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
   </>}
   {(route === '/work' || route === '/writing') && <>
     <div class="archive"><h1 class="visually-hidden">{title}</h1>
