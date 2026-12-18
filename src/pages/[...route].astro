@@ -39,21 +39,27 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
 ---
 <Layout title={browserTitle || undefined} description={browserDescription} socialImage={socialImage}>
   {route === '/' && <>
-    <section class="home-hero">
-      <p class="hero-eyebrow" data-framer-text="eOtSdnPmc">{page.texts[0].text}</p>
-      <div class="hero-name">
-        <h1 data-framer-text="b15kavnK2" aria-label={`${page.texts[1].text} ${page.texts[2].text}`}>
-          <span class="hero-first-name" aria-hidden="true">
-            {Array.from(page.texts[1].text, (letter, index) => (
-              <span class="hero-name-letter" style={{ '--letter-index': index }}>{letter}</span>
-            ))}
-          </span>
-          <span class="hero-last-name" aria-hidden="true">{page.texts[2].text}</span>
-        </h1>
-        {portrait && <ResponsiveImage data-portrait-parallax image={pages.find(p => p.path === '/about')?.images[0]?.[1]} sizes="(max-width: 809.98px) 75px, 132px" alt="Ayodeji Balogun" width="132" height="210" fetchpriority="high" />}
+    <section class="home-hero" aria-label="Introduction">
+      <div class="hero-identity">
+        {portrait && (
+          <div class="hero-avatar">
+            <ResponsiveImage image={pages.find(p => p.path === '/about')?.images[0]?.[1]} sizes="48px" alt="Ayodeji Balogun" width="48" height="48" fetchpriority="high" />
+            <span class="hero-status-dot" aria-hidden="true"></span>
+          </div>
+        )}
+        <div class="hero-meta">
+          <div class="hero-author">Ayodeji Balogun</div>
+          <div class="hero-role">Senior Product Designer · Lagos</div>
+        </div>
       </div>
-      <p class="hero-summary" data-framer-text="JbPvkoGVY">{page.texts[3].text}</p>
-      <a class="hero-scroll" data-framer-text="eOtSdnPmc" href="#selected-work">{page.texts[4].text}</a>
+      <h1 class="hero-headline">Building digital experiences people love — with craft and speed.</h1>
+      <p class="hero-bio">
+        For over 8 years I've designed web and mobile products across fintech, healthcare, and education—combining systems thinking with agile AI workflows to ship work that feels effortless. Away from the screen, I'm building <a class="hero-inline-link" href="https://naijafitfam.com" target="_blank" rel="noopener noreferrer">naijafitfam.com</a>.
+      </p>
+      <div class="hero-actions">
+        <a class="hero-btn hero-btn-primary" href="/work">See my work</a>
+        <a class="hero-btn hero-btn-secondary" href="/about">More about me</a>
+      </div>
     </section>
     <section class="home-section" id="selected-work"><h2 data-framer-text="xocPJXmc6"><a href="/work">WORK<span class="home-heading-lines" aria-hidden="true"><span></span></span></a></h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} /></section>
     <section class="home-section"><h2 data-framer-text="xocPJXmc6"><a href="/writing">WRITING<span class="home-heading-lines" aria-hidden="true"><span></span></span></a></h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
