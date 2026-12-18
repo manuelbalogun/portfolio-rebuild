@@ -2,9 +2,8 @@
 import content from '../data/about.json'
 import ProgramGrid from './ProgramGrid.astro'
 import { imageSources } from '../lib/content'
-import ResponsiveImage from './ResponsiveImage.astro'
 
-const { heading, bio, closing, sections, portrait, reviews, skills } = content
+const { heading, bio, closing, sections, reviews, skills } = content
 const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
 ---
 <div class="about-page">
@@ -12,7 +11,13 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
 
   <div class="about-sections">
     <section class="about-intro" aria-label="Biography">
-      <ResponsiveImage class="about-portrait" image={portrait} sizes="(min-width: 1200px) 444px, (min-width: 810px) 345px, 90vw" alt="Ayodeji Balogun" width="561" height="561" fetchpriority="high" />
+      <figure class="about-polaroid">
+        <span class="polaroid-tape" aria-hidden="true"></span>
+        <div class="polaroid-photo">
+          <img src="/media/about-portrait-polaroid.jpg" alt="Ayodeji Balogun" width="650" height="651" fetchpriority="high" />
+        </div>
+        <figcaption class="polaroid-caption">deji · lagos</figcaption>
+      </figure>
       <div class="about-bio">
         {bio.map(paragraph => <p data-framer-text="LEAww0nCS">
           {paragraph.includes(wellnessLink) ? <>{paragraph.split(wellnessLink)[0]}<a data-framer-link="Gs1F4qtm8" href="https://naijafitfam.com" target="_blank" rel="noopener noreferrer">{wellnessLink}</a>{paragraph.split(wellnessLink)[1]}</> : paragraph}
@@ -100,7 +105,76 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   .about-sections,.about-bio,.about-block { display:grid; }
   .about-sections { gap:80px; }
   .about-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; align-items:start; }
-  .about-portrait { display:block; width:100%; height:460px; object-fit:cover; border-radius:16px; }
+  .about-polaroid {
+    position:relative;
+    margin:14px 0 0;
+    padding:20px 20px 22px;
+    width:100%;
+    background-color:#f4f1ea;
+    background-image:
+      linear-gradient(155deg, rgba(255,255,255,.5), rgba(212,202,184,.24)),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.09'/%3E%3C/svg%3E");
+    border-radius:2px;
+    box-shadow:
+      0 1px 2px rgba(0,0,0,.08),
+      0 10px 22px rgba(0,0,0,.11),
+      0 24px 44px -14px rgba(0,0,0,.16),
+      inset 0 0 0 1px rgba(140,130,110,.22);
+    transform:rotate(-1deg);
+    transition:transform 320ms cubic-bezier(.22,1,.36,1), box-shadow 320ms ease;
+  }
+  :global([data-theme="dark"]) .about-polaroid {
+    box-shadow:
+      0 2px 4px rgba(0,0,0,.4),
+      0 14px 32px rgba(0,0,0,.52),
+      0 28px 54px -12px rgba(0,0,0,.68),
+      inset 0 0 0 1px rgba(255,255,255,.14);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .about-polaroid:hover { transform:rotate(0deg) translateY(-3px); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .about-polaroid { transition:none; }
+    .about-polaroid:hover { transform:rotate(-1deg); }
+  }
+  .polaroid-tape {
+    position:absolute;
+    top:-15px;
+    left:50%;
+    width:124px;
+    height:34px;
+    transform:translateX(-50%) rotate(-1.5deg);
+    z-index:2;
+    pointer-events:none;
+    filter:drop-shadow(0 2px 3px rgba(0,0,0,.14));
+  }
+  .polaroid-tape::before {
+    content:"";
+    display:block;
+    width:100%;
+    height:100%;
+    background:linear-gradient(180deg, rgba(242,237,223,.86), rgba(231,224,205,.82));
+    clip-path:polygon(0% 4%, 3% 0%, 100% 2%, 98% 18%, 100% 35%, 97% 52%, 100% 70%, 98% 86%, 100% 100%, 2% 98%, 0% 82%, 3% 65%, 0% 48%, 2% 30%, 0% 16%);
+  }
+  .polaroid-photo {
+    position:relative;
+    width:100%;
+    aspect-ratio:1 / 1;
+    overflow:hidden;
+    background:#1e1c1a;
+    box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);
+  }
+  .polaroid-photo img { display:block; width:100%; height:100%; object-fit:cover; }
+  .polaroid-caption {
+    padding:26px 4px 8px;
+    text-align:center;
+    font-family:"Courier New",Courier,ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:19px;
+    font-weight:500;
+    letter-spacing:.08em;
+    color:#2f2d2a;
+    line-height:1.2;
+  }
   .about-bio { gap:36px; }
   .about-bio p,.about-philosophy,.about-block h2 { margin:0; color:var(--fg); }
   .about-block { gap:28px; min-width:0; }
@@ -163,7 +237,8 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
     :global(.page-content:has(> .about-page)) { width:min(100%,730px); }
     .about-sections { gap:0; }
     .about-intro { gap:28px; }
-    .about-portrait { height:450px; }
+    .about-polaroid { padding:16px 16px 18px; }
+    .polaroid-caption { padding:22px 4px 6px; font-size:17px; }
     .about-philosophy,.reviews,.listening { margin-block-start:60px; }
     .capabilities { margin-block-start:60px; }
     :global(body:has(.about-page) > .social-ticker) { height:200px; }
@@ -176,7 +251,8 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
     .about-page { padding-block:50px 100px; }
     .about-sections { gap:36px; }
     .about-intro { grid-template-columns:1fr; gap:40px; }
-    .about-portrait { height:443px; }
+    .about-polaroid { max-width:380px; margin-inline:auto; padding:16px 16px 18px; }
+    .polaroid-caption { padding:22px 4px 6px; font-size:17px; }
     .about-philosophy { margin-block-start:24px; }
     .reviews { padding-block-start:24px; }
     .capabilities { padding-block:28px 24px; gap:32px; }
