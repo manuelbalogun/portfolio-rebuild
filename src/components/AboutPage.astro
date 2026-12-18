@@ -2,8 +2,9 @@
 import content from '../data/about.json'
 import ProgramGrid from './ProgramGrid.astro'
 import { imageSources } from '../lib/content'
+import ResponsiveImage from './ResponsiveImage.astro'
 
-const { heading, bio, closing, sections, reviews, skills } = content
+const { heading, bio, closing, sections, portrait, reviews, skills } = content
 const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
 ---
 <div class="about-page">
@@ -12,9 +13,8 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   <div class="about-sections">
     <section class="about-intro" aria-label="Biography">
       <figure class="about-polaroid">
-        <span class="polaroid-tape" aria-hidden="true"></span>
         <div class="polaroid-photo">
-          <img src="/media/about-portrait-polaroid.jpg" alt="Ayodeji Balogun" width="650" height="651" fetchpriority="high" />
+          <ResponsiveImage image={portrait} sizes="(min-width: 1200px) 404px, (min-width: 810px) 313px, 85vw" alt="Ayodeji Balogun" width="561" height="561" fetchpriority="high" />
         </div>
         <figcaption class="polaroid-caption">deji · lagos</figcaption>
       </figure>
@@ -107,7 +107,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   .about-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; align-items:start; }
   .about-polaroid {
     position:relative;
-    margin:14px 0 0;
+    margin:0;
     padding:20px 20px 22px;
     width:100%;
     background-color:#f4f1ea;
@@ -137,25 +137,6 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
     .about-polaroid { transition:none; }
     .about-polaroid:hover { transform:rotate(-1deg); }
   }
-  .polaroid-tape {
-    position:absolute;
-    top:-15px;
-    left:50%;
-    width:124px;
-    height:34px;
-    transform:translateX(-50%) rotate(-1.5deg);
-    z-index:2;
-    pointer-events:none;
-    filter:drop-shadow(0 2px 3px rgba(0,0,0,.14));
-  }
-  .polaroid-tape::before {
-    content:"";
-    display:block;
-    width:100%;
-    height:100%;
-    background:linear-gradient(180deg, rgba(242,237,223,.86), rgba(231,224,205,.82));
-    clip-path:polygon(0% 4%, 3% 0%, 100% 2%, 98% 18%, 100% 35%, 97% 52%, 100% 70%, 98% 86%, 100% 100%, 2% 98%, 0% 82%, 3% 65%, 0% 48%, 2% 30%, 0% 16%);
-  }
   .polaroid-photo {
     position:relative;
     width:100%;
@@ -164,7 +145,8 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
     background:#1e1c1a;
     box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);
   }
-  .polaroid-photo img { display:block; width:100%; height:100%; object-fit:cover; }
+  .polaroid-photo :global(picture),
+  .polaroid-photo :global(img) { display:block; width:100%; height:100%; object-fit:cover; }
   .polaroid-caption {
     padding:26px 4px 8px;
     text-align:center;
