@@ -1,9 +1,9 @@
 # Ayodeji Balogun Portfolio — Project History and Maintenance Record
 
 **Record created:** 22 November 2026  
-**Last updated:** 30 November 2026 — Mobile project card descriptions set to 100% width with 3-line clamp and 12-hour parity check automation configured  
+**Last updated:** 18 December 2026 — Clean Editorial homepage hero, theme-responsive About Polaroid, uniform theme toggle & mobile header polish, project reorder, public Spotify embed, and daily Vercel Cron parity check  
 **Timezone for dates and times:** Africa/Lagos (UTC+1)  
-**Coverage:** Initial Framer connection on 13 November 2026 through the latest confirmed change on 30 November 2026  
+**Coverage:** Initial Framer connection on 13 November 2026 through the latest confirmed change on 18 December 2026  
 **Owner:** Ayodeji Balogun  
 **Purpose:** A durable reference for the work, decisions, implementation history, verification, rollback options, and unfinished items.
 
@@ -31,8 +31,9 @@ This is a reconstructed project history, not a complete transcript or a claim th
 | GitHub repository | https://github.com/manuelbalogun/portfolio-rebuild | Versioned Vercel source and implementation history |
 | Framer editor project | https://framer.com/projects/Yzu7sEGGwQLVNvYOkk5v | Ayodeji Balogun &#124; Senior Product Designer |
 | Framer branch used | main | Production edits |
-| Latest Vercel source at this record | efa2a9c8b2afd442d617fbe637f13431fe03880e | Fills mobile project card descriptions to 100% width with 3-line clamp |
-| Latest observed Framer production publication | 2bef92f72 | Adds 24px vertical gap between items 7 and 8 in stakeholder article (following 9b5291d23, 73f2ce076, and 9217ee474) |
+| Latest Vercel source at this record | d54a70fd923c2dff7846a395f1e6408e88f818bb | Makes About Polaroid theme-responsive with matte charcoal Black Frame in dark mode (following Clean Editorial hero, header/toggle polish, project reorder, and Vercel Cron parity check) |
+| Latest observed Framer production publication | 6fc92a4c4 | Reduces homepage parallax portrait by 25% desktop/tablet and 15% mobile (following `0d586ca2f` mobile card descriptions, `808f89f24` public Spotify playlist, and `b658f8ddf` project reorder + cyclic Read Next) |
+| Automated cloud parity monitor | https://ayodejibalogun.com/api/parity-check (`vercel.json`) | Daily Vercel Cron (`0 8 * * *` UTC / 9:00 AM Africa/Lagos) checking 17 live invariants and alerting `manuelbalogun@gmail.com` via Web3Forms on failure |
 | Framer publishing state checked for this record | Ready; custom domain disconnected, `.framer.app` reference active at Latest version | Checked 25 November 2026 during domain cutover |
 
 ### Public route inventory
@@ -54,8 +55,13 @@ Framer also contains an Education page that was outside the public audit scope b
 ## 3. Standing decisions and operating rules
 
 1. **Publish after verified edits unless the user explicitly says “draft only.”** The user later reinforced this as: “Always publish the website whenever disparities are fixed.”
-2. **Treat published Framer as the design reference for parity work.** Preserve later deliberate differences and explicit corrections. In particular, the final full-color Vercel Read Next title instruction must not be reverted just to reproduce an older muted Framer state.
-3. **Audit on a 12-hour cadence.** The user changed the initial daily idea to twice-daily blocks and pre-authorized each scheduled trigger to begin, make clear in-scope fixes, verify, and publish.
+2. **Treat published Framer as the design reference for parity work, while preserving settled deliberate Vercel overrides.** Do not revert explicit Vercel-only evolutions back to older Framer states:
+   - Full-color default Read Next titles.
+   - **Clean Editorial homepage hero (18 Dec 2026):** Compact `48×48` avatar with pulsing green availability dot, DM Sans positioning headline (`clamp(24px, 3.52vw, 37px)`, `-0.05em`), single-paragraph bio with inline green FannDrop SVG pill (`/work/fanndrop-wallet`) + `Gs1F4qtm8` links to Naija Fitfam and Better, and two compact Framer-proportioned CTAs (`See my work` → `/work`, `More about me` → `/about`).
+   - **Homepage section headings (18 Dec 2026):** `Selected work` and `Writing` using the responsive `ZEoQfvVE0` token (`22px` desktop → `20px` tablet → `16px` mobile), without the `.home-heading-lines` line/arrow animation, with `40px` desktop/tablet and `24px` mobile bottom margin.
+   - **Header & theme toggle (18 Dec 2026):** Uniform `38×20px` high-contrast sliding pill (`16×16px` `var(--fg)` knob, `18px` slide) across all breakpoints and open mobile menu; on mobile (`≤ 809px`), D-logo sits left, menu icon sits right, theme toggle sits `12px` left of menu icon, and the D-logo stays locked in place when opening the menu.
+   - **Theme-responsive `/about` Polaroid (18 Dec 2026):** Cooler grey studio portrait inside a tactile `-1deg` tilted CSS Polaroid (straightens on hover) with `deji · lagos` typewriter caption, no tape, flush with `.about-bio` height on desktop/tablet (`1:1` on mobile), warm cream stock (`#f4f1ea`) in Light mode and matte charcoal Black Frame (`#1f1e1c`) in Dark mode.
+3. **Automated parity monitoring.** Daily cloud parity checks run via Vercel Cron (`/api/parity-check` at `0 8 * * *` UTC / 9:00 AM `Africa/Lagos`), replacing GitHub Actions (blocked by a GitHub account billing lock) and complementing the local 12-hour Antigravity automation sidecar. Clear in-scope parity fixes remain pre-authorized to verify and publish.
 4. **Ask only for a genuine missing decision or separate permission.** Routine reversible implementation choices within the authorized work should proceed.
 5. **Verify production after publishing.** A local build, pushed commit, preview, or deployment status alone is not the same as checking the public result.
 6. **Do not count untested states as passing.** Record inaccessible routes, missing browser capabilities, uncertain animation timings, and incomplete reduced-motion/keyboard coverage.
@@ -615,7 +621,7 @@ Retain the GLB, matching viewer, comparison, scorecard, and hashes together. A v
 | Full timed-motion matrix | Incomplete; compare intermediate entry/exit frames and input timing |
 | Reduced-motion coverage | Whole-site coverage incomplete; targeted Home/Work reveal checks passed locally at 1440, 1024 and 390px, including preference changes |
 | Full keyboard/touch state matrix | Some targeted checks passed; complete coverage is not established |
-| Unattended scheduled execution | User authorized it; this document does not independently verify the scheduler/runtime end to end |
+| Unattended scheduled execution | Active in cloud via Vercel Cron (`https://ayodejibalogun.com/api/parity-check`, daily `0 8 * * *` UTC / 9:00 AM Lagos, verified `HTTP 200`, 17/17 checks passing in `347ms`), with Web3Forms email alerts on failure; local 12-hour Antigravity automation sidecar also configured |
 | 3D 98% target | Not verified as reached; resume only with an available editing environment and measurable evidence |
 | 3D live-site integration | Not established as completed |
 | CMS and repository drift | Re-read live/editor/source state; preserve user edits |
@@ -897,12 +903,119 @@ Reviewed the deployed source for work-card reveal, reduced-motion handling and c
 - **Supersedes:** The earlier 15-word phone truncation rule (`Archive Description` `.short` paragraph and mobile `text-wrap: balance`/`pretty`).
 - **Remaining work:** If desired, reconnect Framer MCP and copy `Archive Description Full` into `Archive Description` (or bind Mobile project card descriptions to `Archive Description Full` with `textWrap: "wrap"` and `textTruncation: 3`) in Framer so the Framer reference matches this deliberate override.
 
+### 2026-11-30 — Mobile card cascade fix, Framer sync, and unattended sandbox build wrapper
+
+- **Platform:** Both Vercel (`src/components/Cards.astro`, `src/components/Layout.astro`, `scripts/build.mjs`, `package.json`) and Framer (CMS `Work` mobile bindings).
+- **Request:** Confirm mobile project card descriptions fill 100% width with 3-line clamp on both Vercel and Framer, and fix Astro telemetry `EPERM` errors during unattended Windows sandbox builds.
+- **Previous behavior:** Astro bundles multiple `<style is:global>` blocks in `Layout.astro` in reverse order (Block 3 → Block 2 → Block 1), allowing the unscoped `.card-caption p { text-wrap: balance }` rule to override the mobile `text-wrap: wrap` rule. Running `astro build` in the Windows sandbox also failed with `EPERM` writing Astro telemetry config.
+- **Implemented behavior:** Scoped desktop `text-wrap: balance` on `.card-caption p` to `@media (min-width: 810px)`, removed dead `.short`/`.long` rules, and added a fallback `f['Archive Description Full'] ?? f['Archive Description']` in `Cards.astro`. On Framer, rebound Phone card CMS fields (`ROr8g_Kfxga4fKYpjA`, `LJg_bjUtflrsLErpn3`, `GUu0wpcwiJmg3chqvR`) to `ldw8YWkO7` (`Archive Description Full`) with `textWrap: "pretty"`. Added `scripts/build.mjs` setting `ASTRO_TELEMETRY_DISABLED=1` and wired `package.json` `"build"` to `node scripts/build.mjs && node scripts/check-local-assets.mjs`.
+- **Affected routes/components:** `/`, `/work`, and Read Next cards across all 5 case studies; build tooling.
+- **Verification performed:** Visually verified live Vercel and Framer mobile cards at `390×844` via browser subagents; verified clean sandbox build passing all local asset checks.
+- **Publication/version/commit:** Vercel commits [7811dd9](https://github.com/manuelbalogun/portfolio-rebuild/commit/7811dd941fe5405b8638fd3a4518382f64b4b764) and [d483c75](https://github.com/manuelbalogun/portfolio-rebuild/commit/d483c75b881e6e3a46cd90d9a5017b8c7b99bd9d); Framer production version **0d586ca2f**.
+- **Rollback reference:** Parent `efa2a9c8b2afd442d617fbe637f13431fe03880e`.
+- **Supersedes:** Earlier open Framer sync note in the previous 30 November entry.
+
+### 2026-12-02 to 2026-12-03 — About page public Spotify playlist embed
+
+- **Platform:** Both Vercel (`src/components/AboutPage.astro`) and Framer (`Hsoyax2PJ`).
+- **Request:** Update the `/about` Spotify playlist embed to the 2026 playlist and fix signed-out visitors seeing an empty/unplayable widget.
+- **Previous behavior:** Initial update pointed to Spotify's algorithmic Wrapped playlist (`37i9dQZEVXgIZik1624nP6`), which Spotify restricts from playing or listing tracks in public embeds for signed-out visitors.
+- **Implemented behavior:** Updated the `/about` Spotify iframe on both Vercel and Framer to the user-owned public playlist copy `44FgVdUWKnyYCug390JnQ8` ("My Top Songs 2026 · Dèjì").
+- **Affected routes/components:** `/about` (`src/components/AboutPage.astro`).
+- **Verification performed:** Verified full tracklist rendering and preview playback on live `/about`.
+- **Publication/version/commit:** Vercel commits [36a259e](https://github.com/manuelbalogun/portfolio-rebuild/commit/36a259e6cd7633cbc66b28dc1827f292488278e3) and [f2f23be](https://github.com/manuelbalogun/portfolio-rebuild/commit/f2f23be1c3386458bd5c6d5f4907ba6553ebc1c8); Framer production versions **bae55e23a** and **808f89f24**.
+- **Rollback reference:** Parent `d483c75b881e6e3a46cd90d9a5017b8c7b99bd9d`.
+
+### 2026-12-03 & 2026-12-15 — Cloud parity check migrated to daily Vercel Cron
+
+- **Platform:** Vercel (`api/parity-check.mjs`, `vercel.json`, `scripts/parity-check.mjs`).
+- **Request:** Run automated portfolio parity checks in the cloud 24/7 regardless of local PC power state without hitting GitHub billing restrictions.
+- **Previous behavior:** Local Antigravity automation only ran while the PC was awake; an initial GitHub Actions workflow (`.github/workflows/parity-check.yml`, commit `37df73c`) hit `startup_failure` due to an account-level GitHub billing lock even after making the repository public.
+- **Implemented behavior:** Removed `.github/workflows/parity-check.yml` and added a zero-billing Vercel Cron serverless endpoint (`api/parity-check.mjs` + `vercel.json`) running daily at `0 8 * * *` UTC (9:00 AM `Africa/Lagos`). Verifies 17 live Vercel vs. Framer invariants (status codes, routes, canonical tags, SEO files, assets, metadata) and emails `manuelbalogun@gmail.com` via Web3Forms on any failure.
+- **Affected routes/components:** `/api/parity-check`, `vercel.json`.
+- **Verification performed:** Live-probed `https://ayodejibalogun.com/api/parity-check` — returned `HTTP 200` with `17/17` checks passing in `347ms`.
+- **Publication/version/commit:** Vercel commits [37df73c](https://github.com/manuelbalogun/portfolio-rebuild/commit/37df73ccb486e5ea8d524d5bf62b1b356e4b8e58) and [b762efa](https://github.com/manuelbalogun/portfolio-rebuild/commit/b762efaed4e2d707ef0205c632733891f9113f32).
+- **Rollback reference:** Parent `6afd4dfa1b1144ad117b667ed750b391c06e68dc`.
+
+### 2026-12-04 — Project reorder and cyclic Read Next links
+
+- **Platform:** Both Vercel (`src/lib/content.ts`, `src/data/cms/*.json`) and Framer (`Work` CMS collection `qpPVJojwi`, `$control__oUrUp85Rz`).
+- **Request:** Reorder portfolio projects on Home and Work to **1. BlishPay, 2. FannDrop Wallet, 3. FannDrop Create, 4. Better, 5. Upace**, and wire each project's Read Next card to the following project cyclically (Upace → BlishPay).
+- **Previous behavior:** Previous order placed Better first with non-cyclic Read Next references.
+- **Implemented behavior:** Updated display ordering in `src/lib/content.ts` and Framer `Work` CMS, and updated all five `Works` (Read Next) references in `src/data/cms/*.json` and Framer to form the exact cycle: BlishPay → FannDrop Wallet → FannDrop Create → Better → Upace → BlishPay.
+- **Affected routes/components:** `/`, `/work`, and all 5 `/work/*` case studies on both Vercel and Framer.
+- **Verification performed:** Built all 16 routes and verified live card order and Read Next links on both `https://ayodejibalogun.com` and Framer production.
+- **Publication/version/commit:** Vercel commit [3b6e928](https://github.com/manuelbalogun/portfolio-rebuild/commit/3b6e928c95a7c2feccfffb6c8e73edfb351343a6); Framer production version **b658f8ddf**.
+- **Rollback reference:** Parent `f2f23be1c3386458bd5c6d5f4907ba6553ebc1c8`.
+
+### 2026-12-14 & 2026-12-18 (morning) — Homepage parallax portrait resize and touch support (later superseded)
+
+- **Platform:** Both Vercel (`src/components/Layout.astro`, `src/pages/[...route].astro`) and Framer.
+- **Implemented behavior:** Reduced the original homepage parallax portrait by 25% on desktop/tablet (`132×210px`) and 15% on mobile (`75×119px`) in commit [6afd4df](https://github.com/manuelbalogun/portfolio-rebuild/commit/6afd4dfa1b1144ad117b667ed750b391c06e68dc) (Framer production **6fc92a4c4**), and added `pointermove`/`pointerdown` touch/tap response on mobile in commit [f82f58a](https://github.com/manuelbalogun/portfolio-rebuild/commit/f82f58a23ae4608ad7e761e35e856762f90462a4).
+- **Supersedes / Superseded by:** On Vercel, superseded later on 18 December 2026 by the new Clean Editorial homepage hero (`e907f00`). Retained on the Framer reference (`6fc92a4c4`).
+
+### 2026-12-18 — Theme-responsive tactile CSS Polaroid on About page (deliberate Vercel override)
+
+- **Platform:** Vercel (`src/components/AboutPage.astro`).
+- **Request:** Replace the static rounded portrait on `/about` with a realistic tactile Polaroid frame that looks natural in both light and dark modes.
+- **Previous behavior:** Static rounded-rectangle portrait image (`ResponsiveImage`) without frame styling.
+- **Implemented behavior:** Wrapped the cooler grey studio portrait inside `<figure class="about-polaroid">` with `-1deg` default tilt (straightening smoothly to `0deg` on hover), `deji · lagos` monospace typewriter caption, no tape, and height stretched flush with the `.about-bio` column on desktop/tablet (`1:1` square crop on mobile). Fixed dark subpixel rotated edges (`background: #d0d0d0` light / `#2a2927` dark, removed `1px` inset shadow, added `backface-visibility: hidden`). Made the frame theme-responsive: warm cream matte stock (`#f4f1ea`) in Light mode and matte charcoal **Black Frame** (`#1f1e1c`, soft off-white caption `rgba(240,240,240,.72)`, portrait `brightness(.9) contrast(1.03)`) in Dark mode so it doesn't glare against the dark canvas.
+- **Affected routes/components:** `/about` (`src/components/AboutPage.astro`).
+- **Verification performed:** Built all 16 routes and visually verified in light and dark modes across desktop and mobile.
+- **Publication/version/commit:** [1273acd](https://github.com/manuelbalogun/portfolio-rebuild/commit/1273acd3080cc15d0469e37230784f7d222f3486), [739591f](https://github.com/manuelbalogun/portfolio-rebuild/commit/739591fd59888b190c415bd4d7af6883389c7c94), [784eafc](https://github.com/manuelbalogun/portfolio-rebuild/commit/784eafc0e5692c102150fb6c704da036a40e127a), [69c5d1c](https://github.com/manuelbalogun/portfolio-rebuild/commit/69c5d1cf07a669d7876d3a8d0b96702a67fdff9a), and [d54a70f](https://github.com/manuelbalogun/portfolio-rebuild/commit/d54a70fd923c2dff7846a395f1e6408e88f818bb).
+- **Rollback reference:** Parent `f82f58a23ae4608ad7e761e35e856762f90462a4`.
+- **Supersedes:** Static rounded About portrait on Vercel (deliberate override vs. Framer).
+
+### 2026-12-18 — Clean Editorial homepage hero, section heading scale, uniform theme toggle, and mobile header polish (deliberate Vercel override)
+
+- **Platform:** Vercel (`src/pages/[...route].astro`, `src/components/Layout.astro`).
+- **Request:** Evolve the homepage hero away from the oversized `AYODEJI / BALOGUN` name poster toward a clean editorial pattern, refine section headings and spacing, upgrade the header theme toggle, and polish mobile header alignment.
+- **Previous behavior:** Full-width `260px` `Big Shoulders` name banner with floating parallax portrait; `WORK` / `WRITING` uppercase `Big Shoulders` headings with animated line/arrow dividers; older theme switcher proportions; mobile header with menu icon left, centered logo, and logo shifting `12px` right when opening the mobile menu.
+- **Implemented behavior:**
+  - **Clean Editorial Hero (`e907f00` → `a149db3`, `c27f6df`):** Left-aligned editorial hero aligned with `#selected-work`, featuring a `48×48` rounded avatar with pulsing green availability dot (`Ayodeji Balogun` / `Senior Product Designer · Lagos`), DM Sans positioning headline (`Building digital experiences people love — with craft and speed.`, `clamp(24px, 3.52vw, 37px)`, `-0.05em`), single-paragraph bio with an inline **FannDrop** concentric pill badge (official white vector mark from `fanndrop.com/fanndrop-logo.svg` on `#16a34a` emerald circle, linking to `/work/fanndrop-wallet`) plus `Gs1F4qtm8` text links to **Naija Fitfam** (`https://naijafitfam.com`) and **Better** (`/work/better`), and two compact Framer-proportioned CTAs (`36px` tall, `0 14px` padding, `8px` radius, `13.5px` semibold, `line-height: 1`): **`See my work`** (`/work`) and **`More about me`** (`/about`).
+  - **Section Headings (`c27f6df` → `cdc70ef`):** Renamed `WORK` → **`Selected work`** and `WRITING` → **`Writing`**, removed `.home-heading-lines` line/arrow animations, adopted the portfolio's existing responsive **`ZEoQfvVE0`** heading token (`22px` desktop → `20px` tablet → `16px` mobile, DM Sans bold), and tightened bottom spacing to `40px` desktop/tablet and `24px` mobile.
+  - **Theme Switcher & Mobile Header (`8ca9e13`, `c27f6df`, `efbd325`, `790c92c`):** Upgraded the theme toggle to a uniform `38×20px` high-contrast sliding pill (`16×16px` `var(--fg)` knob, `18px` slide) across desktop, tablet, mobile, and open mobile menu. Reordered the mobile header (`≤ 809px`) so the D-logo sits left, the menu icon sits right, and the theme toggle sits `12px` left of the menu icon; removed the leftover `#phone-menu .logo { width: 44px; height: 44px }` rule and matched `#phone-menu .header-row` to `height: 80px` so the D-logo stays locked in place when opening the mobile menu.
+- **Affected routes/components:** `/` (`src/pages/[...route].astro`) and global header/mobile menu across all 16 routes (`src/components/Layout.astro`).
+- **Verification performed:** Built all 16 routes cleanly after every commit and visually verified desktop, tablet, and mobile layouts in light and dark modes (including FannDrop SVG mark, button vertical centering, heading scale, and mobile menu transition).
+- **Publication/version/commit:** [e907f00](https://github.com/manuelbalogun/portfolio-rebuild/commit/e907f005e285d001e57bef9b1ea61f7ba9c373e0), [8ca9e13](https://github.com/manuelbalogun/portfolio-rebuild/commit/8ca9e134ca852ef7960c30621a9eba16d2e9d736), [233e7d1](https://github.com/manuelbalogun/portfolio-rebuild/commit/233e7d13a3237bd2c36ca02592f572ea07269f2f), [1938d2c](https://github.com/manuelbalogun/portfolio-rebuild/commit/1938d2c2e37fffa7be5d73065d25516908ac56c1), [a992f3c](https://github.com/manuelbalogun/portfolio-rebuild/commit/a992f3c1c0a13b22079d9aa87b0c0c289b245d55), [84befaa](https://github.com/manuelbalogun/portfolio-rebuild/commit/84befaaeee08cf2a77508b6856a198de620bed46), [03ae52f](https://github.com/manuelbalogun/portfolio-rebuild/commit/03ae52ff56b2f78670ee0dbf356df71e558a4afe), [a149db3](https://github.com/manuelbalogun/portfolio-rebuild/commit/a149db3154045126ac588418431836f822d224cd), [c27f6df](https://github.com/manuelbalogun/portfolio-rebuild/commit/c27f6df211addb9f043ef3ab2649bebd734dc5cd), [c45d8d2](https://github.com/manuelbalogun/portfolio-rebuild/commit/c45d8d2be7af23252ff68962d068a1b6e457fcbc), [f02b3b0](https://github.com/manuelbalogun/portfolio-rebuild/commit/f02b3b09da161b43be6516cb94b7e9e592993a72), [04c736a](https://github.com/manuelbalogun/portfolio-rebuild/commit/04c736a3e5658bb59602cf0f6121c8f6009bc76e), [efbd325](https://github.com/manuelbalogun/portfolio-rebuild/commit/efbd32556d4afd95ca3e849ccb678c7e6d6019a9), [cdc70ef](https://github.com/manuelbalogun/portfolio-rebuild/commit/cdc70efc3260f46657a20fbf9a964ff6151b2031), and [790c92c](https://github.com/manuelbalogun/portfolio-rebuild/commit/790c92c4fe68b47e9262e112537520bae2e732e1).
+- **Rollback reference:** Parent `69c5d1cf07a669d7876d3a8d0b96702a67fdff9a`.
+- **Supersedes:** Giant Big Shoulders homepage hero banner, animated `WORK`/`WRITING` separator lines, legacy theme toggle dimensions, and centered mobile header layout on Vercel (deliberate override vs. Framer).
+
 ## Appendix A. Available Vercel commit history
 
 This appendix is generated from the repository’s returned commit list. Dates below are converted to Africa/Lagos. Commit subjects are retained verbatim. These are implementation records; they do not independently certify full visual or interaction parity.
 
 | Lagos date/time | Commit | Recorded change |
 | --- | --- | --- |
+| 18/12/2026, 18:10 | [d54a70f](https://github.com/manuelbalogun/portfolio-rebuild/commit/d54a70fd923c2dff7846a395f1e6408e88f818bb) | Make About Polaroid theme-responsive with matte charcoal Black Frame in dark mode |
+| 18/12/2026, 18:01 | [790c92c](https://github.com/manuelbalogun/portfolio-rebuild/commit/790c92c4fe68b47e9262e112537520bae2e732e1) | Keep mobile D-logo locked in place when opening mobile menu |
+| 18/12/2026, 17:58 | [cdc70ef](https://github.com/manuelbalogun/portfolio-rebuild/commit/cdc70efc3260f46657a20fbf9a964ff6151b2031) | Reduce mobile section heading bottom margin to 24px |
+| 18/12/2026, 17:55 | [efbd325](https://github.com/manuelbalogun/portfolio-rebuild/commit/efbd32556d4afd95ca3e849ccb678c7e6d6019a9) | Reduce theme switcher proportions by 15% uniformly (38x20px, 16px knob) across all breakpoints and mobile menu |
+| 18/12/2026, 17:47 | [04c736a](https://github.com/manuelbalogun/portfolio-rebuild/commit/04c736a3e5658bb59602cf0f6121c8f6009bc76e) | Rename Work section to Selected work, remove line/arrow animations, and tighten heading spacing (40px desktop/tablet, 32px mobile) |
+| 18/12/2026, 17:38 | [f02b3b0](https://github.com/manuelbalogun/portfolio-rebuild/commit/f02b3b09da161b43be6516cb94b7e9e592993a72) | Use responsive ZEoQfvVE0 heading token (22px -> 20px -> 16px) for homepage Work and Writing headings |
+| 18/12/2026, 17:34 | [c45d8d2](https://github.com/manuelbalogun/portfolio-rebuild/commit/c45d8d2be7af23252ff68962d068a1b6e457fcbc) | Set homepage section headings (Work, Writing) to 22px with -0.05em letter-spacing |
+| 18/12/2026, 17:29 | [c27f6df](https://github.com/manuelbalogun/portfolio-rebuild/commit/c27f6df211addb9f043ef3ab2649bebd734dc5cd) | Polish FannDrop pill geometry, switch section headings to DM Sans Title Case, align mobile header (logo left, toggle 12px left of menu), and fix button vertical centering |
+| 18/12/2026, 17:17 | [a149db3](https://github.com/manuelbalogun/portfolio-rebuild/commit/a149db3154045126ac588418431836f822d224cd) | Reduce hero heading size by 20% and refine buttons to compact Framer proportions |
+| 18/12/2026, 17:15 | [03ae52f](https://github.com/manuelbalogun/portfolio-rebuild/commit/03ae52ff56b2f78670ee0dbf356df71e558a4afe) | Restore emerald green (#16a34a) FannDrop pill icon backdrop |
+| 18/12/2026, 17:12 | [84befaa](https://github.com/manuelbalogun/portfolio-rebuild/commit/84befaaeee08cf2a77508b6856a198de620bed46) | Switch FannDrop pill icon backdrop to monochrome black (#111) |
+| 18/12/2026, 17:06 | [a992f3c](https://github.com/manuelbalogun/portfolio-rebuild/commit/a992f3c1c0a13b22079d9aa87b0c0c289b245d55) | Use official FannDrop SVG mark from fanndrop.com in hero pill badge |
+| 18/12/2026, 16:55 | [1938d2c](https://github.com/manuelbalogun/portfolio-rebuild/commit/1938d2c2e37fffa7be5d73065d25516908ac56c1) | Merge hero bio into single paragraph and style FannDrop as inline pill badge |
+| 18/12/2026, 16:47 | [233e7d1](https://github.com/manuelbalogun/portfolio-rebuild/commit/233e7d13a3237bd2c36ca02592f572ea07269f2f) | Refine hero buttons (Framer sizing), tighten heading tracking, and expand bio with FannDrop, Naija Fitfam, and Better links |
+| 18/12/2026, 16:38 | [8ca9e13](https://github.com/manuelbalogun/portfolio-rebuild/commit/8ca9e134ca852ef7960c30621a9eba16d2e9d736) | Upgrade header theme toggle to high-contrast sliding pill |
+| 18/12/2026, 16:28 | [e907f00](https://github.com/manuelbalogun/portfolio-rebuild/commit/e907f005e285d001e57bef9b1ea61f7ba9c373e0) | Evolve homepage hero to Clean Editorial layout with compact avatar, positioning headline, and Work/About CTAs |
+| 18/12/2026, 16:06 | [69c5d1c](https://github.com/manuelbalogun/portfolio-rebuild/commit/69c5d1cf07a669d7876d3a8d0b96702a67fdff9a) | Remove dark subpixel inner edge on tilted About Polaroid |
+| 18/12/2026, 16:00 | [784eafc](https://github.com/manuelbalogun/portfolio-rebuild/commit/784eafc0e5692c102150fb6c704da036a40e127a) | Align About page Polaroid height flush with bio column on desktop and tablet |
+| 18/12/2026, 15:49 | [739591f](https://github.com/manuelbalogun/portfolio-rebuild/commit/739591fd59888b190c415bd4d7af6883389c7c94) | Use cooler grey studio portrait in About Polaroid and remove masking tape |
+| 18/12/2026, 15:38 | [1273acd](https://github.com/manuelbalogun/portfolio-rebuild/commit/1273acd3080cc15d0469e37230784f7d222f3486) | Add tactile CSS Polaroid frame with warm portrait and 'deji · lagos' caption on About page |
+| 18/12/2026, 15:00 | [f82f58a](https://github.com/manuelbalogun/portfolio-rebuild/commit/f82f58a23ae4608ad7e761e35e856762f90462a4) | Enable homepage portrait parallax on mobile touch and tap |
+| 15/12/2026, 00:13 | [b762efa](https://github.com/manuelbalogun/portfolio-rebuild/commit/b762efaed4e2d707ef0205c632733891f9113f32) | Replace GitHub Actions with daily Vercel Cron parity check (/api/parity-check) |
+| 14/12/2026, 21:23 | [6afd4df](https://github.com/manuelbalogun/portfolio-rebuild/commit/6afd4dfa1b1144ad117b667ed750b391c06e68dc) | Reduce homepage parallax portrait by 25% on desktop/tablet (132x210) and 15% on mobile (75x119) |
+| 04/12/2026, 09:25 | [3b6e928](https://github.com/manuelbalogun/portfolio-rebuild/commit/3b6e928c95a7c2feccfffb6c8e73edfb351343a6) | Reorder projects (BlishPay, FannDrop Wallet, FannDrop Create, Better, Upace) and update cyclic Read Next links |
+| 03/12/2026, 00:15 | [f2f23be](https://github.com/manuelbalogun/portfolio-rebuild/commit/f2f23be1c3386458bd5c6d5f4907ba6553ebc1c8) | Use public Spotify playlist copy (44FgVdUWKnyYCug390JnQ8) on About page |
+| 03/12/2026, 00:04 | [37df73c](https://github.com/manuelbalogun/portfolio-rebuild/commit/37df73ccb486e5ea8d524d5bf62b1b356e4b8e58) | Add 12-hour cloud GitHub Actions portfolio parity check workflow |
+| 02/12/2026, 23:45 | [36a259e](https://github.com/manuelbalogun/portfolio-rebuild/commit/36a259e6cd7633cbc66b28dc1827f292488278e3) | Update About page Spotify playlist embed |
+| 30/11/2026, 20:02 | [d483c75](https://github.com/manuelbalogun/portfolio-rebuild/commit/d483c75b881e6e3a46cd90d9a5017b8c7b99bd9d) | Disable Astro telemetry in build script for unattended sandbox builds |
+| 30/11/2026, 19:31 | [7811dd9](https://github.com/manuelbalogun/portfolio-rebuild/commit/7811dd941fe5405b8638fd3a4518382f64b4b764) | Scope desktop text-wrap:balance to >=810px so mobile card descriptions fill 100% width |
 | 30/11/2026, 15:37 | [efa2a9c8](https://github.com/manuelbalogun/portfolio-rebuild/commit/efa2a9c8b2afd442d617fbe637f13431fe03880e) | Fill mobile project card descriptions to 100% width with 3-line clamp |
 | 29/11/2026, 04:30 | [78999d31](https://github.com/manuelbalogun/portfolio-rebuild/commit/78999d31a3dddffc43a5bbfe4a9039bcb91d2593) | Keep case study videos free of native controls |
 | 29/11/2026, 04:14 | [45d98f58](https://github.com/manuelbalogun/portfolio-rebuild/commit/45d98f580fb51ac979d709154ea9e3faa35bb327) | Remove top inset and set sticky navigation to 80px |
