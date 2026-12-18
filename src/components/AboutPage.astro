@@ -104,11 +104,13 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   .about-page { padding-block:80px 120px; }
   .about-sections,.about-bio,.about-block { display:grid; }
   .about-sections { gap:80px; }
-  .about-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; align-items:start; }
+  .about-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; align-items:stretch; }
   .about-polaroid {
     position:relative;
+    display:flex;
+    flex-direction:column;
     margin:0;
-    padding:20px 20px 22px;
+    padding:18px 18px 20px;
     width:100%;
     background-color:#f4f1ea;
     background-image:
@@ -139,19 +141,21 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   }
   .polaroid-photo {
     position:relative;
+    flex:1 1 0;
+    min-height:0;
     width:100%;
-    aspect-ratio:1 / 1;
     overflow:hidden;
     background:#1e1c1a;
     box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);
   }
   .polaroid-photo :global(picture),
-  .polaroid-photo :global(img) { display:block; width:100%; height:100%; object-fit:cover; }
+  .polaroid-photo :global(img) { display:block; width:100%; height:100%; object-fit:cover; object-position:center 25%; }
   .polaroid-caption {
-    padding:26px 4px 8px;
+    flex:none;
+    padding:20px 4px 4px;
     text-align:center;
     font-family:"Courier New",Courier,ui-monospace,SFMono-Regular,Menlo,monospace;
-    font-size:19px;
+    font-size:18px;
     font-weight:500;
     letter-spacing:.08em;
     color:#2f2d2a;
@@ -232,9 +236,10 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   @media (width < 810px) {
     .about-page { padding-block:50px 100px; }
     .about-sections { gap:36px; }
-    .about-intro { grid-template-columns:1fr; gap:40px; }
+    .about-intro { grid-template-columns:1fr; gap:40px; align-items:start; }
     .about-polaroid { max-width:380px; margin-inline:auto; padding:16px 16px 18px; }
-    .polaroid-caption { padding:22px 4px 6px; font-size:17px; }
+    .polaroid-photo { flex:none; aspect-ratio:1 / 1; }
+    .polaroid-caption { padding:20px 4px 6px; font-size:17px; }
     .about-philosophy { margin-block-start:24px; }
     .reviews { padding-block-start:24px; }
     .capabilities { padding-block:28px 24px; gap:32px; }
