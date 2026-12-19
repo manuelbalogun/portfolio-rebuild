@@ -63,6 +63,9 @@ import items from '../data/more-work.json'
       modalVideo.removeAttribute('src')
       modalVideo.load()
       if (modal.open) modal.close()
+      if (document.activeElement instanceof HTMLElement && document.activeElement.closest('.more-work-card')) {
+        document.activeElement.blur()
+      }
     }
 
     document.querySelectorAll<HTMLElement>('[data-more-work-open]').forEach(trigger => {
@@ -141,9 +144,12 @@ import items from '../data/more-work.json'
     mask-composite: exclude;
   }
   @media (hover: hover) {
-    .more-work-card:is(:hover, :focus-within) .more-work-media::after { opacity: 1; }
-    .more-work-card:is(:hover, :focus-within) .card-beam { opacity: 1; animation: beam-spin 5.2s linear infinite; }
-    .more-work-card:is(:hover, :focus-within) .more-work-title { text-decoration: underline; }
+    .more-work-card:hover .more-work-media::after,
+    .more-work-card:has(:focus-visible) .more-work-media::after { opacity: 1; }
+    .more-work-card:hover .card-beam,
+    .more-work-card:has(:focus-visible) .card-beam { opacity: 1; animation: beam-spin 5.2s linear infinite; }
+    .more-work-card:hover .more-work-title,
+    .more-work-card:has(:focus-visible) .more-work-title { text-decoration: underline; }
   }
   @media (prefers-reduced-motion: no-preference) {
     .more-work-media::after {
