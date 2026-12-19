@@ -162,7 +162,7 @@ toggles.forEach(el => el.addEventListener('click', () => {
     transition.ready.then(() => {
         document.documentElement.animate(
             { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${maxR}px at ${x}px ${y}px)`] },
-            { duration: 600, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', pseudoElement: '::view-transition-new(root)' }
+            { duration: 1100, easing: 'cubic-bezier(0.32, 0.72, 0, 1)', pseudoElement: '::view-transition-new(root)' }
         )
     }).catch(() => {})
 }))
