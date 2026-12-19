@@ -1,19 +1,21 @@
 [
   {
+    "title": "Launcht",
+    "tag": "Webflow",
+    "video": "/media/more-work/launcht.mp4",
+    "href": "https://launcht.vc"
+  },
+  {
     "title": "DCSTW",
     "tag": "Webflow",
     "video": "/media/more-work/dcstw.mp4",
     "href": "https://dcstw.com"
   },
   {
-    "title": "Hivenify",
-    "tag": "Cross Platform App",
-    "video": "/media/more-work/hivenify.mp4"
-  },
-  {
-    "title": "Tangerine",
-    "tag": "Web Design",
-    "video": "/media/more-work/tangerine.mp4"
+    "title": "DevFestDC",
+    "tag": "Webflow",
+    "video": "/media/more-work/devfestdc.mp4",
+    "href": "https://devfestdc.org"
   },
   {
     "title": "Gotocourse",
@@ -26,20 +28,18 @@
     "video": "/media/more-work/talstack.mp4"
   },
   {
+    "title": "Tangerine",
+    "tag": "Web Design",
+    "video": "/media/more-work/tangerine.mp4"
+  },
+  {
+    "title": "Hivenify",
+    "tag": "Cross Platform App",
+    "video": "/media/more-work/hivenify.mp4"
+  },
+  {
     "title": "CityLab Professionals",
     "tag": "Webflow",
     "video": "/media/more-work/citylab-professionals.mp4"
-  },
-  {
-    "title": "Launcht",
-    "tag": "Webflow",
-    "video": "/media/more-work/launcht.mp4",
-    "href": "https://launcht.vc"
-  },
-  {
-    "title": "DevFestDC",
-    "tag": "Webflow",
-    "video": "/media/more-work/devfestdc.mp4",
-    "href": "https://devfestdc.org"
   }
 ]
