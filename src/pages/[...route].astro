@@ -1,6 +1,7 @@
 ---
 import Layout from '../components/Layout.astro'
 import Cards from '../components/Cards.astro'
+import MoreWork from '../components/MoreWork.astro'
 import AboutPage from '../components/AboutPage.astro'
 import HistoryPage from '../components/HistoryPage.astro'
 import ContactPage from '../components/ContactPage.astro'
@@ -62,6 +63,7 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
       </div>
     </section>
     <section class="home-section" id="selected-work"><h2 data-framer-text="ZEoQfvVE0"><a href="/work">Selected work</a></h2><Cards items={work.filter(x => x.fields['Show on Home Page'])} /></section>
+    <section class="home-section" id="more-work"><h2 data-framer-text="ZEoQfvVE0">More work</h2><MoreWork /></section>
     <section class="home-section"><h2 data-framer-text="ZEoQfvVE0"><a href="/writing">Writing</a></h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
   </>}
   {(route === '/work' || route === '/writing') && <>

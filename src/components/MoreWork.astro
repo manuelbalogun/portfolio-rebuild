@@ -1,0 +1,279 @@
+---
+import items from '../data/more-work.json'
+---
+<div class="more-work-grid">
+  {items.map(item => (
+    <article class="more-work-card">
+      {item.href ? (
+        <a class="more-work-media" href={item.href} target="_blank" rel="noopener noreferrer" aria-label={`${item.title} — ${item.tag} (opens live site)`}>
+          <video src={item.video} muted loop playsinline preload="metadata" data-project-video></video>
+          <span class="card-beam" aria-hidden="true"></span>
+        </a>
+      ) : (
+        <button type="button" class="more-work-media" data-more-work-open data-video={item.video} data-title={item.title} data-tag={item.tag} aria-label={`Preview ${item.title} — ${item.tag}`}>
+          <video src={item.video} muted loop playsinline preload="metadata" data-project-video></video>
+          <span class="card-beam" aria-hidden="true"></span>
+        </button>
+      )}
+      <div class="more-work-caption">
+        {item.href ? (
+          <a class="more-work-title" data-framer-text="ynp2uU0R9" data-framer-link="n8cnDcXiJ" href={item.href} target="_blank" rel="noopener noreferrer" tabindex="-1">
+            <span>{item.title}</span><span class="more-work-ext" aria-hidden="true">↗</span>
+          </a>
+        ) : (
+          <button type="button" class="more-work-title" data-framer-text="ynp2uU0R9" data-more-work-open data-video={item.video} data-title={item.title} data-tag={item.tag} tabindex="-1">
+            {item.title}
+          </button>
+        )}
+        <p class="more-work-tag" data-framer-text="JdFj7OAPm">{item.tag}</p>
+      </div>
+    </article>
+  ))}
+</div>
+
+<dialog id="more-work-modal" class="more-work-modal" aria-labelledby="more-work-modal-title">
+  <div class="more-work-modal-inner">
+    <div class="more-work-modal-head">
+      <div>
+        <h3 id="more-work-modal-title" data-framer-text="ynp2uU0R9"></h3>
+        <p id="more-work-modal-tag" data-framer-text="JdFj7OAPm"></p>
+      </div>
+      <button type="button" class="more-work-modal-close" aria-label="Close preview">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+    <div class="more-work-modal-stage">
+      <video id="more-work-modal-video" muted loop playsinline controls></video>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  const modal = document.querySelector<HTMLDialogElement>('#more-work-modal')
+  const modalVideo = document.querySelector<HTMLVideoElement>('#more-work-modal-video')
+  const modalTitle = document.querySelector<HTMLElement>('#more-work-modal-title')
+  const modalTag = document.querySelector<HTMLElement>('#more-work-modal-tag')
+  const closeBtn = modal?.querySelector<HTMLButtonElement>('.more-work-modal-close')
+
+  if (modal && modalVideo && modalTitle && modalTag) {
+    const closeModal = () => {
+      modalVideo.pause()
+      modalVideo.removeAttribute('src')
+      modalVideo.load()
+      if (modal.open) modal.close()
+    }
+
+    document.querySelectorAll<HTMLElement>('[data-more-work-open]').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const src = trigger.dataset.video || ''
+        modalTitle.textContent = trigger.dataset.title || ''
+        modalTag.textContent = trigger.dataset.tag || ''
+        modalVideo.src = src
+        modal.showModal()
+        modalVideo.play().catch(() => {})
+      })
+    })
+
+    closeBtn?.addEventListener('click', closeModal)
+    modal.addEventListener('click', event => {
+      if (event.target === modal) closeModal()
+    })
+    modal.addEventListener('cancel', event => {
+      event.preventDefault()
+      closeModal()
+    })
+  }
+</script>
+
+<style>
+  .more-work-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 44px 24px;
+  }
+  .more-work-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .more-work-media {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #131718;
+    aspect-ratio: 16 / 10;
+    text-align: left;
+  }
+  .more-work-media video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .more-work-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+    background: var(--token-15e5045b-72d2-4863-9f3d-88403f3260e1);
+    opacity: 0;
+  }
+  .more-work-media .card-beam {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    border-radius: inherit;
+    padding: 2px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 280ms ease;
+    background: conic-gradient(from var(--beam-angle), transparent 0deg 130deg, rgba(255, 255, 255, .48) 162deg, #fff 177deg, transparent 180deg 310deg, rgba(255, 255, 255, .48) 342deg, #fff 357deg, transparent 360deg);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+  }
+  @media (hover: hover) {
+    .more-work-card:is(:hover, :focus-within) .more-work-media::after { opacity: 1; }
+    .more-work-card:is(:hover, :focus-within) .card-beam { opacity: 1; animation: beam-spin 5.2s linear infinite; }
+    .more-work-card:is(:hover, :focus-within) .more-work-title { text-decoration: underline; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .more-work-media::after {
+      transition: opacity 550ms ease-out;
+      transition-timing-function: linear(0, .262, .542, .721, .831, .897, .938, .962, .977, .986, .992, 1);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .more-work-card:is(:hover, :focus-within) .card-beam { animation: none; }
+  }
+  .more-work-caption {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    margin-top: 14px;
+    padding-inline: 4px;
+  }
+  .more-work-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--fg);
+    font-family: "DM Sans", sans-serif;
+    font-size: var(--framer-size);
+    font-weight: 700;
+    letter-spacing: -.03em;
+    text-decoration: none;
+    text-align: left;
+  }
+  .more-work-ext {
+    font-size: .85em;
+    color: var(--token-0d5fd483-64ce-449b-8a47-c563e3690c67);
+  }
+  .more-work-tag {
+    margin: 0;
+    color: var(--token-0d5fd483-64ce-449b-8a47-c563e3690c67);
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.35;
+  }
+
+  /* Preview modal */
+  dialog.more-work-modal {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 24px;
+    border: 0;
+    background: rgba(10, 10, 10, .82);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: var(--fg);
+    align-items: center;
+    justify-content: center;
+  }
+  dialog.more-work-modal[open] {
+    display: flex;
+  }
+  .more-work-modal-inner {
+    width: min(100%, 960px);
+    background: var(--bg);
+    border: 1px solid var(--switch);
+    border-radius: 12px;
+    padding: 18px 20px 20px;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, .45);
+  }
+  .more-work-modal-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 14px;
+  }
+  .more-work-modal-head h3 {
+    margin: 0;
+    color: var(--fg);
+    font-family: "DM Sans", sans-serif;
+    font-size: var(--framer-size);
+    font-weight: 700;
+  }
+  .more-work-modal-head p {
+    margin: 2px 0 0;
+    color: var(--token-0d5fd483-64ce-449b-8a47-c563e3690c67);
+    font-size: 14px;
+  }
+  .more-work-modal-close {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid var(--switch);
+    border-radius: 8px;
+    background: transparent;
+    color: var(--fg);
+    flex: none;
+  }
+  .more-work-modal-close:hover {
+    background: var(--switch);
+  }
+  .more-work-modal-stage {
+    border-radius: 8px;
+    overflow: hidden;
+    background: #131718;
+  }
+  .more-work-modal-stage video {
+    display: block;
+    width: 100%;
+    max-height: 75dvh;
+    object-fit: contain;
+  }
+  @media (width < 810px) {
+    .more-work-grid {
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+    dialog.more-work-modal {
+      padding: 14px;
+    }
+    .more-work-modal-inner {
+      padding: 14px;
+    }
+  }
+</style>

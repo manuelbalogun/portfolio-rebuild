@@ -1,0 +1,33 @@
+[
+  {
+    "title": "DCSTW",
+    "tag": "Webflow",
+    "video": "/media/more-work/dcstw.mp4",
+    "href": "https://dcstw.com"
+  },
+  {
+    "title": "Hivenify",
+    "tag": "Mobile App, Web App & Landing Page",
+    "video": "/media/more-work/hivenify.mp4"
+  },
+  {
+    "title": "Tangerine",
+    "tag": "Personal",
+    "video": "/media/more-work/tangerine.mp4"
+  },
+  {
+    "title": "Gotocourse",
+    "tag": "Web App",
+    "video": "/media/more-work/gotocourse.mp4"
+  },
+  {
+    "title": "Talstack",
+    "tag": "Personal",
+    "video": "/media/more-work/talstack.mp4"
+  },
+  {
+    "title": "CityLab Professionals",
+    "tag": "Webflow",
+    "video": "/media/more-work/citylab-professionals.mp4"
+  }
+]
