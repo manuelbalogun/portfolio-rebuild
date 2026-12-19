@@ -29,8 +29,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
     <section class="about-block reviews" aria-labelledby="about-reviews">
       <h2 id="about-reviews" data-framer-text="ZEoQfvVE0">{sections[0]}</h2>
       <div class="review-track" id="review-track" tabindex="0" aria-label="Testimonials">
-        {reviews.map((review, index) => <article class="review">
-          <span class="review-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+        {reviews.map((review) => <article class="review">
           <figure>
             <blockquote data-framer-text="LEAww0nCS">{review.quote}</blockquote>
             <figcaption>
@@ -183,7 +182,7 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
   @media (width >= 810px) {
     .review-track {
       --panel-radius:12px;
-      --panel-top:77px; /* testimonial number, divider, and gap */
+      --panel-top:0px;
       --panel-height:calc(100% - var(--panel-top) - var(--panel-tail, 0px));
       mask:
         linear-gradient(#000 0 0) top / 100% var(--panel-top) no-repeat,
@@ -198,7 +197,6 @@ const wellnessLink = 'naijafitfam.com (TEF 2025 award winner)'
     .review-track:focus-visible { outline-offset:-2px; }
   }
   .review { display:flex; flex-direction:column; scroll-snap-align:start; }
-  .review-number { color:var(--token-cf7f1a36-59eb-4338-bfcc-22f5e0ac8819); padding:8px 0 20px; border-bottom:1px solid color-mix(in srgb, var(--token-98fe88db-ee3a-4ea8-b7f0-c43f1b098335) 27%, transparent); margin-bottom:24px; font-weight:600; line-height:24px; }
   .review figure { display:flex; flex:1; flex-direction:column; justify-content:space-between; gap:40px; min-height:580px; margin:0; padding:32px 24px 24px; background:var(--switch); border-radius:var(--panel-radius, 12px); }
   .review blockquote { margin:0; color:var(--fg); }
   .review figcaption { display:flex; align-items:center; gap:13.7633px; }
