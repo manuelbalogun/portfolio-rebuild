@@ -64,7 +64,7 @@ const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.7
     }
   </script>
 <script is:inline>
-  let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  let theme = 'dark'
   try {
     const saved = sessionStorage.getItem('currentToggleState')
     if (saved === 'dark' || saved === 'light') {
@@ -139,7 +139,6 @@ menu.addEventListener('close', () => {
 const wide = window.matchMedia('(min-width: 810px)')
 wide.addEventListener('change', () => { if (wide.matches && menu.open) menu.close() })
 const toggles = document.querySelectorAll('[data-theme-button]')
-const systemTheme = window.matchMedia('(prefers-color-scheme: dark)')
 function sync() {
     const dark = document.documentElement.dataset.theme === 'dark'
     toggles.forEach(el => el.setAttribute('aria-checked', String(dark)))
@@ -166,11 +165,6 @@ toggles.forEach(el => el.addEventListener('click', () => {
         )
     }).catch(() => {})
 }))
-systemTheme.addEventListener('change', event => {
-    if (document.documentElement.dataset.themeOverride) return
-    document.documentElement.dataset.theme = event.matches ? 'dark' : 'light'
-    sync()
-})
 sync()
 </script>
 </body></html>
