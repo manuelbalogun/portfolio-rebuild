@@ -129,14 +129,14 @@ import items from '../data/more-work.json'
     opacity: 0;
   }
   @media (width >= 1200px) {
-    .more-work-media::before {
+    :global(:root[data-theme="dark"]) .more-work-media::before {
       content: "";
       position: absolute;
       inset: 0;
       z-index: 2;
       pointer-events: none;
       border-radius: inherit;
-      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fg) 14%, transparent);
+      box-shadow: inset 0 0 0 0.5px rgba(240, 240, 240, 0.16);
     }
   }
   @media (hover: hover) {
