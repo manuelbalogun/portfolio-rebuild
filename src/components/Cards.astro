@@ -23,7 +23,7 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
 </div> : <div class:list={["cards", { "related-cards": related }]}>
 {items.map(({fields:f}) => <article class:list={{ 'related-project-card': related }} data-work-reveal={!related ? '' : undefined}>
   <a class="card-image" href={`/${kind}/${f.Slug}`} aria-label={f['Project Title'] ?? f.Title}>
-    {asset(f['Featured Image'] ?? f.Image) && <ResponsiveImage image={f['Featured Image'] ?? f.Image} alt="" loading="lazy" width="960" height="600" />}
+    {f['Card Image'] ? <img src={f['Card Image']} alt="" loading="lazy" decoding="async" width="1200" height="900" /> : asset(f['Featured Image'] ?? f.Image) && <ResponsiveImage image={f['Featured Image'] ?? f.Image} alt="" loading="lazy" width="1200" height="900" />}
   </a>
   <div class="card-caption">
     <a data-framer-text="ynp2uU0R9" data-framer-link="n8cnDcXiJ" href={`/${kind}/${f.Slug}`} tabindex="-1">{f['Project Title'] ?? f.Title}</a>
@@ -77,7 +77,7 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
   }
   .cards article:is(:hover,:focus-within) .card-caption a,
   .recent-cards article:is(:hover,:focus-within) .recent-title { text-decoration:underline; }
-  .cards:not(.related-cards) .card-image img { aspect-ratio:1.60256; }
+  .cards:not(.related-cards) .card-image img { aspect-ratio:4/3; }
   @media (width >= 810px) {
     .writing-title { display:flex; align-items:center; }
     .writing-title::before {
@@ -116,7 +116,7 @@ const formatDate = (value: string) => value && new Intl.DateTimeFormat('en-US', 
     .recent-cards article:first-child { gap:20px; }
   }
   @media (width < 810px) {
-    .related-project-card .card-image img,.related-project-card .card-image::after { aspect-ratio:1.60256; }
+    .related-project-card .card-image img,.related-project-card .card-image::after { aspect-ratio:4/3; }
     .recent-cards { grid-template-columns:1fr; gap:36px; }
     .recent-cards img { height:200px; }
     .recent-cards article:nth-child(n) .recent-title { width:100%; text-align:left; }

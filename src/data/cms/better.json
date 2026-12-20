@@ -1,748 +1,837 @@
-{
-  "id": "pEPPrMOFV",
-  "work": true,
-  "fields": {
-    "Project Title": "Better",
-    "Works": [
-      "fIhwxYob9"
-    ],
-    "Slug": "better",
-    "Show on Home Page": true,
-    "Featured Image": "data:framer/asset-reference,MflvlYBGPh2IpyDsQ3iDeezw6VY.png?originalFilename=Better-+Featured+Image+3.png&width=3000&height=1872",
-    "Video (Android)": "data:framer/asset-reference,bDLunDUgrnSLAWBE08J48Y9avSA.mp4?originalFilename=Better-clickthrough-S24-phone-720.mp4",
-    "Video caption": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextLineBreak",
-            "children": [],
-            "type": "TextLineBreak"
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Image": "data:framer/asset-reference,8CzeKlKQIkANb6YwfuplC7jMcXU.png?originalFilename=Better-+Image+1.png&width=3134&height=2688",
-    "Image 2": "data:framer/asset-reference,OKr6W0nB4k2MirIPW0swi9dRUE.png?originalFilename=Better-+Image+2.png&width=3134&height=2688",
-    "Image 3": "data:framer/asset-reference,f6Lvl9UbVOfTvZ43uRmRKBNAFg.png?originalFilename=Better-+Image+3.png&width=3134&height=2688",
-    "Image 4": "data:framer/asset-reference,kUBQkymEvEdKvYHzz1u6iaJcwvU.png?originalFilename=Better-+Image+6.png&width=3134&height=2688",
-    "Image 5": "data:framer/asset-reference,UqlYh9ABfWJeHsAIPYUAiRvww.png?originalFilename=Better-+Image+5.png&width=3134&height=2688",
-    "Image 6": "data:framer/asset-reference,BIeXMnj7V4Er4ij8n2XaThhNzOs.png?originalFilename=Better-+Image+9.png&width=3134&height=2688",
-    "Image 7": "data:framer/asset-reference,7aLb64nsVnlIQyig8Ey9mYksY.png?originalFilename=Better-+Image+4.png&width=3134&height=2688",
-    "Image 8": "data:framer/asset-reference,HPJ36aO571E60QuygGYcCQk.png?originalFilename=Better-+Image+7.png&width=3134&height=2688",
-    "Image 9": "data:framer/asset-reference,qIEUYnuPgOsoVwKM65hKw7N5qUU.png?originalFilename=Better-+Image+8.png&width=3134&height=2688",
-    "Image 10": "data:framer/asset-reference,G4BXmjXPAnND501bpHwXerC68.png?originalFilename=Better-+Image+10.png&width=3134&height=2688",
-    "Industry": "Health & Wellness",
-    "Team": "Naija Fitfam",
-    "Scope": "Design/Engineering",
-    "Date": "Sept 2026 — Present",
-    "Project Description": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Better enables people to take their medication at the moments that are already built into their day, rather than at a fixed clock time, while giving them a secure space to log their episodes.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Content 1": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "The opportunity",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "A reminder for a medicine you take with breakfast might go off at 8 a.m. On Monday, you eat at 7:30. On Saturday, you eat at 11. The alarm goes off at the same time either way, and once you dismiss it, there’s one more thing to remember.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "I designed and built Better around a different idea. If a reminder belongs to a routine, it should move when the routine moves.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Content 2": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "My role",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "I owned the complete product experience for Better, from information architecture and interaction design to interface execution and Android development.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBulletList",
-        "children": [
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Defined the product vision, scope, and the guardrails that guided decision-making.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Designed 69 screens across first-run, Today, Medications, History, Records and Settings.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Built the design system: colour, type and spacing tokens, and 25 documented components.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Built and shipped the Android app, including the native notification layer and the release pipeline.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          }
-        ],
-        "type": "TextBulletList"
-      }
-    ],
-    "Content 3": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Reminders that follow the day, not the clock",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "The obvious design is a time picker per medication. I tried it and threw it away. It puts the hardest part of remembering back on the person, and it breaks the moment a day runs late.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Instead, Better asks you to set five moments once: Wake up, Breakfast, Lunch, Dinner, Bedtime. These are the anchors. Adding a medicine means choosing which anchors it belongs to, never a time.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "The payoff shows up when life moves. Shift dinner to 9 pm because you are out, and every medicine attached to dinner moves with it in one tap. With clock alarms, that is four separate edits, which nobody makes.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "The tone followed from the same thinking. Anchors are told apart by icon and name rather than colour, so the information survives a colour-blind or half-awake reading. A missed dose is simply \"Missed\", with a one-tap \"Took it\" beside it. There are no streaks to break, because a person managing an illness does not need a scoreboard.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Content 4": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Key features & components",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Today",
-            "bold": true,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": " is the home screen and the only one most people will ever look at. A greeting, a week strip, then the next dose as the single loud object on the page. That card is the same blue in both themes, so it never flips into a stark inverse of the page around it. Below it, the day's doses are grouped by anchor.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Progress",
-            "bold": true,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": " uses a circle filled by fraction. One of two doses taken is a half-filled circle. One of three is a third. All done is a tick. I chose this over check marks because a partly-done day is the normal case, and a check mark can't show it.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Add medication",
-            "bold": true,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": " is five short steps: name, strength, which anchors, pills on hand, save. The name field autocompletes from a list bundled in the app, including Nigerian brand names, because \"Glucophage\" is what's on the pack even though \"metformin\" is the drug.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Meds",
-            "bold": true,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": " lists what you take, with a ring showing how much stock is left and a quiet banner when something is running low.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "History",
-            "bold": true,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": " is where I made a real mistake and caught it late. Bars show doses taken over a week, month, three months or six. In the first version, a month where nothing was scheduled looked exactly like a month where you took nothing — both drew a small empty bar. For anyone who installed the app in October, the chart implied they had missed all of May through September. Now a period with nothing scheduled draws a dashed outline and reads as \"no doses scheduled\" to a screen reader. A chart that lies about your health is worse than no chart.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Records",
-            "bold": true,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": " came later and is for people with conditions that come in episodes — asthma, epilepsy. You name the condition, log each episode with what set it off, how bad it was and how long it lasted, and the app builds a plain-text summary you can hand to a doctor. It's not diagnosis, and the app says so on the screen. It's a record, which is exactly the thing people fail to keep and then can't remember in a five-minute appointment.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Settings",
-            "bold": true,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": " holds your day, notification options, a reliability check, backup and restore, appearance, and deleting everything.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Navigation",
-            "bold": true,
-            "italic": false,
-            "inlineCode": false
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": " is a small dark pill floating above the bottom edge, with a separate blue circle for adding. The pill shows an icon for each place, and the selected one widens to show its label. The Today icon isn't an icon at all — it's today's date, zero-padded, which turned out to be a small thing people notice.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Content 5": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Making sure the reminder actually arrives",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "A reminder app that stays quiet is worse than no app, because the person has stopped watching the clock themselves. On Android, silence is easy to ship by accident.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Three things can stop a reminder. Notification permission can be refused. Alarms that fire on the exact minute need a second, separate permission, and without it Android is free to delay them. And phone makers layer their own battery saving on top — Samsung, Xiaomi, Tecno and Infinix all stop background apps waking up, which matters when Tecno and Infinix are everywhere in the market I am building for.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "So Better checks all three every time it opens and shows a reliability banner with one button that opens the exact settings page, not a list of instructions telling you where to look. A settings screen lists each item with its status and a Fix action, and you can send yourself a test reminder to prove it works. Reminders are scheduled a fortnight ahead and rebuilt whenever anything changes.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Key design & development decisions",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBulletList",
-        "children": [
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Anchors over clock times; a shifted meal moves its medicines with it.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Progress as a part-filled circle, never a tick — most days are partly done.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "One blue, split into two tokens so filled buttons carrying text still pass contrast.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Everything on the phone; the backup is a file the user owns.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          }
-        ],
-        "type": "TextBulletList"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Outcome",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Better runs on Android. If dinner moves, every reminder tied to dinner moves with it in one edit. The app also shows what can stop a reminder from arriving and lets you send yourself a test notification. Those two decisions address different parts of the same problem: setting a reminder that fits your day and knowing it can actually reach you.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Archive Description": "Better enables people to take their medication at the moments that are already built into…",
-    "Archive Description Full": "Better enables people to take their medication at the moments that are already built into their day, rather than at a fixed clock time, while giving them a secure space to log their episodes."
-  }
+﻿{
+    "id":  "pEPPrMOFV",
+    "work":  true,
+    "fields":  {
+                   "Project Title":  "Better",
+                   "Works":  [
+                                 "fIhwxYob9"
+                             ],
+                   "Slug":  "better",
+                   "Show on Home Page":  true,
+                   "Featured Image":  "data:framer/asset-reference,MflvlYBGPh2IpyDsQ3iDeezw6VY.png?originalFilename=Better-+Featured+Image+3.png\u0026width=3000\u0026height=1872",
+                   "Video (Android)":  "data:framer/asset-reference,bDLunDUgrnSLAWBE08J48Y9avSA.mp4?originalFilename=Better-clickthrough-S24-phone-720.mp4",
+                   "Video caption":  [
+                                         {
+                                             "__class":  "TextBlock",
+                                             "children":  [
+                                                              {
+                                                                  "__class":  "TextLineBreak",
+                                                                  "children":  [
+
+                                                                               ],
+                                                                  "type":  "TextLineBreak"
+                                                              }
+                                                          ],
+                                             "type":  "TextBlock",
+                                             "tag":  "p"
+                                         }
+                                     ],
+                   "Image":  "data:framer/asset-reference,8CzeKlKQIkANb6YwfuplC7jMcXU.png?originalFilename=Better-+Image+1.png\u0026width=3134\u0026height=2688",
+                   "Image 2":  "data:framer/asset-reference,OKr6W0nB4k2MirIPW0swi9dRUE.png?originalFilename=Better-+Image+2.png\u0026width=3134\u0026height=2688",
+                   "Image 3":  "data:framer/asset-reference,f6Lvl9UbVOfTvZ43uRmRKBNAFg.png?originalFilename=Better-+Image+3.png\u0026width=3134\u0026height=2688",
+                   "Image 4":  "data:framer/asset-reference,kUBQkymEvEdKvYHzz1u6iaJcwvU.png?originalFilename=Better-+Image+6.png\u0026width=3134\u0026height=2688",
+                   "Image 5":  "data:framer/asset-reference,UqlYh9ABfWJeHsAIPYUAiRvww.png?originalFilename=Better-+Image+5.png\u0026width=3134\u0026height=2688",
+                   "Image 6":  "data:framer/asset-reference,BIeXMnj7V4Er4ij8n2XaThhNzOs.png?originalFilename=Better-+Image+9.png\u0026width=3134\u0026height=2688",
+                   "Image 7":  "data:framer/asset-reference,7aLb64nsVnlIQyig8Ey9mYksY.png?originalFilename=Better-+Image+4.png\u0026width=3134\u0026height=2688",
+                   "Image 8":  "data:framer/asset-reference,HPJ36aO571E60QuygGYcCQk.png?originalFilename=Better-+Image+7.png\u0026width=3134\u0026height=2688",
+                   "Image 9":  "data:framer/asset-reference,qIEUYnuPgOsoVwKM65hKw7N5qUU.png?originalFilename=Better-+Image+8.png\u0026width=3134\u0026height=2688",
+                   "Image 10":  "data:framer/asset-reference,G4BXmjXPAnND501bpHwXerC68.png?originalFilename=Better-+Image+10.png\u0026width=3134\u0026height=2688",
+                   "Industry":  "Health \u0026 Wellness",
+                   "Team":  "Naija Fitfam",
+                   "Scope":  "Design/Engineering",
+                   "Date":  "Sept 2026 â€” Present",
+                   "Project Description":  [
+                                               {
+                                                   "__class":  "TextBlock",
+                                                   "children":  [
+                                                                    {
+                                                                        "__class":  "TextRun",
+                                                                        "children":  [
+
+                                                                                     ],
+                                                                        "type":  "TextRun",
+                                                                        "text":  "Better enables people to take their medication at the moments that are already built into their day, rather than at a fixed clock time, while giving them a secure space to log their episodes.",
+                                                                        "bold":  false,
+                                                                        "italic":  false,
+                                                                        "inlineCode":  false
+                                                                    }
+                                                                ],
+                                                   "type":  "TextBlock",
+                                                   "tag":  "p"
+                                               }
+                                           ],
+                   "Content 1":  [
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "The opportunity",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "A reminder for a medicine you take with breakfast might go off at 8 a.m. On Monday, you eat at 7:30. On Saturday, you eat at 11. The alarm goes off at the same time either way, and once you dismiss it, thereâ€™s one more thing to remember.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "I designed and built Better around a different idea. If a reminder belongs to a routine, it should move when the routine moves.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     }
+                                 ],
+                   "Content 2":  [
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "My role",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "I owned the complete product experience for Better, from information architecture and interaction design to interface execution and Android development.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBulletList",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Defined the product vision, scope, and the guardrails that guided decision-making.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Designed 69 screens across first-run, Today, Medications, History, Records and Settings.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Built the design system: colour, type and spacing tokens, and 25 documented components.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Built and shipped the Android app, including the native notification layer and the release pipeline.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          }
+                                                      ],
+                                         "type":  "TextBulletList"
+                                     }
+                                 ],
+                   "Content 3":  [
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Reminders that follow the day, not the clock",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "The obvious design is a time picker per medication. I tried it and threw it away. It puts the hardest part of remembering back on the person, and it breaks the moment a day runs late.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Instead, Better asks you to set five moments once: Wake up, Breakfast, Lunch, Dinner, Bedtime. These are the anchors. Adding a medicine means choosing which anchors it belongs to, never a time.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "The payoff shows up when life moves. Shift dinner to 9 pm because you are out, and every medicine attached to dinner moves with it in one tap. With clock alarms, that is four separate edits, which nobody makes.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "The tone followed from the same thinking. Anchors are told apart by icon and name rather than colour, so the information survives a colour-blind or half-awake reading. A missed dose is simply \"Missed\", with a one-tap \"Took it\" beside it. There are no streaks to break, because a person managing an illness does not need a scoreboard.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     }
+                                 ],
+                   "Content 4":  [
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Key features \u0026 components",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Today",
+                                                              "bold":  true,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          },
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  " is the home screen and the only one most people will ever look at. A greeting, a week strip, then the next dose as the single loud object on the page. That card is the same blue in both themes, so it never flips into a stark inverse of the page around it. Below it, the day\u0027s doses are grouped by anchor.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Progress",
+                                                              "bold":  true,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          },
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  " uses a circle filled by fraction. One of two doses taken is a half-filled circle. One of three is a third. All done is a tick. I chose this over check marks because a partly-done day is the normal case, and a check mark can\u0027t show it.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Add medication",
+                                                              "bold":  true,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          },
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  " is five short steps: name, strength, which anchors, pills on hand, save. The name field autocompletes from a list bundled in the app, including Nigerian brand names, because \"Glucophage\" is what\u0027s on the pack even though \"metformin\" is the drug.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Meds",
+                                                              "bold":  true,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          },
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  " lists what you take, with a ring showing how much stock is left and a quiet banner when something is running low.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "History",
+                                                              "bold":  true,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          },
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  " is where I made a real mistake and caught it late. Bars show doses taken over a week, month, three months or six. In the first version, a month where nothing was scheduled looked exactly like a month where you took nothing â€” both drew a small empty bar. For anyone who installed the app in October, the chart implied they had missed all of May through September. Now a period with nothing scheduled draws a dashed outline and reads as \"no doses scheduled\" to a screen reader. A chart that lies about your health is worse than no chart.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Records",
+                                                              "bold":  true,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          },
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  " came later and is for people with conditions that come in episodes â€” asthma, epilepsy. You name the condition, log each episode with what set it off, how bad it was and how long it lasted, and the app builds a plain-text summary you can hand to a doctor. It\u0027s not diagnosis, and the app says so on the screen. It\u0027s a record, which is exactly the thing people fail to keep and then can\u0027t remember in a five-minute appointment.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Settings",
+                                                              "bold":  true,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          },
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  " holds your day, notification options, a reliability check, backup and restore, appearance, and deleting everything.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Navigation",
+                                                              "bold":  true,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          },
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  " is a small dark pill floating above the bottom edge, with a separate blue circle for adding. The pill shows an icon for each place, and the selected one widens to show its label. The Today icon isn\u0027t an icon at all â€” it\u0027s today\u0027s date, zero-padded, which turned out to be a small thing people notice.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     }
+                                 ],
+                   "Content 5":  [
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Making sure the reminder actually arrives",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "A reminder app that stays quiet is worse than no app, because the person has stopped watching the clock themselves. On Android, silence is easy to ship by accident.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Three things can stop a reminder. Notification permission can be refused. Alarms that fire on the exact minute need a second, separate permission, and without it Android is free to delay them. And phone makers layer their own battery saving on top â€” Samsung, Xiaomi, Tecno and Infinix all stop background apps waking up, which matters when Tecno and Infinix are everywhere in the market I am building for.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "So Better checks all three every time it opens and shows a reliability banner with one button that opens the exact settings page, not a list of instructions telling you where to look. A settings screen lists each item with its status and a Fix action, and you can send yourself a test reminder to prove it works. Reminders are scheduled a fortnight ahead and rebuilt whenever anything changes.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Key design \u0026 development decisions",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBulletList",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Anchors over clock times; a shifted meal moves its medicines with it.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Progress as a part-filled circle, never a tick â€” most days are partly done.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "One blue, split into two tokens so filled buttons carrying text still pass contrast.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Everything on the phone; the backup is a file the user owns.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          }
+                                                      ],
+                                         "type":  "TextBulletList"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Outcome",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Better runs on Android. If dinner moves, every reminder tied to dinner moves with it in one edit. The app also shows what can stop a reminder from arriving and lets you send yourself a test notification. Those two decisions address different parts of the same problem: setting a reminder that fits your day and knowing it can actually reach you.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     }
+                                 ],
+                   "Archive Description":  "Better enables people to take their medication at the moments that are already built intoâ€¦",
+                   "Archive Description Full":  "Better enables people to take their medication at the moments that are already built into their day, rather than at a fixed clock time, while giving them a secure space to log their episodes.",
+                   "Card Image":  "/media/better-cover.jpg"
+               }
 }

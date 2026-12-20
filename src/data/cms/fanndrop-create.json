@@ -1,594 +1,655 @@
-{
-  "id": "lEkyGgWYa",
-  "work": true,
-  "fields": {
-    "Project Title": "FannDrop Create",
-    "Works": [
-      "pEPPrMOFV"
-    ],
-    "Slug": "fanndrop-create",
-    "Show on Home Page": true,
-    "Featured Image": {
-      "src": "data:framer/asset-reference,TWb6M0v6brykzOxlM3IfefKxiyU.png?originalFilename=FannDrop+Create+-+Hero+Image.png&width=3000&height=1872",
-      "alt": "shape"
-    },
-    "Video": "data:framer/asset-reference,oVLIaKfI0MCxOJwVnatRgcwvx0.mp4?originalFilename=iphone_mockup_ios_131718.mp4",
-    "Video caption": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Homepage exploration",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Image": "data:framer/asset-reference,Xy3VqQdUlyTVzjHvfTYMnixQWY.png?originalFilename=FannDrop+Create+-+Image+1.png&width=3134&height=2688",
-    "Image 2": "data:framer/asset-reference,ilzBDBnMknnq7xoP4ZEVGpd8U.png?originalFilename=FannDrop+Create+-+Image+2.png&width=3000&height=1872",
-    "Image 3": "data:framer/asset-reference,zlmTmxarg0pRW4y6VylSOmTkrU.png?originalFilename=FannDrop+Create+-+Image+3.png&width=3000&height=1872",
-    "Image 4": "data:framer/asset-reference,rnzot9WyZIqIdk2ysDYSqNi5bS8.png?originalFilename=FannDrop+Create+-+Image+4.png&width=3000&height=1872",
-    "Image 5": "data:framer/asset-reference,cgWkeGG41cGwDTq9FYXm8eQXp5s.png?originalFilename=FannDrop+Create+-+Image+5.png&width=3000&height=1872",
-    "Image 6": "data:framer/asset-reference,7VMsrNf6LfFt4etUnZMQLNVZ7Y.png?originalFilename=FannDrop+Create+-+Image+6.png&width=3000&height=1872",
-    "Industry": "Music",
-    "Team": "FannDrop",
-    "Scope": "Design",
-    "Date": "Nov 2025—Oct 2026",
-    "Project Description": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "FannDrop",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false,
-            "link": {
-              "href": "https://apps.apple.com/us/app/fanndrop/id6756567391",
-              "openInNewTab": true,
-              "smoothScroll": false,
-              "rel": ""
-            }
-          },
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": " helps artists share their earliest work and lets fans support them from the start. It gives creators a seamless way to create, publish, and connect with their audience.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Content 1": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "The opportunity",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "An artist with a rough track to share shouldn’t have to think through genre, vibe, credits, and album details all at once. FannDrop still needed enough structure to help fans discover and make sense of what artists posted.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "I led the design of Create around that tension. The flow asks for information when it becomes relevant, with different steps for a quick post and a campaign that needs a fundraising goal and eligibility checks.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Content 2": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "My role",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "I owned the design strategy and execution for FannDrop Create, shaping the tools artists use to publish content and engage their communities.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBulletList",
-        "children": [
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Architected the core creator experience, designing workflows for audio posts, video posts, stories, polls, and crowdfunding campaigns",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Established a cohesive content creation framework that enabled artists to share updates, raise project funding, and foster stronger fan relationships from a single platform",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Collaborated cross-functionally with product managers and engineers to define feature requirements, prioritise user needs, and ensure high-quality implementation",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Facilitated continuous feedback loops through prototypes and design reviews, influencing product direction and feature evolution",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Created scalable and intuitive creator experiences that increased engagement opportunities while supporting business objectives for retention and revenue growth",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          }
-        ],
-        "type": "TextBulletList"
-      }
-    ],
-    "Content 3": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Balancing creator expression with platform structure",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Every post on FannDrop required two competing needs to coexist. Artists needed the freedom to publish content quickly, while the platform needed structured metadata such as genre, vibe, credits, and album relationships to support discovery, recommendation, and content organisation.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "The challenge was ensuring these platform requirements didn't become barriers to creation. Exposing every field upfront increased form complexity and forced unnecessary decisions before artists could do what they came to do: share music.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "The approach",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Instead of designing a traditional upload form, I reframed the experience as a guided publishing workflow. I requested information progressively throughout the journey, letting artists focus on one decision at a time while maintaining momentum toward publication. Optional actions, such as linking an existing album, were embedded contextually within the flow rather than presented as mandatory configuration steps.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "By reducing cognitive overhead and aligning the experience with an artist's natural publishing behaviour, the final solution made content creation feel fast and intuitive while preserving the structured data needed to power the broader FannDrop ecosystem.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Content 4": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Helping artists turn ideas into funded projects",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Campaigns enabled artists to fund projects such as albums, music videos, and tours directly through their community. The challenge was balancing a simple creation experience with the safeguards needed to protect the platform from misuse and fraudulent activity.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "To achieve this, I designed a guided campaign flow that embedded rules and eligibility requirements directly into the creation journey, helping artists understand expectations without overwhelming them with policy. I also introduced localised fundraising targets, allowing creators to see the value of the Drops they wanted to raise in familiar currencies such as NGN or USD. This made campaign goals easier to understand, more tangible to plan around, and more transparent from the outset.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Content 5": [
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Key design decisions",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBulletList",
-        "children": [
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Unified content creation into a single, flexible flow that supported audio posts, video posts, campaigns, stories, and polls.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Reduced publishing friction by tailoring creation steps to each content type while maintaining a consistent experience.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Designed campaigns as a natural extension of content creation, enabling artists to raise funds without switching contexts.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Prioritised speed and clarity through progressive disclosure, keeping advanced options available without overwhelming creators.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          },
-          {
-            "__class": "TextListItem",
-            "children": [
-              {
-                "__class": "TextBlock",
-                "children": [
-                  {
-                    "__class": "TextRun",
-                    "children": [],
-                    "type": "TextRun",
-                    "text": "Established a scalable creation framework that could support new content formats as the platform evolved.",
-                    "bold": false,
-                    "italic": false,
-                    "inlineCode": false
-                  }
-                ],
-                "type": "TextBlock",
-                "tag": "p"
-              }
-            ],
-            "type": "TextListItem"
-          }
-        ],
-        "type": "TextBulletList"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "Outcome",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "h5"
-      },
-      {
-        "__class": "TextBlock",
-        "children": [
-          {
-            "__class": "TextRun",
-            "children": [],
-            "type": "TextRun",
-            "text": "The final design gives music posts, stories, polls, and campaigns a familiar starting point. From there, each format asks for what it needs. An artist can link an album when it’s relevant or see a campaign target in a familiar currency. The shared structure keeps the experience recognisable while giving each format room for its own requirements.",
-            "bold": false,
-            "italic": false,
-            "inlineCode": false
-          }
-        ],
-        "type": "TextBlock",
-        "tag": "p"
-      }
-    ],
-    "Archive Description": "FannDrop helps artists share their earliest work and lets fans support them from the start…",
-    "Archive Description Full": "FannDrop helps artists share their earliest work and lets fans support them from the start. It gives creators a seamless way to create, publish, and connect with their audience."
-  }
+﻿{
+    "id":  "lEkyGgWYa",
+    "work":  true,
+    "fields":  {
+                   "Project Title":  "FannDrop Create",
+                   "Works":  [
+                                 "pEPPrMOFV"
+                             ],
+                   "Slug":  "fanndrop-create",
+                   "Show on Home Page":  true,
+                   "Featured Image":  {
+                                          "src":  "data:framer/asset-reference,TWb6M0v6brykzOxlM3IfefKxiyU.png?originalFilename=FannDrop+Create+-+Hero+Image.png\u0026width=3000\u0026height=1872",
+                                          "alt":  "shape"
+                                      },
+                   "Video":  "data:framer/asset-reference,oVLIaKfI0MCxOJwVnatRgcwvx0.mp4?originalFilename=iphone_mockup_ios_131718.mp4",
+                   "Video caption":  [
+                                         {
+                                             "__class":  "TextBlock",
+                                             "children":  [
+                                                              {
+                                                                  "__class":  "TextRun",
+                                                                  "children":  [
+
+                                                                               ],
+                                                                  "type":  "TextRun",
+                                                                  "text":  "Homepage exploration",
+                                                                  "bold":  false,
+                                                                  "italic":  false,
+                                                                  "inlineCode":  false
+                                                              }
+                                                          ],
+                                             "type":  "TextBlock",
+                                             "tag":  "p"
+                                         }
+                                     ],
+                   "Image":  "data:framer/asset-reference,Xy3VqQdUlyTVzjHvfTYMnixQWY.png?originalFilename=FannDrop+Create+-+Image+1.png\u0026width=3134\u0026height=2688",
+                   "Image 2":  "data:framer/asset-reference,ilzBDBnMknnq7xoP4ZEVGpd8U.png?originalFilename=FannDrop+Create+-+Image+2.png\u0026width=3000\u0026height=1872",
+                   "Image 3":  "data:framer/asset-reference,zlmTmxarg0pRW4y6VylSOmTkrU.png?originalFilename=FannDrop+Create+-+Image+3.png\u0026width=3000\u0026height=1872",
+                   "Image 4":  "data:framer/asset-reference,rnzot9WyZIqIdk2ysDYSqNi5bS8.png?originalFilename=FannDrop+Create+-+Image+4.png\u0026width=3000\u0026height=1872",
+                   "Image 5":  "data:framer/asset-reference,cgWkeGG41cGwDTq9FYXm8eQXp5s.png?originalFilename=FannDrop+Create+-+Image+5.png\u0026width=3000\u0026height=1872",
+                   "Image 6":  "data:framer/asset-reference,7VMsrNf6LfFt4etUnZMQLNVZ7Y.png?originalFilename=FannDrop+Create+-+Image+6.png\u0026width=3000\u0026height=1872",
+                   "Industry":  "Music",
+                   "Team":  "FannDrop",
+                   "Scope":  "Design",
+                   "Date":  "Nov 2025â€”Oct 2026",
+                   "Project Description":  [
+                                               {
+                                                   "__class":  "TextBlock",
+                                                   "children":  [
+                                                                    {
+                                                                        "__class":  "TextRun",
+                                                                        "children":  [
+
+                                                                                     ],
+                                                                        "type":  "TextRun",
+                                                                        "text":  "FannDrop",
+                                                                        "bold":  false,
+                                                                        "italic":  false,
+                                                                        "inlineCode":  false,
+                                                                        "link":  {
+                                                                                     "href":  "https://apps.apple.com/us/app/fanndrop/id6756567391",
+                                                                                     "openInNewTab":  true,
+                                                                                     "smoothScroll":  false,
+                                                                                     "rel":  ""
+                                                                                 }
+                                                                    },
+                                                                    {
+                                                                        "__class":  "TextRun",
+                                                                        "children":  [
+
+                                                                                     ],
+                                                                        "type":  "TextRun",
+                                                                        "text":  " helps artists share their earliest work and lets fans support them from the start. It gives creators a seamless way to create, publish, and connect with their audience.",
+                                                                        "bold":  false,
+                                                                        "italic":  false,
+                                                                        "inlineCode":  false
+                                                                    }
+                                                                ],
+                                                   "type":  "TextBlock",
+                                                   "tag":  "p"
+                                               }
+                                           ],
+                   "Content 1":  [
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "The opportunity",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "An artist with a rough track to share shouldnâ€™t have to think through genre, vibe, credits, and album details all at once. FannDrop still needed enough structure to help fans discover and make sense of what artists posted.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "I led the design of Create around that tension. The flow asks for information when it becomes relevant, with different steps for a quick post and a campaign that needs a fundraising goal and eligibility checks.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     }
+                                 ],
+                   "Content 2":  [
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "My role",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "I owned the design strategy and execution for FannDrop Create, shaping the tools artists use to publish content and engage their communities.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBulletList",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Architected the core creator experience, designing workflows for audio posts, video posts, stories, polls, and crowdfunding campaigns",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Established a cohesive content creation framework that enabled artists to share updates, raise project funding, and foster stronger fan relationships from a single platform",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Collaborated cross-functionally with product managers and engineers to define feature requirements, prioritise user needs, and ensure high-quality implementation",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Facilitated continuous feedback loops through prototypes and design reviews, influencing product direction and feature evolution",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Created scalable and intuitive creator experiences that increased engagement opportunities while supporting business objectives for retention and revenue growth",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          }
+                                                      ],
+                                         "type":  "TextBulletList"
+                                     }
+                                 ],
+                   "Content 3":  [
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Balancing creator expression with platform structure",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Every post on FannDrop required two competing needs to coexist. Artists needed the freedom to publish content quickly, while the platform needed structured metadata such as genre, vibe, credits, and album relationships to support discovery, recommendation, and content organisation.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "The challenge was ensuring these platform requirements didn\u0027t become barriers to creation. Exposing every field upfront increased form complexity and forced unnecessary decisions before artists could do what they came to do: share music.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "The approach",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Instead of designing a traditional upload form, I reframed the experience as a guided publishing workflow. I requested information progressively throughout the journey, letting artists focus on one decision at a time while maintaining momentum toward publication. Optional actions, such as linking an existing album, were embedded contextually within the flow rather than presented as mandatory configuration steps.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "By reducing cognitive overhead and aligning the experience with an artist\u0027s natural publishing behaviour, the final solution made content creation feel fast and intuitive while preserving the structured data needed to power the broader FannDrop ecosystem.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     }
+                                 ],
+                   "Content 4":  [
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Helping artists turn ideas into funded projects",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Campaigns enabled artists to fund projects such as albums, music videos, and tours directly through their community. The challenge was balancing a simple creation experience with the safeguards needed to protect the platform from misuse and fraudulent activity.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "To achieve this, I designed a guided campaign flow that embedded rules and eligibility requirements directly into the creation journey, helping artists understand expectations without overwhelming them with policy. I also introduced localised fundraising targets, allowing creators to see the value of the Drops they wanted to raise in familiar currencies such as NGN or USD. This made campaign goals easier to understand, more tangible to plan around, and more transparent from the outset.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     }
+                                 ],
+                   "Content 5":  [
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Key design decisions",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBulletList",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Unified content creation into a single, flexible flow that supported audio posts, video posts, campaigns, stories, and polls.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Reduced publishing friction by tailoring creation steps to each content type while maintaining a consistent experience.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Designed campaigns as a natural extension of content creation, enabling artists to raise funds without switching contexts.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Prioritised speed and clarity through progressive disclosure, keeping advanced options available without overwhelming creators.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          },
+                                                          {
+                                                              "__class":  "TextListItem",
+                                                              "children":  [
+                                                                               {
+                                                                                   "__class":  "TextBlock",
+                                                                                   "children":  [
+                                                                                                    {
+                                                                                                        "__class":  "TextRun",
+                                                                                                        "children":  [
+
+                                                                                                                     ],
+                                                                                                        "type":  "TextRun",
+                                                                                                        "text":  "Established a scalable creation framework that could support new content formats as the platform evolved.",
+                                                                                                        "bold":  false,
+                                                                                                        "italic":  false,
+                                                                                                        "inlineCode":  false
+                                                                                                    }
+                                                                                                ],
+                                                                                   "type":  "TextBlock",
+                                                                                   "tag":  "p"
+                                                                               }
+                                                                           ],
+                                                              "type":  "TextListItem"
+                                                          }
+                                                      ],
+                                         "type":  "TextBulletList"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "Outcome",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "h5"
+                                     },
+                                     {
+                                         "__class":  "TextBlock",
+                                         "children":  [
+                                                          {
+                                                              "__class":  "TextRun",
+                                                              "children":  [
+
+                                                                           ],
+                                                              "type":  "TextRun",
+                                                              "text":  "The final design gives music posts, stories, polls, and campaigns a familiar starting point. From there, each format asks for what it needs. An artist can link an album when itâ€™s relevant or see a campaign target in a familiar currency. The shared structure keeps the experience recognisable while giving each format room for its own requirements.",
+                                                              "bold":  false,
+                                                              "italic":  false,
+                                                              "inlineCode":  false
+                                                          }
+                                                      ],
+                                         "type":  "TextBlock",
+                                         "tag":  "p"
+                                     }
+                                 ],
+                   "Archive Description":  "FannDrop helps artists share their earliest work and lets fans support them from the startâ€¦",
+                   "Archive Description Full":  "FannDrop helps artists share their earliest work and lets fans support them from the start. It gives creators a seamless way to create, publish, and connect with their audience.",
+                   "Card Image":  "/media/fanndrop-create-cover.jpg"
+               }
 }
