@@ -41,7 +41,7 @@
             "__class": "TextRun",
             "children": [],
             "type": "TextRun",
-            "text": "BlishPay was designed to address the trust challenges in African social commerce through a personalised escrow-style payment experience.",
+            "text": "BlishPay was designed to address the trust issues in African social commerce through a personalised escrow-style payment experience.",
             "bold": false,
             "italic": false,
             "inlineCode": false
@@ -749,7 +749,7 @@
     ],
     "Notion Embed": "feminist-scorpion.super.site",
     "Figjam Embed": "figma.com/board/Pc5yO7ji4YUHiJG8LQjEaS/MVP--Wallet-App-w-Escrow-?node-id=0-1&t=XXahbWugU1cW4ZSK-1",
-    "Archive Description": "BlishPay was designed to address the trust challenges in African social commerce through a personalised…",
-    "Archive Description Full": "BlishPay was designed to address the trust challenges in African social commerce through a personalised escrow-style payment experience."
+    "Archive Description": "BlishPay was designed to address the trust issues in African social commerce through a personalised…",
+    "Archive Description Full": "BlishPay was designed to address the trust issues in African social commerce through a personalised escrow-style payment experience."
   }
 }
