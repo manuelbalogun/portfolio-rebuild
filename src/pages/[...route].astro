@@ -20,12 +20,106 @@ const {page, item} = Astro.props
 const route = page?.path
 const f = item?.fields
 const title = f?.['Project Title'] ?? f?.Title ?? (route === '/' ? 'Home' : page?.texts[0]?.text ?? 'Portfolio')
-const browserTitle = f && (item.work ? title : `${title} - Armchair Musings`)
-const browserDescription = item?.work ? [f.Scope, f.Industry].filter(Boolean).join(' — ') || undefined : undefined
+const plainText = (value: unknown) =>
+  (typeof value === 'string' ? value : rich(value as any) || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;|&#x27;/g, "'")
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/\s+/g, ' ')
+    .trim()
+const trimDesc = (value: string, max = 160) =>
+  value.length <= max ? value : value.slice(0, max - 1).replace(/\s+\S*$/, '') + '…'
+
+const routeMeta: Record<string, { title: string; description: string }> = {
+  '/': {
+    title: 'Ayodeji Balogun | Senior Product Designer',
+    description: 'Senior Product Designer in Lagos with 8+ years designing web and mobile products across fintech, healthcare, and education — currently at FannDrop.',
+  },
+  '/work': {
+    title: 'Work — Ayodeji Balogun',
+    description: 'Selected product design case studies by Ayodeji Balogun across fintech, creator economy, healthcare, and SaaS — BlishPay, FannDrop, Better, and Upace.',
+  },
+  '/about': {
+    title: 'About — Ayodeji Balogun',
+    description: 'Learn more about Ayodeji Balogun, a Senior Product Designer based in Lagos combining systems thinking, agile AI workflows, and wellness community building.',
+  },
+  '/history': {
+    title: 'History — Ayodeji Balogun',
+    description: 'Career history, design leadership experience, and tools of Senior Product Designer Ayodeji Balogun across FannDrop, MINWO, Blish Technologies, and more.',
+  },
+  '/writing': {
+    title: 'Writing — Ayodeji Balogun',
+    description: 'Essays and reflections on product design, AI workflows, taste, onboarding, and stakeholder collaboration by Senior Product Designer Ayodeji Balogun.',
+  },
+  '/contact': {
+    title: 'Contact — Ayodeji Balogun',
+    description: 'Get in touch with Senior Product Designer Ayodeji Balogun for product design roles, consulting, or collaborations.',
+  },
+}
+
+const browserTitle = f
+  ? `${title} — Ayodeji Balogun`
+  : routeMeta[route]?.title
+const browserDescription = item?.work
+  ? trimDesc(plainText(f['Archive Description Full'] ?? f['Archive Description']) || [f.Scope, f.Industry].filter(Boolean).join(' — '))
+  : f
+    ? trimDesc(plainText(f.Quote) || plainText(f.Content))
+    : routeMeta[route]?.description
 const heroAsset = f?.['Featured Image'] ?? f?.Image
 const heroDimensions = assetDimensions(heroAsset)
-const projectImage = item?.work ? asset(heroAsset) : undefined
+const projectImage = item?.work ? (f?.['Card Image'] || asset(heroAsset)) : asset(heroAsset)
 const socialImage = projectImage || undefined
+const ogType = f && !item.work ? 'article' : 'website'
+const publishedTime = f && !item.work && f.Date ? f.Date.slice(0, 10) : undefined
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href
+const personSchema = {
+  '@type': 'Person',
+  name: 'Ayodeji Balogun',
+  jobTitle: 'Senior Product Designer',
+  url: 'https://ayodejibalogun.com',
+  sameAs: [
+    'https://linkedin.com/in/dejistudio',
+    'https://x.com/ayodejibalogun',
+    'https://instagram.com/dejistudio',
+  ],
+  address: { '@type': 'PostalAddress', addressLocality: 'Lagos', addressCountry: 'NG' },
+  worksFor: { '@type': 'Organization', name: 'FannDrop', url: 'https://fanndrop.com' },
+}
+const jsonLd = route === '/'
+  ? {
+      '@context': 'https://schema.org',
+      '@graph': [
+        { '@type': 'WebSite', name: 'Ayodeji Balogun', url: 'https://ayodejibalogun.com', description: browserDescription },
+        personSchema,
+      ],
+    }
+  : item?.work
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'CreativeWork',
+        name: title,
+        description: browserDescription,
+        url: pageUrl,
+        image: socialImage ? new URL(socialImage, Astro.site).href : undefined,
+        genre: f.Industry || undefined,
+        author: personSchema,
+      }
+    : f
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: title,
+          description: browserDescription,
+          url: pageUrl,
+          image: socialImage ? new URL(socialImage, Astro.site).href : undefined,
+          datePublished: publishedTime,
+          author: personSchema,
+          publisher: personSchema,
+        }
+      : undefined
 const related = item?.work && work.filter(x => f.Works?.includes(x.id))
 const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', { dateStyle:'medium', timeZone:'UTC' }).format(new Date(date))
 // The Work template orders the visible layers independently of the CMS field order.
@@ -38,7 +132,7 @@ const sections = [
 ]
 const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
 ---
-<Layout title={browserTitle || undefined} description={browserDescription} socialImage={socialImage}>
+<Layout title={browserTitle || undefined} description={browserDescription} socialImage={socialImage} ogType={ogType} publishedTime={publishedTime} jsonLd={jsonLd}>
   {route === '/' && <>
     <section class="home-hero" aria-label="Introduction">
       <div class="hero-identity">

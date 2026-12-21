@@ -4,11 +4,14 @@ import SocialTicker from './SocialTicker.astro'
 const siteTitle = 'Ayodeji Balogun | Senior Product Designer'
 const {
   title = siteTitle,
-  description = 'Creating digital experiences that people love.',
+  description = 'Senior Product Designer in Lagos with 8+ years designing web and mobile products across fintech, healthcare, and education — currently at FannDrop.',
   socialImage = '/media/0aLLBultJcawkjChZBx674OoXIQ.png',
+  ogType = 'website',
+  publishedTime,
+  jsonLd,
 } = Astro.props
 const canonical = new URL(Astro.url.pathname, Astro.site)
-const absoluteSocialImage = new URL(socialImage, 'https://portfolio-rebuild-pi.vercel.app').href
+const absoluteSocialImage = new URL(socialImage, Astro.site).href
 const pathname = Astro.url.pathname.replace(/\/$/, '')
 const isContact = pathname === '/contact'
 const isDetail = /^\/(work|writing)\//.test(pathname)
@@ -26,15 +29,19 @@ const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.7
 <link rel="icon" href="/media/O3y5aNZfu03dQKtHt5ey7U4GPc.png" media="(prefers-color-scheme: light)" />
 <link rel="icon" href="/media/P4ox0jKaBnqGodin5oMYAC2Cyng.png" media="(prefers-color-scheme: dark)" />
 <link rel="apple-touch-icon" href="/media/lfxw1oETybRXLDZSNSue4Fe1E.png" />
-<meta property="og:type" content="website" />
+<meta property="og:type" content={ogType} />
+<meta property="og:site_name" content="Ayodeji Balogun" />
 <meta property="og:url" content={canonical.href} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:image" content={absoluteSocialImage} />
+{publishedTime && <meta property="article:published_time" content={publishedTime} />}
+{ogType === 'article' && <meta property="article:author" content="Ayodeji Balogun" />}
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={absoluteSocialImage} />
+{jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   <link rel="preload" href="/fonts/big-shoulders-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
   <style is:inline>
     @font-face {
