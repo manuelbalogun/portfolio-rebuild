@@ -119,15 +119,6 @@ import items from '../data/more-work.json'
     border-radius: inherit;
     clip-path: inset(0 round 8px);
   }
-  .more-work-media::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    border-radius: inherit;
-    background: var(--token-15e5045b-72d2-4863-9f3d-88403f3260e1);
-    opacity: 0;
-  }
   @media (width >= 1200px) {
     :global(:root[data-theme="dark"]) .more-work-media::before {
       content: "";
@@ -140,16 +131,8 @@ import items from '../data/more-work.json'
     }
   }
   @media (hover: hover) {
-    .more-work-card:hover .more-work-media::after,
-    .more-work-card:has(:focus-visible) .more-work-media::after { opacity: 1; }
     .more-work-card:hover .more-work-title,
     .more-work-card:has(:focus-visible) .more-work-title { text-decoration: underline; }
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .more-work-media::after {
-      transition: opacity 550ms ease-out;
-      transition-timing-function: linear(0, .262, .542, .721, .831, .897, .938, .962, .977, .986, .992, 1);
-    }
   }
   .more-work-caption {
     display: flex;
