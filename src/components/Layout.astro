@@ -272,9 +272,7 @@ if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
 .related-project-card .card-image:focus-visible::after{opacity:1}
 .related-project-card .card-image:focus-visible::before{outline:2px solid currentColor;outline-offset:4px}
 @media (width >= 1200px){
-  :root[data-theme="dark"] .cards:not(.related-cards) .card-image::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 .5px rgba(240,240,240,.16)}
   .related-project-card .card-image img,.related-project-card .card-image::after{height:696px;aspect-ratio:auto}
-  :root[data-theme="dark"] .related-project-card .card-image img{outline:.5px solid rgba(240,240,240,.16);outline-offset:-.5px}
 }
 .related-cards .card-caption{margin-top:24px}
 .card-caption p[data-framer-text]{color:var(--token-0d5fd483-64ce-449b-8a47-c563e3690c67)}
