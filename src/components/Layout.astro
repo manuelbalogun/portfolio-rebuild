@@ -66,7 +66,7 @@ const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.7
         if (root.dataset.bigShoulders === 'loading') root.dataset.bigShoulders = state
       }
 
-      document.fonts.load('900 1em "Portfolio Big Shoulders"', 'AYODEJI BALOGUN EMAIL LINKEDIN INSTAGRAM X')
+      document.fonts.load('900 1em "Portfolio Big Shoulders"', 'AYODEJI BALOGUN EMAIL LINKEDIN INSTAGRAM X CAL.COM')
         .then(faces => finish(faces.length ? 'ready' : 'fallback'), () => finish('fallback'))
     }
   </script>
@@ -105,7 +105,7 @@ const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.7
 <div class="phone-contact">{socials.map(([label,href]) => <a href={href}>{label}</a>)}</div>
 </dialog>
 <main class="page-surface"><div class="page-content"><slot/></div></main>
-<SocialTicker links={[...socials, ['x', 'https://x.com/ayodejibalogun']]} tallOnTablet={tallFooterOnTablet} contact={isContact} />
+<SocialTicker links={[...socials, ['x', 'https://x.com/ayodejibalogun'], ['cal.com', 'https://cal.com/dejistudio']]} tallOnTablet={tallFooterOnTablet} contact={isContact} />
 <a class="webflow-partner-badge" href="https://webflow.com/@ayodejibalogun" target="_blank" rel="noopener noreferrer" aria-label="Ayodeji Balogun — Webflow Certified Partner">
   <img src="/media/webflow-certified-partner.png" alt="Webflow Certified Partner" width="34" height="183" loading="eager" decoding="async" />
 </a>
