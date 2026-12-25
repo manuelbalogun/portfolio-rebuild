@@ -247,11 +247,11 @@ if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
 }
 .project-cursor-pill{position:fixed;top:0;left:0;z-index:9998;pointer-events:none;display:inline-flex;align-items:center;justify-content:center;padding:7.5px 16px 10px;border-radius:999px;background:var(--fg);color:var(--bg);font:600 13px/1 "DM Sans",sans-serif;letter-spacing:-.02em;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.22);opacity:0;transform:translate3d(-999px,-999px,0) translate(-50%,-50%) scale(.84);transition:opacity 180ms cubic-bezier(.23,1,.32,1),background-color 180ms ease,color 180ms ease;will-change:transform,opacity}
 .project-cursor-pill.is-visible{opacity:1}
-.webflow-partner-badge{position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:40;display:block;line-height:0;border-radius:0 4px 4px 0;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.22);transition:transform 200ms cubic-bezier(.23,1,.32,1),opacity 200ms ease}
+.webflow-partner-badge{position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:40;display:block;line-height:0;border-radius:0;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.22);transition:transform 200ms cubic-bezier(.23,1,.32,1),opacity 200ms ease}
 :root[data-theme="dark"] .webflow-partner-badge{border-top:1px solid rgba(255,255,255,.14);border-right:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}
 .webflow-partner-badge img{display:block;width:34px;height:auto}
 @media (hover:hover){.webflow-partner-badge:hover{transform:translateY(-50%) translateX(2px);opacity:.92}}
-@media (max-width:809px){.webflow-partner-badge{top:auto;bottom:0;left:0;transform:none;border-radius:0 4px 0 0;border-bottom:0}.webflow-partner-badge img{width:28px}}
+@media (max-width:809px){.webflow-partner-badge{top:auto;bottom:0;left:0;transform:none;border-radius:0;border-bottom:0}.webflow-partner-badge img{width:28px}}
 @media (prefers-reduced-motion:reduce){.webflow-partner-badge{transition:none}}
 @media (hover:hover) and (pointer:fine){
   html.has-cursor-pill .cards .card-image,
