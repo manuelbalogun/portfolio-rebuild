@@ -160,9 +160,24 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
     <section class="home-section" id="more-work"><h2 data-framer-text="ZEoQfvVE0">More work</h2><MoreWork /></section>
     <section class="home-section"><h2 data-framer-text="ZEoQfvVE0"><a href="/writing">Writing</a></h2><Cards items={writing.filter(x => x.fields['Show on Home Page'])} kind="writing" /></section>
   </>}
-  {(route === '/work' || route === '/writing') && <>
+  {route === '/work' && <>
+    <div class="archive">
+      <h1 class="visually-hidden">{title}</h1>
+      <div class="work-tabs" role="tablist" aria-label="Work categories">
+        <button type="button" class="work-tab" role="tab" id="tab-case-studies" aria-selected="true" aria-controls="panel-case-studies" data-work-tab="case-studies">Case Studies</button>
+        <button type="button" class="work-tab" role="tab" id="tab-others" aria-selected="false" aria-controls="panel-others" data-work-tab="others">Others</button>
+      </div>
+      <div id="panel-case-studies" class="work-panel" role="tabpanel" aria-labelledby="tab-case-studies" data-work-panel="case-studies">
+        <Cards items={work} kind="work" />
+      </div>
+      <div id="panel-others" class="work-panel" role="tabpanel" aria-labelledby="tab-others" data-work-panel="others" hidden>
+        <MoreWork />
+      </div>
+    </div>
+  </>}
+  {route === '/writing' && <>
     <div class="archive"><h1 class="visually-hidden">{title}</h1>
-    <Cards items={route === '/work' ? work : writing} kind={route.slice(1)} /></div>
+    <Cards items={writing} kind="writing" /></div>
   </>}
   {route === '/about' && <AboutPage />}
   {route === '/404' && <section class="not-found">
@@ -229,6 +244,42 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   }
   videoMotion.addEventListener('change', syncVideoMotion)
   syncVideoMotion()
+  const workTabs = [...document.querySelectorAll<HTMLButtonElement>('[data-work-tab]')]
+  const workPanels = [...document.querySelectorAll<HTMLElement>('[data-work-panel]')]
+  if (workTabs.length && workPanels.length) {
+    const activateTab = (name: string, updateHash = true) => {
+      for (const tab of workTabs) {
+        const selected = tab.dataset.workTab === name
+        tab.setAttribute('aria-selected', String(selected))
+        tab.tabIndex = selected ? 0 : -1
+      }
+      for (const panel of workPanels) {
+        const active = panel.dataset.workPanel === name
+        panel.hidden = !active
+        if (!active) {
+          panel.querySelectorAll<HTMLVideoElement>('video').forEach(v => v.pause())
+        } else {
+          panel.querySelectorAll<HTMLElement>('[data-reveal-pending]').forEach(el => el.removeAttribute('data-reveal-pending'))
+        }
+      }
+      syncVideoMotion()
+      if (updateHash) {
+        const url = name === 'others' ? `${location.pathname}#others` : location.pathname
+        history.replaceState(null, '', url)
+      }
+    }
+    workTabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => activateTab(tab.dataset.workTab || 'case-studies'))
+      tab.addEventListener('keydown', e => {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return
+        e.preventDefault()
+        const next = workTabs[(idx + (e.key === 'ArrowRight' ? 1 : -1) + workTabs.length) % workTabs.length]
+        next.focus()
+        activateTab(next.dataset.workTab || 'case-studies')
+      })
+    })
+    if (location.hash === '#others') activateTab('others', false)
+  }
   const portrait = document.querySelector<HTMLElement>('[data-portrait-parallax]')
   if (portrait) {
     const motion = matchMedia('(prefers-reduced-motion: no-preference)')
@@ -242,6 +293,27 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   }
 </script>
 <style>
+  .work-tabs { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-bottom:40px; }
+  .work-tab {
+    display:inline-flex; align-items:center; justify-content:center;
+    height:36px; padding:0 14px; border-radius:8px;
+    border:1px solid color-mix(in srgb,var(--fg) 14%,transparent);
+    background:color-mix(in srgb,var(--fg) 7%,transparent);
+    color:var(--fg); font-family:"DM Sans",sans-serif; font-size:13.5px;
+    font-weight:500; line-height:1; letter-spacing:-.02em;
+    transition:opacity 160ms ease,background-color 160ms ease,border-color 160ms ease,color 160ms ease;
+  }
+  .work-tab:hover {
+    background:color-mix(in srgb,var(--fg) 12%,transparent);
+    border-color:color-mix(in srgb,var(--fg) 22%,transparent);
+  }
+  .work-tab[aria-selected="true"] {
+    background:var(--fg); color:var(--bg); border-color:transparent; font-weight:600;
+  }
+  .work-tab[aria-selected="true"]:hover {
+    background:var(--fg); color:var(--bg); border-color:transparent; opacity:.88;
+  }
+  @media (width < 810px) { .work-tabs { margin-bottom:28px; } }
   .not-found { height:90vh; padding:80px 0; text-align:center; display:flex; flex-direction:column; justify-content:center; gap:100px; }
   .not-found h1 { margin:0; }
   .not-found p { margin:0; color:var(--fg); }
