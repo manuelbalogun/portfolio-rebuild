@@ -24,7 +24,21 @@ const wellnessLink = 'naijafitfam.com'
         </p>)}
       </div>
     </section>
-    <p class="about-philosophy" data-framer-text="LEAww0nCS">{closing}</p>
+    <section class="about-block how-i-work" id="how-i-work" aria-labelledby="about-how-i-work">
+      <h2 id="about-how-i-work" data-framer-text="ZEoQfvVE0">How I work</h2>
+      <div class="how-body" data-framer-text="LEAww0nCS">
+        <p>Most projects start messy—a founder with a head full of ideas, competing goals, and no clear path through.</p>
+        <p>On <a data-framer-link="Gs1F4qtm8" href="/work/blish-pay">BlishPay</a>, all I had to start with was a two-hour call with the founder. No dedicated product manager, no spec—just rough ideas moving fast. I stayed mostly quiet, listened, and took notes. Afterwards, I wrote the requirements document that aligned the entire team and shaped the product. When I presented it, the founder admitted he'd thought I wasn't following along because I'd barely spoken.</p>
+        <figure class="how-quote">
+          <blockquote>“Ayodeji is a great product owner / designer—he thinks out of the box and makes your thought a reality.”</blockquote>
+          <figcaption data-framer-text="JdFj7OAPm">— Dapo Morenigbade, Founder of BlishPay</figcaption>
+        </figure>
+        <p>That's always the first step for me: <strong>listen carefully, find the real problem underneath the noise, and put it in writing before touching a single screen.</strong></p>
+        <p>Once the direction is clear, I build the system underneath—structure, flows, edge cases, and words—before the visual polish. Combining systems thinking with agile AI workflows lets me move from rough idea to shipped product quickly, without cutting corners on craft.</p>
+        <p>But precision alone can feel clinical. Good products balance business rigour with human delight—as <strong>Melanie Akwule</strong> of MINWO Inc put it, <em>“His ability to listen carefully to a client's business needs while also incorporating their whimsical wants is a skill that needs to be studied.”</em></p>
+        <p>My north star is <strong>invisible design</strong>: when a product is truly well-designed, it fades into the background and lets people focus on what they came to do. Whether it's building trust in escrow payments on <a data-framer-link="Gs1F4qtm8" href="/work/blish-pay">BlishPay</a>, helping creators launch early work on <a data-framer-link="Gs1F4qtm8" href="/work/fanndrop-wallet">FannDrop</a>, or designing daily health habits on <a data-framer-link="Gs1F4qtm8" href="/work/better">Better</a> (and rebuilding this portfolio in Astro with AI workflows), the obsession stays the same—complex problems made calm, clear, and effortless to use.</p>
+      </div>
+    </section>
 
     <section class="about-block reviews" aria-labelledby="about-reviews">
       <h2 id="about-reviews" data-framer-text="ZEoQfvVE0">{sections[0]}</h2>
@@ -171,6 +185,13 @@ const wellnessLink = 'naijafitfam.com'
   .about-bio p,.about-philosophy,.about-block h2 { margin:0; color:var(--fg); }
   .about-block { gap:28px; min-width:0; }
   .about-block h2 { font-family:"DM Sans",sans-serif; font-size:var(--framer-size); }
+  .how-i-work { scroll-margin-top:96px; }
+  .how-body { display:grid; gap:24px; max-width:720px; color:var(--fg); }
+  .how-body p { margin:0; }
+  .how-body strong { font-weight:600; color:var(--fg); }
+  .how-quote { margin:8px 0; padding:18px 0 18px 24px; border-inline-start:3px solid var(--token-b6662621-a415-40fc-9ad6-7fe115a62827); display:grid; gap:10px; }
+  .how-quote blockquote { margin:0; font:italic 500 clamp(18px,2.1vw,22px)/1.45 "DM Sans",sans-serif; letter-spacing:-.02em; color:var(--fg); }
+  .how-quote figcaption { color:var(--token-0d5fd483-64ce-449b-8a47-c563e3690c67); }
   .reviews { grid-template-columns:minmax(0,1fr); }
   .review-track { position:relative; display:grid; grid-auto-flow:column; grid-auto-columns:353px; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
   @media (width >= 1200px) {
@@ -230,7 +251,7 @@ const wellnessLink = 'naijafitfam.com'
     .about-intro { gap:28px; }
     .about-polaroid { padding:16px 16px 18px; }
     .polaroid-caption { padding:22px 4px 6px; font-size:17px; }
-    .about-philosophy,.reviews,.listening { margin-block-start:60px; }
+    .how-i-work,.reviews,.listening { margin-block-start:60px; }
     .capabilities { margin-block-start:60px; }
     :global(body:has(.about-page) > .social-ticker) { height:200px; }
     .capabilities,.listening { gap:32px; }
@@ -245,7 +266,9 @@ const wellnessLink = 'naijafitfam.com'
     .about-polaroid { max-width:380px; margin-inline:auto; padding:16px 16px 18px; }
     .polaroid-photo { flex:none; aspect-ratio:1 / 1; }
     .polaroid-caption { padding:20px 4px 6px; font-size:17px; }
-    .about-philosophy { margin-block-start:24px; }
+    .how-i-work { margin-block-start:24px; }
+    .how-body { gap:20px; }
+    .how-quote { padding:14px 0 14px 18px; }
     .reviews { padding-block-start:24px; }
     .capabilities { padding-block:28px 24px; gap:32px; }
     .review-track { grid-auto-flow:row; grid-auto-columns:auto; gap:20px; overflow:visible; }
