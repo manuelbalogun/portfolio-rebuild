@@ -343,12 +343,25 @@ const polaroidCards = [
     min-height:0;
     width:100%;
     overflow:hidden;
+    isolation:isolate;
     background:#d0d0d0;
     backface-visibility:hidden;
+    outline:1px solid transparent;
+  }
+  .polaroid-photo::after {
+    content:"";
+    position:absolute;
+    inset:-1px;
+    pointer-events:none;
+    z-index:2;
+    box-shadow:inset 0 0 0 2px #f4f1ea;
+  }
+  :global([data-theme="dark"]) .polaroid-photo::after {
+    box-shadow:inset 0 0 0 2px #272624;
   }
   .polaroid-photo :global(picture),
   .polaroid-photo :global(img),
-  .polaroid-photo video { display:block; width:100%; height:100%; object-fit:cover; object-position:center 25%; pointer-events:none; }
+  .polaroid-photo video { display:block; width:100%; height:100%; object-fit:cover; object-position:center 25%; pointer-events:none; outline:1px solid transparent; backface-visibility:hidden; }
   .polaroid-caption {
     position:relative;
     flex:none;
