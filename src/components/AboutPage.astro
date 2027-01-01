@@ -273,6 +273,8 @@ const polaroidCards = [
       linear-gradient(155deg, rgba(255,255,255,.5), rgba(212,202,184,.24)),
       url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.09'/%3E%3C/svg%3E");
     border-radius:2px;
+    outline:1px solid transparent;
+    backface-visibility:hidden;
     box-shadow:
       0 1px 2px rgba(0,0,0,.08),
       0 10px 22px rgba(0,0,0,.11),
@@ -303,27 +305,25 @@ const polaroidCards = [
     pointer-events:none;
   }
   :global([data-theme="dark"]) .about-polaroid {
-    background-color:#262523;
+    background-color:#272624;
     background-image:
-      linear-gradient(155deg, rgba(255,255,255,.09), rgba(0,0,0,.16)),
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E");
+      linear-gradient(155deg, rgba(255,255,255,.06), rgba(0,0,0,.16)),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
     box-shadow:
-      0 2px 6px rgba(0,0,0,.7),
-      0 14px 32px rgba(0,0,0,.82),
-      0 28px 56px -10px rgba(0,0,0,.92),
-      inset 0 0 0 1px rgba(255,255,255,.17),
-      inset 0 1px 0 rgba(255,255,255,.22);
+      0 2px 6px rgba(0,0,0,.55),
+      0 14px 32px rgba(0,0,0,.7),
+      0 28px 54px -12px rgba(0,0,0,.85),
+      inset 0 0 0 1px rgba(255,255,255,.07);
   }
   :global([data-theme="dark"]) .about-polaroid[data-stack-pos="1"] { background-color:#21201e; }
-  :global([data-theme="dark"]) .about-polaroid[data-stack-pos="2"] { background-color:#1c1b1a; }
-  :global([data-theme="dark"]) .about-polaroid[data-stack-pos="3"] { background-color:#181716; }
+  :global([data-theme="dark"]) .about-polaroid[data-stack-pos="2"] { background-color:#1b1a19; }
+  :global([data-theme="dark"]) .about-polaroid[data-stack-pos="3"] { background-color:#161514; }
   :global([data-theme="dark"]) .about-polaroid.is-dragging {
     box-shadow:
-      0 8px 18px rgba(0,0,0,.78),
-      0 26px 52px rgba(0,0,0,.88),
-      0 40px 72px -10px rgba(0,0,0,.96),
-      inset 0 0 0 1px rgba(255,255,255,.24),
-      inset 0 1px 0 rgba(255,255,255,.3);
+      0 8px 18px rgba(0,0,0,.68),
+      0 26px 52px rgba(0,0,0,.8),
+      0 40px 72px -10px rgba(0,0,0,.9),
+      inset 0 0 0 1px rgba(255,255,255,.1);
   }
   :global([data-theme="dark"]) .polaroid-photo { background:#2a2927; }
   :global([data-theme="dark"]) .polaroid-photo :global(img),
