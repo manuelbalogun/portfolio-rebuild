@@ -4,6 +4,8 @@ interface Props {
 }
 const { links } = Astro.props
 
+const mark = 'M10.9 0C20.35 0 28 7.65 28 17.1S20.35 34.19 10.9 34.19c-3.43 0-6.78-1.03-9.61-2.96-1.64-1.12-1.58-3.42-.53-5.1 3.43-5.42 3.43-12.64 0-18.07C-.3 6.38-.35 4.08 1.29 2.96A17 17 0 0 1 10.9 0Z'
+
 const icons: Record<string, string> = {
   linkedin: '<path fill="currentColor" d="M4.98 3.5a2.12 2.12 0 1 1 0 4.24 2.12 2.12 0 0 1 0-4.24ZM3.1 9.2h3.75v11.8H3.1V9.2Zm6.1 0h3.6v1.61h.05c.5-.95 1.72-1.95 3.55-1.95 3.8 0 4.5 2.5 4.5 5.75V21h-3.75v-5.67c0-1.35-.02-3.09-1.88-3.09-1.89 0-2.18 1.47-2.18 2.99V21H9.2V9.2Z"/>',
   x: '<path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/>',
@@ -27,9 +29,9 @@ const ordered = order
 ---
 <footer class="editorial-footer" aria-label="Contact and social links">
   <div class="ef-inner">
-    <a class="ef-name" href="/" aria-label="Back to top">
-      <span>Ayodeji</span>
-      <span>Balogun</span>
+    <a class="ef-brand" href="/" aria-label="Ayodeji Balogun — Homepage">
+      <svg width="14" height="17.5" viewBox="0 0 28 35" aria-hidden="true"><path fill="currentColor" d={mark}/></svg>
+      <span>Ayodeji Balogun</span>
     </a>
     <nav class="ef-links" aria-label="Social and contact links">
       {ordered.map(([key, href]) => {
@@ -42,7 +44,7 @@ const ordered = order
             target={isMail ? undefined : '_blank'}
             rel={isMail ? undefined : 'noopener noreferrer'}
           >
-            {icons[k] && <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" set:html={icons[k]} />}
+            {icons[k] && <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" set:html={icons[k]} />}
             <span>{labels[k] ?? key}</span>
           </a>
         )
@@ -60,46 +62,51 @@ const ordered = order
   .ef-inner {
     width: min(90%, 928px);
     margin-inline: auto;
-    padding: 72px 0 88px;
+    padding: 36px 0 44px;
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 32px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px 24px;
   }
-  .ef-name {
-    display: flex;
-    flex-direction: column;
+  .ef-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     font-family: "DM Sans", sans-serif;
-    font-size: clamp(44px, 7.5vw, 84px);
-    font-weight: 700;
-    line-height: 0.96;
-    letter-spacing: -0.05em;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
     color: var(--fg);
     text-decoration: none;
-    transition: opacity 180ms ease;
+    transition: opacity 160ms ease;
   }
-  .ef-name:hover {
+  .ef-brand svg {
+    flex: none;
+    display: block;
+  }
+  .ef-brand:hover {
     color: var(--fg);
-    opacity: 0.78;
+    opacity: 0.65;
   }
   .ef-links {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
   }
   .ef-pill {
     display: inline-flex;
     align-items: center;
-    gap: 7px;
-    height: 36px;
-    padding: 0 13px;
-    border-radius: 10px;
+    gap: 6px;
+    height: 32px;
+    padding: 0 11px;
+    border-radius: 8px;
     background: color-mix(in srgb, var(--fg) 6%, transparent);
     border: 1px solid color-mix(in srgb, var(--fg) 10%, transparent);
     color: var(--fg);
     font-family: "DM Sans", sans-serif;
-    font-size: 13.5px;
+    font-size: 13px;
     font-weight: 500;
     line-height: 1;
     letter-spacing: -0.02em;
@@ -108,7 +115,7 @@ const ordered = order
   }
   .ef-pill svg {
     flex: none;
-    opacity: 0.75;
+    opacity: 0.72;
     transition: opacity 160ms ease;
   }
   .ef-pill:hover {
@@ -125,20 +132,18 @@ const ordered = order
   @media (810px <= width < 1200px) {
     .ef-inner {
       width: min(90%, 730px);
-      padding: 64px 0 76px;
     }
   }
   @media (width < 810px) {
     .ef-inner {
-      padding: 52px 0 72px;
-      gap: 24px;
-    }
-    .ef-links {
-      gap: 8px;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 32px 0 44px;
+      gap: 18px;
     }
   }
   @media (prefers-reduced-motion: reduce) {
-    .ef-name, .ef-pill, .ef-pill svg {
+    .ef-brand, .ef-pill, .ef-pill svg {
       transition: none;
     }
   }
