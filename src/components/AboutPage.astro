@@ -354,14 +354,15 @@ const polaroidCards = [
     inset:-1px;
     pointer-events:none;
     z-index:2;
-    box-shadow:inset 0 0 0 2px #f4f1ea;
+    box-shadow:inset 0 0 1px 1.5px #f4f1ea;
   }
   :global([data-theme="dark"]) .polaroid-photo::after {
-    box-shadow:inset 0 0 0 2px #272624;
+    box-shadow:inset 0 0 1px 1.5px #272624;
   }
   .polaroid-photo :global(picture),
   .polaroid-photo :global(img),
   .polaroid-photo video { display:block; width:100%; height:100%; object-fit:cover; object-position:center 25%; pointer-events:none; outline:1px solid transparent; backface-visibility:hidden; }
+  .polaroid-photo video { filter:contrast(1.001); }
   .polaroid-caption {
     position:relative;
     flex:none;
