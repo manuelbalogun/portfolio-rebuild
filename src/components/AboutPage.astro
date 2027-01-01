@@ -283,9 +283,9 @@ const polaroidCards = [
     will-change:transform,opacity;
   }
   .about-polaroid[data-stack-pos="0"] { z-index:5; transform:rotate(-1deg); cursor:grab; }
-  .about-polaroid[data-stack-pos="1"] { z-index:4; transform:rotate(2.2deg) translate(4px, 3px) scale(.985); pointer-events:none; }
-  .about-polaroid[data-stack-pos="2"] { z-index:3; transform:rotate(-3deg) translate(-4px, 6px) scale(.97); pointer-events:none; }
-  .about-polaroid[data-stack-pos="3"] { z-index:2; transform:rotate(1.4deg) translate(2px, 8px) scale(.955); pointer-events:none; }
+  .about-polaroid[data-stack-pos="1"] { z-index:4; transform:rotate(2.8deg) translate(7px, 4px) scale(.985); pointer-events:none; }
+  .about-polaroid[data-stack-pos="2"] { z-index:3; transform:rotate(-3.6deg) translate(-7px, 7px) scale(.97); pointer-events:none; }
+  .about-polaroid[data-stack-pos="3"] { z-index:2; transform:rotate(1.8deg) translate(4px, 10px) scale(.955); pointer-events:none; }
   .about-polaroid[data-stack-pos="rest"] { z-index:1; transform:rotate(-1deg) scale(.94); opacity:0; pointer-events:none; }
   .about-polaroid.is-dragging {
     z-index:10;
@@ -303,21 +303,33 @@ const polaroidCards = [
     pointer-events:none;
   }
   :global([data-theme="dark"]) .about-polaroid {
-    background-color:#1f1e1c;
+    background-color:#262523;
     background-image:
-      linear-gradient(155deg, rgba(255,255,255,.06), rgba(0,0,0,.18)),
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+      linear-gradient(155deg, rgba(255,255,255,.09), rgba(0,0,0,.16)),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E");
     box-shadow:
-      0 2px 4px rgba(0,0,0,.45),
-      0 14px 32px rgba(0,0,0,.55),
-      0 28px 54px -12px rgba(0,0,0,.7),
-      inset 0 0 0 1px rgba(255,255,255,.09);
+      0 2px 6px rgba(0,0,0,.7),
+      0 14px 32px rgba(0,0,0,.82),
+      0 28px 56px -10px rgba(0,0,0,.92),
+      inset 0 0 0 1px rgba(255,255,255,.17),
+      inset 0 1px 0 rgba(255,255,255,.22);
+  }
+  :global([data-theme="dark"]) .about-polaroid[data-stack-pos="1"] { background-color:#21201e; }
+  :global([data-theme="dark"]) .about-polaroid[data-stack-pos="2"] { background-color:#1c1b1a; }
+  :global([data-theme="dark"]) .about-polaroid[data-stack-pos="3"] { background-color:#181716; }
+  :global([data-theme="dark"]) .about-polaroid.is-dragging {
+    box-shadow:
+      0 8px 18px rgba(0,0,0,.78),
+      0 26px 52px rgba(0,0,0,.88),
+      0 40px 72px -10px rgba(0,0,0,.96),
+      inset 0 0 0 1px rgba(255,255,255,.24),
+      inset 0 1px 0 rgba(255,255,255,.3);
   }
   :global([data-theme="dark"]) .polaroid-photo { background:#2a2927; }
   :global([data-theme="dark"]) .polaroid-photo :global(img),
-  :global([data-theme="dark"]) .polaroid-photo video { filter:brightness(.92) contrast(1.03); }
-  :global([data-theme="dark"]) .polaroid-caption { color:rgba(240,240,240,.72); }
-  :global([data-theme="dark"]) .polaroid-hint { color:rgba(240,240,240,.38); }
+  :global([data-theme="dark"]) .polaroid-photo video { filter:brightness(.94) contrast(1.03); }
+  :global([data-theme="dark"]) .polaroid-caption { color:rgba(240,240,240,.84); }
+  :global([data-theme="dark"]) .polaroid-hint { color:rgba(240,240,240,.5); }
   @media (hover: hover) and (pointer: fine) {
     .about-polaroid[data-stack-pos="0"]:not(.is-dragging):not(.is-throwing):hover { transform:rotate(0deg) translateY(-3px); }
   }
