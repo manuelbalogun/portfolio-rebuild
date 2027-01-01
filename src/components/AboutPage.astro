@@ -4,20 +4,43 @@ import ProgramGrid from './ProgramGrid.astro'
 import { imageSources } from '../lib/content'
 import ResponsiveImage from './ResponsiveImage.astro'
 
-const { heading, bio, closing, sections, portrait, reviews, skills } = content
+const { heading, bio, sections, portrait, reviews, skills } = content
 const wellnessLink = 'naijafitfam.com'
+const polaroidCards = [
+  { kind: 'portrait', caption: 'deji · lagos', alt: 'Ayodeji Balogun' },
+  { kind: 'image', src: '/media/about-polaroids/cafe-one.jpg', caption: 'café one · lagos', alt: 'Designing on laptop at Café One in Lagos', pos: 'center center' },
+  { kind: 'video', src: '/media/about-polaroids/plank-challenge.mp4', caption: '3-min plank · fitfam', alt: '3-minute plank challenge' },
+  { kind: 'image', src: '/media/about-polaroids/gym-mirror.jpg', caption: 'after hours · gym', alt: 'Ayodeji at the gym', pos: 'center 18%' },
+  { kind: 'video', src: '/media/about-polaroids/polaroid-clip-1.mp4', caption: 'off the clock', alt: 'Workout clip' },
+  { kind: 'image', src: '/media/about-polaroids/gym-cable.jpg', caption: 'naija fitfam', alt: 'Cable fly workout at the gym', pos: 'center 25%' },
+  { kind: 'video', src: '/media/about-polaroids/polaroid-clip-2.mp4', caption: 'in motion', alt: 'Lifestyle clip' },
+  { kind: 'video', src: '/media/about-polaroids/polaroid-clip-3.mp4', caption: 'lagos · throwback', alt: 'Throwback clip' },
+] as const
 ---
 <div class="about-page">
   <h1 class="visually-hidden">{heading}</h1>
 
   <div class="about-sections">
     <section class="about-intro" aria-label="Biography">
-      <figure class="about-polaroid">
-        <div class="polaroid-photo">
-          <ResponsiveImage image={portrait} sizes="(min-width: 1200px) 404px, (min-width: 810px) 313px, 85vw" alt="Ayodeji Balogun" width="561" height="561" fetchpriority="high" />
-        </div>
-        <figcaption class="polaroid-caption">deji · lagos</figcaption>
-      </figure>
+      <div class="polaroid-deck" data-polaroid-deck tabindex="0" role="region" aria-roledescription="draggable photo stack" aria-label="Draggable Polaroid stack — drag, click, or press arrow keys to cycle">
+        {polaroidCards.map((card, i) => (
+          <figure class="about-polaroid" data-polaroid-card data-stack-pos={i < 4 ? String(i) : 'rest'}>
+            <div class="polaroid-photo">
+              {card.kind === 'portrait' ? (
+                <ResponsiveImage image={portrait} sizes="(min-width: 1200px) 404px, (min-width: 810px) 313px, 85vw" alt={card.alt} width="561" height="561" fetchpriority="high" />
+              ) : card.kind === 'image' ? (
+                <img src={card.src} alt={card.alt} loading="lazy" decoding="async" draggable="false" style={`object-position:${card.pos}`} />
+              ) : (
+                <video src={card.src} muted loop playsinline preload="metadata" draggable="false" aria-label={card.alt}></video>
+              )}
+            </div>
+            <figcaption class="polaroid-caption">
+              <span>{card.caption}</span>
+              <span class="polaroid-hint" aria-hidden="true">{i === 0 ? 'drag · ' : ''}{i + 1}/{polaroidCards.length}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
       <div class="about-bio">
         {bio.map(paragraph => <p data-framer-text="LEAww0nCS">
           {paragraph.includes(wellnessLink) ? <>{paragraph.split(wellnessLink)[0]}<a data-framer-link="Gs1F4qtm8" href="https://naijafitfam.com" target="_blank" rel="noopener noreferrer">{wellnessLink}</a>{paragraph.split(wellnessLink)[1]}</> : paragraph}
@@ -115,6 +138,111 @@ const wellnessLink = 'naijafitfam.com'
     new ResizeObserver(updateButtons).observe(track)
     updateButtons()
   }
+
+  const deck = document.querySelector<HTMLElement>('[data-polaroid-deck]')
+  if (deck) {
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
+    const order = [...deck.querySelectorAll<HTMLElement>('[data-polaroid-card]')]
+    order.forEach(c => c.querySelectorAll('img').forEach(img => { img.draggable = false }))
+
+    const syncStack = () => {
+      order.forEach((card, idx) => {
+        card.dataset.stackPos = idx < 4 ? String(idx) : 'rest'
+        card.style.transform = ''
+        card.style.opacity = ''
+        const video = card.querySelector<HTMLVideoElement>('video')
+        if (video) {
+          if (idx === 0 && !reducedMotion.matches) {
+            void video.play().catch(() => {})
+          } else {
+            video.pause()
+          }
+        }
+      })
+    }
+
+    let animating = false
+    const cycleCard = (dirX = 1, dirY = -0.15) => {
+      if (animating || order.length < 2) return
+      const top = order[0]
+      if (reducedMotion.matches) {
+        order.push(order.shift()!)
+        syncStack()
+        return
+      }
+      animating = true
+      const sign = dirX < 0 ? -1 : 1
+      top.classList.add('is-throwing')
+      top.style.transform = `translate3d(${sign * 125}%, ${dirY * 90}px, 0) rotate(${sign * 16}deg) scale(0.96)`
+      top.style.opacity = '0'
+      window.setTimeout(() => {
+        top.classList.remove('is-throwing')
+        order.push(order.shift()!)
+        syncStack()
+        animating = false
+      }, 240)
+    }
+
+    let dragging = false
+    let pointerId = -1
+    let startX = 0, startY = 0, dx = 0, dy = 0, startTime = 0
+
+    deck.addEventListener('pointerdown', (e) => {
+      if (animating || e.button > 0) return
+      const top = order[0]
+      if (!top) return
+      dragging = true
+      pointerId = e.pointerId
+      startX = e.clientX
+      startY = e.clientY
+      dx = 0; dy = 0
+      startTime = performance.now()
+      top.classList.add('is-dragging')
+      try { deck.setPointerCapture(pointerId) } catch {}
+    })
+
+    deck.addEventListener('pointermove', (e) => {
+      if (!dragging || e.pointerId !== pointerId) return
+      dx = e.clientX - startX
+      dy = e.clientY - startY
+      const rot = Math.max(-18, Math.min(18, -1 + dx * 0.06))
+      order[0].style.transform = `translate3d(${dx}px, ${dy}px, 0) rotate(${rot}deg) scale(1.02)`
+    })
+
+    const finishDrag = (e: PointerEvent, cancelled = false) => {
+      if (!dragging || e.pointerId !== pointerId) return
+      dragging = false
+      const top = order[0]
+      top.classList.remove('is-dragging')
+      try { deck.releasePointerCapture(pointerId) } catch {}
+      const dist = Math.hypot(dx, dy)
+      const dt = Math.max(1, performance.now() - startTime)
+      const velocity = dist / dt
+      if (!cancelled && (dist > 85 || (dist > 28 && velocity > 0.45) || dist < 6)) {
+        const dirX = dist < 6 ? 1 : dx
+        const dirY = dist < 6 ? -0.15 : dy / Math.max(80, Math.abs(dx))
+        cycleCard(dirX, dirY)
+      } else {
+        top.style.transform = ''
+      }
+    }
+
+    deck.addEventListener('pointerup', (e) => finishDrag(e, false))
+    deck.addEventListener('pointercancel', (e) => finishDrag(e, true))
+    deck.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter') {
+        e.preventDefault()
+        cycleCard(1, -0.12)
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault()
+        if (animating) return
+        order.unshift(order.pop()!)
+        syncStack()
+      }
+    })
+
+    syncStack()
+  }
 </script>
 
 <style>
@@ -122,13 +250,25 @@ const wellnessLink = 'naijafitfam.com'
   .about-sections,.about-bio,.about-block { display:grid; }
   .about-sections { gap:80px; }
   .about-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px; align-items:stretch; }
-  .about-polaroid {
+  .polaroid-deck {
     position:relative;
+    width:100%;
+    height:100%;
+    min-height:440px;
+    user-select:none;
+    -webkit-user-select:none;
+    touch-action:none;
+    outline-offset:6px;
+  }
+  .about-polaroid {
+    position:absolute;
+    inset:0;
     display:flex;
     flex-direction:column;
     margin:0;
     padding:18px 18px 20px;
     width:100%;
+    height:100%;
     background-color:#f4f1ea;
     background-image:
       linear-gradient(155deg, rgba(255,255,255,.5), rgba(212,202,184,.24)),
@@ -140,7 +280,28 @@ const wellnessLink = 'naijafitfam.com'
       0 24px 44px -14px rgba(0,0,0,.16),
       inset 0 0 0 1px rgba(140,130,110,.22);
     transform:rotate(-1deg);
-    transition:transform 320ms cubic-bezier(.22,1,.36,1), box-shadow 320ms ease;
+    transition:transform 380ms cubic-bezier(.22,1,.36,1), opacity 240ms ease, box-shadow 260ms ease;
+    will-change:transform,opacity;
+  }
+  .about-polaroid[data-stack-pos="0"] { z-index:5; transform:rotate(-1deg); cursor:grab; }
+  .about-polaroid[data-stack-pos="1"] { z-index:4; transform:rotate(2.2deg) translate(4px, 3px) scale(.985); pointer-events:none; }
+  .about-polaroid[data-stack-pos="2"] { z-index:3; transform:rotate(-3deg) translate(-4px, 6px) scale(.97); pointer-events:none; }
+  .about-polaroid[data-stack-pos="3"] { z-index:2; transform:rotate(1.4deg) translate(2px, 8px) scale(.955); pointer-events:none; }
+  .about-polaroid[data-stack-pos="rest"] { z-index:1; transform:rotate(-1deg) scale(.94); opacity:0; pointer-events:none; }
+  .about-polaroid.is-dragging {
+    z-index:10;
+    cursor:grabbing;
+    transition:box-shadow 180ms ease;
+    box-shadow:
+      0 6px 12px rgba(0,0,0,.14),
+      0 22px 44px rgba(0,0,0,.22),
+      0 36px 64px -14px rgba(0,0,0,.26),
+      inset 0 0 0 1px rgba(140,130,110,.22);
+  }
+  .about-polaroid.is-throwing {
+    z-index:10;
+    transition:transform 240ms cubic-bezier(.32,.72,0,1), opacity 220ms ease;
+    pointer-events:none;
   }
   :global([data-theme="dark"]) .about-polaroid {
     background-color:#1f1e1c;
@@ -154,14 +315,16 @@ const wellnessLink = 'naijafitfam.com'
       inset 0 0 0 1px rgba(255,255,255,.09);
   }
   :global([data-theme="dark"]) .polaroid-photo { background:#2a2927; }
-  :global([data-theme="dark"]) .polaroid-photo :global(img) { filter:brightness(.9) contrast(1.03); }
+  :global([data-theme="dark"]) .polaroid-photo :global(img),
+  :global([data-theme="dark"]) .polaroid-photo video { filter:brightness(.92) contrast(1.03); }
   :global([data-theme="dark"]) .polaroid-caption { color:rgba(240,240,240,.72); }
+  :global([data-theme="dark"]) .polaroid-hint { color:rgba(240,240,240,.38); }
   @media (hover: hover) and (pointer: fine) {
-    .about-polaroid:hover { transform:rotate(0deg) translateY(-3px); }
+    .about-polaroid[data-stack-pos="0"]:not(.is-dragging):not(.is-throwing):hover { transform:rotate(0deg) translateY(-3px); }
   }
   @media (prefers-reduced-motion: reduce) {
     .about-polaroid { transition:none; }
-    .about-polaroid:hover { transform:rotate(-1deg); }
+    .about-polaroid[data-stack-pos="0"]:hover { transform:rotate(-1deg); }
   }
   .polaroid-photo {
     position:relative;
@@ -173,17 +336,28 @@ const wellnessLink = 'naijafitfam.com'
     backface-visibility:hidden;
   }
   .polaroid-photo :global(picture),
-  .polaroid-photo :global(img) { display:block; width:100%; height:100%; object-fit:cover; object-position:center 25%; }
+  .polaroid-photo :global(img),
+  .polaroid-photo video { display:block; width:100%; height:100%; object-fit:cover; object-position:center 25%; pointer-events:none; }
   .polaroid-caption {
+    position:relative;
     flex:none;
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    gap:10px;
     padding:20px 4px 4px;
-    text-align:center;
     font-family:"Courier New",Courier,ui-monospace,SFMono-Regular,Menlo,monospace;
-    font-size:18px;
+    font-size:17px;
     font-weight:500;
-    letter-spacing:.08em;
+    letter-spacing:.05em;
     color:#2f2d2a;
     line-height:1.2;
+  }
+  .polaroid-hint {
+    font-size:12px;
+    letter-spacing:.04em;
+    color:rgba(47,45,42,.48);
+    flex:none;
   }
   .about-bio { gap:36px; }
   .about-bio p,.about-philosophy,.about-block h2 { margin:0; color:var(--fg); }
@@ -267,9 +441,9 @@ const wellnessLink = 'naijafitfam.com'
     .about-page { padding-block:50px 100px; }
     .about-sections { gap:36px; }
     .about-intro { grid-template-columns:1fr; gap:40px; align-items:start; }
-    .about-polaroid { max-width:380px; margin-inline:auto; padding:16px 16px 18px; }
-    .polaroid-photo { flex:none; aspect-ratio:1 / 1; }
-    .polaroid-caption { padding:20px 4px 6px; font-size:17px; }
+    .polaroid-deck { max-width:360px; width:100%; min-height:0; aspect-ratio:4 / 5; margin-inline:auto; }
+    .about-polaroid { padding:14px 14px 16px; }
+    .polaroid-caption { padding:16px 4px 4px; font-size:15px; }
     .how-i-work { margin-block-start:24px; }
     .how-body { gap:20px; }
     .how-quote { padding:14px 0 14px 18px; }
