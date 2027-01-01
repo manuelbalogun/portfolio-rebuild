@@ -136,12 +136,10 @@ const portrait = asset(pages.find(p => p.path === '/about')?.images[0]?.[1])
   {route === '/' && <>
     <section class="home-hero" aria-label="Introduction">
       <div class="hero-identity">
-        {portrait && (
-          <div class="hero-avatar">
-            <ResponsiveImage image={pages.find(p => p.path === '/about')?.images[0]?.[1]} sizes="48px" alt="Ayodeji Balogun" width="48" height="48" fetchpriority="high" />
-            <span class="hero-status-dot" aria-hidden="true"></span>
-          </div>
-        )}
+        <div class="hero-avatar">
+          <img src="/media/portrait-studio.jpg" alt="Ayodeji Balogun" width="48" height="48" fetchpriority="high" style="object-position:center 16%" />
+          <span class="hero-status-dot" aria-hidden="true"></span>
+        </div>
         <div class="hero-meta">
           <div class="hero-author">
             <span>Ayodeji Balogun</span>

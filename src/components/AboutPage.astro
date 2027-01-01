@@ -4,10 +4,10 @@ import ProgramGrid from './ProgramGrid.astro'
 import { imageSources } from '../lib/content'
 import ResponsiveImage from './ResponsiveImage.astro'
 
-const { heading, bio, sections, portrait, reviews, skills } = content
+const { heading, bio, sections, reviews, skills } = content
 const wellnessLink = 'naijafitfam.com'
 const polaroidCards = [
-  { kind: 'portrait', caption: 'deji', alt: 'Ayodeji Balogun' },
+  { kind: 'image', src: '/media/portrait-studio.jpg', caption: 'deji', alt: 'Ayodeji Balogun', pos: 'center 16%' },
   { kind: 'image', src: '/media/about-polaroids/fanndrop-team.jpg', caption: 'with fanndrop team', alt: 'Working with the FannDrop team', pos: 'center 62%' },
   { kind: 'image', src: '/media/about-polaroids/cafe-one.jpg', caption: 'at café one', alt: 'Designing on laptop at Café One in Lagos', pos: 'center center' },
   { kind: 'video', src: '/media/about-polaroids/plank-challenge.mp4', caption: '3-min plank challenge', alt: '3-minute plank challenge' },
@@ -25,10 +25,8 @@ const polaroidCards = [
         {polaroidCards.map((card, i) => (
           <figure class="about-polaroid" data-polaroid-card data-stack-pos={i < 4 ? String(i) : 'rest'}>
             <div class="polaroid-photo">
-              {card.kind === 'portrait' ? (
-                <ResponsiveImage image={portrait} sizes="(min-width: 1200px) 404px, (min-width: 810px) 313px, 85vw" alt={card.alt} width="561" height="561" fetchpriority="high" />
-              ) : card.kind === 'image' ? (
-                <img src={card.src} alt={card.alt} loading="lazy" decoding="async" draggable="false" style={`object-position:${card.pos}`} />
+              {card.kind === 'image' ? (
+                <img src={card.src} alt={card.alt} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} decoding="async" draggable="false" style={`object-position:${card.pos}`} />
               ) : (
                 <video src={card.src} muted loop playsinline preload="metadata" draggable="false" aria-label={card.alt}></video>
               )}
