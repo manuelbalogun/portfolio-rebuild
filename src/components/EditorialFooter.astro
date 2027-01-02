@@ -77,6 +77,8 @@ const ordered = order
 <script>
   document.querySelectorAll<HTMLButtonElement>('[data-copy-email]').forEach((btn) => {
     let timer = 0
+    const label = btn.querySelector('.ef-pill-label')
+    const original = label?.textContent || 'Email'
     btn.addEventListener('click', async () => {
       const email = btn.dataset.copyEmail || ''
       if (!email) return
@@ -92,11 +94,13 @@ const ordered = order
         document.execCommand('copy')
         ta.remove()
       }
+      if (label) label.textContent = 'Copied'
       btn.classList.add('is-copied')
       btn.setAttribute('aria-label', `Copied ${email}`)
       window.clearTimeout(timer)
       timer = window.setTimeout(() => {
         btn.classList.remove('is-copied')
+        if (label) label.textContent = original
         btn.setAttribute('aria-label', `Copy email address ${email}`)
       }, 1800)
     })
@@ -185,9 +189,6 @@ const ordered = order
   .ef-icon-stack .ef-ico-check {
     opacity: 0;
     transform: scale(0.7);
-  }
-  .ef-ico-check {
-    color: #22c55e;
   }
   .ef-pill:hover {
     color: var(--fg);
