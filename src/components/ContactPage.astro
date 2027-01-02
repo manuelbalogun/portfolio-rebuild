@@ -10,7 +10,7 @@ const deliveryEndpoint = 'https://api.web3forms.com/submit'
       <div>
         <h2 data-framer-text="ynp2uU0R9">Connect with me:</h2>
         <div class="contact-links" data-framer-text="LEAww0nCS">
-          <a data-framer-link="Gs1F4qtm8" href="mailto:manuelbalogun@gmail.com">Email</a><span aria-hidden="true">•</span>
+          <a data-framer-link="Gs1F4qtm8" href="mailto:manuelbalogun@gmail.com" data-copy-contact-email="manuelbalogun@gmail.com" title="Copy manuelbalogun@gmail.com">Email</a><span aria-hidden="true">•</span>
           <a data-framer-link="Gs1F4qtm8" href="https://linkedin.com/in/dejistudio">LinkedIn</a><span aria-hidden="true">•</span>
           <a data-framer-link="Gs1F4qtm8" href="https://instagram.com/dejistudio">Instagram</a><span aria-hidden="true">•</span>
           <a data-framer-link="Gs1F4qtm8" href="https://x.com/ayodejibalogun">X</a>
@@ -31,6 +31,35 @@ const deliveryEndpoint = 'https://api.web3forms.com/submit'
   </div>
 </div>
 <script>
+  const emailLink = document.querySelector<HTMLAnchorElement>('[data-copy-contact-email]')
+  if (emailLink) {
+    let copyTimer = 0
+    const originalText = emailLink.textContent || 'Email'
+    emailLink.addEventListener('click', async event => {
+      event.preventDefault()
+      const email = emailLink.dataset.copyContactEmail || ''
+      if (!email) return
+      try {
+        await navigator.clipboard.writeText(email)
+      } catch {
+        const ta = document.createElement('textarea')
+        ta.value = email
+        ta.style.position = 'fixed'
+        ta.style.opacity = '0'
+        document.body.appendChild(ta)
+        ta.select()
+        document.execCommand('copy')
+        ta.remove()
+      }
+      emailLink.textContent = 'Copied'
+      emailLink.setAttribute('aria-label', `Copied ${email}`)
+      window.clearTimeout(copyTimer)
+      copyTimer = window.setTimeout(() => {
+        emailLink.textContent = originalText
+        emailLink.removeAttribute('aria-label')
+      }, 1800)
+    })
+  }
   const form = document.querySelector<HTMLFormElement>('#contact-form')
   const button = form?.querySelector<HTMLButtonElement>('button[type="submit"]')
   const status = document.querySelector<HTMLElement>('#contact-delivery')
