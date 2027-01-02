@@ -22,7 +22,7 @@ const labels: Record<string, string> = {
   'book a call': 'Book a call',
 }
 
-const order = ['linkedin', 'x', 'github', 'instagram', 'email', 'book a call']
+const order = ['linkedin', 'github', 'email', 'book a call', 'x', 'instagram']
 const ordered = order
   .map(key => links.find(([l]) => l.toLowerCase() === key))
   .filter((x): x is [string, string] => Boolean(x))
