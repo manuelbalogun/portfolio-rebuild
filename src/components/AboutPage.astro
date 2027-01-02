@@ -7,7 +7,7 @@ import ResponsiveImage from './ResponsiveImage.astro'
 const { heading, bio, sections, reviews, skills } = content
 const wellnessLink = 'naijafitfam.com'
 const polaroidCards = [
-  { kind: 'image', src: '/media/portrait-studio.jpg', caption: "yeah, that's me", alt: 'Ayodeji Balogun', pos: 'center 16%' },
+  { kind: 'image', src: '/media/about-polaroids/portrait-polaroid.jpg', caption: "yeah, that's me", alt: 'Ayodeji Balogun', pos: 'center center' },
   { kind: 'image', src: '/media/about-polaroids/fanndrop-team.jpg', caption: 'with fanndrop team', alt: 'Working with the FannDrop team', pos: 'center 62%' },
   { kind: 'image', src: '/media/about-polaroids/cafe-one.jpg', caption: 'at café one', alt: 'Designing on laptop at Café One in Lagos', pos: 'center center' },
   { kind: 'video', src: '/media/about-polaroids/plank-challenge.mp4', caption: '3-min plank challenge', alt: '3-minute plank challenge' },
@@ -276,7 +276,6 @@ const polaroidCards = [
     box-shadow:inset 0 0 0 1px rgba(140,130,110,.22);
     transform:rotate(-1deg);
     transition:transform 380ms cubic-bezier(.22,1,.36,1), opacity 240ms ease, box-shadow 260ms ease;
-    will-change:transform,opacity;
   }
   .about-polaroid[data-stack-pos="0"] { z-index:5; transform:rotate(-1deg); cursor:grab; }
   .about-polaroid[data-stack-pos="1"] { z-index:4; transform:rotate(2.8deg) translate(7px, 4px) scale(.985); pointer-events:none; }
@@ -287,11 +286,13 @@ const polaroidCards = [
     z-index:10;
     cursor:grabbing;
     transition:none;
+    will-change:transform;
     box-shadow:inset 0 0 0 1px rgba(140,130,110,.28);
   }
   .about-polaroid.is-throwing {
     z-index:10;
     transition:transform 240ms cubic-bezier(.32,.72,0,1), opacity 220ms ease;
+    will-change:transform,opacity;
     pointer-events:none;
   }
   :global([data-theme="dark"]) .about-polaroid {
